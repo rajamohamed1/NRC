@@ -1,21 +1,190 @@
-[#assign nrcBase = "/web/nrc-website"]
+[#--
+	NRC Header
+
+	Renders the logo, the main navigation, the tools (search, accessibility, language, menu button) and the phone menu.
+
+	The navigation comes from the "Main menu" setting (configuration.json, field "mainMenu", type navigationMenuSelector).
+	Liferay hands the selected menu to this template as "mainMenuObject"; mainMenuObject.navItems holds the menu's
+	top level items as NavItem objects, and item.getChildren() returns the items below each one.
+
+	Fragment FreeMarker uses square brackets ([#if], [#list], [#assign]); the angle bracket form is printed as plain text.
+--]
+
+[#-- ===== Data ===== --]
+
+[#-- The current site's address, for the logo link and the search forms. "/web/nrc-website" is used only if it cannot be read. --]
+[#assign siteURL = "/web/nrc-website"]
 [#attempt]
-[#assign nrcBase = themeDisplay.getPathFriendlyURLPublic() + themeDisplay.getScopeGroup().getFriendlyURL()]
+	[#assign siteURL = themeDisplay.getPathFriendlyURLPublic() + themeDisplay.getScopeGroup().getFriendlyURL()]
 [#recover]
 [/#attempt]
-<div class="nrc-header" data-nrc-scope data-nrc-base="${nrcBase}" data-nrc-arabic="${(configuration.arabicEnabled!false)?c}">
+
+[#-- The menu's top level items. Empty when no menu is available, so the header still renders. --]
+[#assign menuItems = (mainMenuObject.navItems)![]]
+
+[#-- ===== Icons ===== --]
+
+[#assign arrowIcon = '<svg class="arr" viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><g transform="translate(-0.5 0)"><path d="M0.75 12H23.25M12 23.25L23.25 12L12 0.75"></path></g></svg>']
+[#assign chevronIcon = '<svg class="chev" viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M0.75 6.375L12 17.625L23.25 6.375"></path></svg>']
+[#assign searchIcon = '<svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>']
+
+[#-- ===== Menu item helpers (nrc-footer has the same ones) ===== --]
+
+[#-- A group is a "node" item in the navigation menu: a heading with no page of its own. --]
+[#function isGroup item]
+	[#return item.getURL()?starts_with("javascript") || !item.isBrowsable()]
+[/#function]
+
+[#-- The item's link. getURL() is absolute (http://host/web/<site>/...), and it puts the host in front of tel: and mailto: links too, so those are cut back. --]
+[#function linkURL item]
+	[#local url = item.getURL()]
+	[#if url?contains("tel:")]
+		[#return "tel:" + url?keep_after("tel:")]
+	[/#if]
+	[#if url?contains("mailto:")]
+		[#return "mailto:" + url?keep_after("mailto:")]
+	[/#if]
+	[#return url]
+[/#function]
+
+[#-- A tel: link is shown as the help line at the bottom of a dropdown panel. --]
+[#function isPhoneLink item]
+	[#return linkURL(item)?starts_with("tel:")]
+[/#function]
+
+[#-- Links to other websites open in a new tab. --]
+[#function linkTarget item]
+	[#local url = linkURL(item)]
+	[#if url?starts_with("http") && !url?starts_with(themeDisplay.getPortalURL())]
+		[#return ' target="_blank" rel="noopener"']
+	[/#if]
+	[#return ""]
+[/#function]
+
+[#-- The description of the page an item points to, shown under its name in a dropdown panel. Empty for groups and URL items. --]
+[#function pageDescription item]
+	[#local description = ""]
+	[#attempt]
+		[#local page = item.getLayout()!]
+		[#if page?has_content]
+			[#local description = page.getDescription(locale)!""]
+		[/#if]
+	[#recover]
+	[/#attempt]
+	[#return description]
+[/#function]
+
+[#-- ===== Menu markup ===== --]
+
+[#-- A link inside a dropdown panel: the name with an arrow, and the page description below it. --]
+[#macro panelLink item]
+	[#local description = pageDescription(item)]
+	<a href="${linkURL(item)}"${linkTarget(item)}><b>${item.getName()?html}${arrowIcon}</b>[#if description?has_content]<span>${description?html}</span>[/#if]</a>
+[/#macro]
+
+[#--
+	A top level item with children: a button that opens a panel. The panel shows, in this order:
+	1. an "overview" link to the item's own page (a group has no page, so it has none),
+	2. its children in menu order: a group becomes a titled column of links, any other item a link,
+	3. the help line, if one of its children is a tel: link.
+--]
+[#macro dropdown item]
+	[#local children = item.getChildren()]
+
+	[#local groupCount = 0]
+	[#list children as child]
+		[#if isGroup(child)]
+			[#local groupCount = groupCount + 1]
+		[/#if]
+	[/#list]
+
+	<div class="dd">
+		<button type="button"[#if !isGroup(item)] data-href="${linkURL(item)}"[/#if] aria-expanded="false" aria-haspopup="true">${item.getName()?html}${chevronIcon}</button>
+		<div class="dd-panel[#if groupCount gt 0] dd-panel--grp dd-panel--g${groupCount}[/#if]">
+
+			[#if !isGroup(item)]
+				[#local description = pageDescription(item)]
+				<a class="dd-ov" href="${linkURL(item)}"><b>${item.getName()?html} overview${arrowIcon}</b>[#if description?has_content]<span>${description?html}</span>[/#if]</a>
+			[/#if]
+
+			[#list children as child]
+				[#if isGroup(child)]
+					<div class="dd-grp">
+						<p class="dd-grp__h">${child.getName()?html}</p>
+						[#list child.getChildren() as groupItem]
+							[@panelLink item=groupItem /]
+						[/#list]
+					</div>
+				[#elseif !isPhoneLink(child)]
+					[@panelLink item=child /]
+				[/#if]
+			[/#list]
+
+			[#list children as child]
+				[#if isPhoneLink(child)]
+					<div class="dd-help"><a href="${linkURL(child)}"><span>${child.getName()?html}</span>${arrowIcon}</a></div>
+				[/#if]
+			[/#list]
+
+		</div>
+	</div>
+[/#macro]
+
+[#-- One row of the phone menu: the name and an arrow. --]
+[#macro phoneMenuLink url name cssClass=""]
+	<a[#if cssClass?has_content] class="${cssClass}"[/#if] href="${url}"><span>${name?html}</span>${arrowIcon}</a>
+[/#macro]
+
+[#-- ===== Header ===== --]
+
+<div class="nrc-header" data-nrc-scope data-nrc-base="${siteURL}" data-nrc-arabic="${(configuration.arabicEnabled!false)?c}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="strip strip--fill"><div class="bar">
-<a class="logo" href="${nrcBase}" aria-label="NRC, home"><img data-lfr-editable-id="logo" data-lfr-editable-type="image" src="/o/nrc-theme/logo/nrc-logo.png" alt="NRC" width="44" height="64"></a>
-<i data-nrc-slot="nav" hidden></i>
-<div class="nrc-dz"><lfr-drop-zone data-lfr-drop-zone-id="nav"></lfr-drop-zone></div>
+<a class="logo" href="${siteURL}" aria-label="NRC, home"><img data-lfr-editable-id="logo" data-lfr-editable-type="image" src="/o/nrc-theme/logo/nrc-logo.png" alt="NRC" width="44" height="64"></a>
+
+[#-- Main navigation (desktop): a top level item without children is a plain link, one with children opens a dropdown panel. --]
+[#if menuItems?has_content]
+	<nav class="nav" aria-label="Main"><span class="hl" aria-hidden="true"></span>
+		[#list menuItems as item]
+			[#if item.getChildren()?has_content]
+				[@dropdown item=item /]
+			[#else]
+				<a href="${linkURL(item)}"[#if item.isSelected()] aria-current="page"[/#if]>${item.getName()?html}</a>
+			[/#if]
+		[/#list]
+	</nav>
+[/#if]
+
 <div class="tools">
-    <form class="search" role="search" action="${nrcBase}/search" method="get"><input name="q" type="search" autocomplete="off" placeholder="Search this website" aria-label="Search this website" tabindex="-1">
-      <button class="pill" type="button" aria-expanded="false" aria-label="Search"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button></form>
+    <form class="search" role="search" action="${siteURL}/search" method="get"><input name="q" type="search" autocomplete="off" placeholder="Search this website" aria-label="Search this website" tabindex="-1">
+      <button class="pill" type="button" aria-expanded="false" aria-label="Search">${searchIcon}</button></form>
     <button class="pill" type="button" data-a11y="" aria-haspopup="dialog" aria-expanded="false" aria-label="Accessibility"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8"></circle><path d="M5 8.5c2.3.7 4.6 1 7 1s4.7-.3 7-1M12 9.5v4.5M12 14l-3 6.5M12 14l3 6.5"></path></svg></button>
     <button class="pill pill--lang" type="button" data-lang="" aria-label="العربية, Arabic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
     <button class="pill burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span class="ic-m"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></span><span class="ic-x"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></span></button>
   </div>
 </div></header>
-<i data-nrc-slot="menu" hidden></i>
+
+[#--
+	Phone menu, opened by the menu button: a search box, one row per top level item, then the accessibility and language buttons.
+	A top level page gets one row. A top level group (such as "More") gets one row per group inside it, linking to that group's first page.
+--]
+[#if menuItems?has_content]
+	<div class="menu" id="menu">
+		<form role="search" action="${siteURL}/search" method="get">${searchIcon}<input name="q" type="search" autocomplete="off" placeholder="Search this website" aria-label="Search this website"></form>
+
+		[#list menuItems as item]
+			[#if isGroup(item)]
+				[#list item.getChildren() as child]
+					[#if isGroup(child) && child.getChildren()?has_content]
+						[@phoneMenuLink url=linkURL(child.getChildren()?first) name=child.getName() cssClass="sub" /]
+					[/#if]
+				[/#list]
+			[#else]
+				[@phoneMenuLink url=linkURL(item) name=item.getName() /]
+			[/#if]
+		[/#list]
+
+		<div class="acts"><button type="button" class="btn" data-a11y>Accessibility<span class="disc">${arrowIcon}</span></button><button type="button" class="btn" data-lang>العربية<span class="disc">${arrowIcon}</span></button></div>
+	</div>
+[/#if]
 </div>

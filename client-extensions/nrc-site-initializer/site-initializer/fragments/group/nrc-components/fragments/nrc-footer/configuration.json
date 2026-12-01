@@ -1,0 +1,15 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"description": "The menu shown in the footer. Every top level node is a column (a node inside it adds a second heading); top level links are the legal links under the footer.",
+					"label": "Footer menu",
+					"name": "footerMenu",
+					"type": "navigationMenuSelector"
+				}
+			],
+			"label": "Navigation"
+		}
+	]
+}

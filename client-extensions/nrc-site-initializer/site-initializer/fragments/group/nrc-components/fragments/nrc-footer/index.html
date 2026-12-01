@@ -1,20 +1,114 @@
+[#--
+	NRC Footer
+
+	Renders the contact band, the footer columns, the legal links and the "official website" panel.
+
+	The links come from the "Footer menu" setting (configuration.json, field "footerMenu", type navigationMenuSelector).
+	Liferay hands the selected menu to this template as "footerMenuObject"; footerMenuObject.navItems holds the menu's
+	top level items as NavItem objects, and item.getChildren() returns the items below each one.
+
+	How the menu is laid out:
+	- each top level group is a column: its name is the heading, its pages are the links,
+	  and a group inside it adds a second heading with its own links;
+	- each top level page or URL is a legal link in the bottom row.
+
+	Fragment FreeMarker uses square brackets ([#if], [#list], [#assign]); the angle bracket form is printed as plain text.
+--]
+
+[#-- ===== Menu item helpers (nrc-header has the same ones) ===== --]
+
+[#-- A group is a "node" item in the navigation menu: a heading with no page of its own. --]
+[#function isGroup item]
+	[#return item.getURL()?starts_with("javascript") || !item.isBrowsable()]
+[/#function]
+
+[#-- The item's link. getURL() is absolute (http://host/web/<site>/...), and it puts the host in front of tel: and mailto: links too, so those are cut back. --]
+[#function linkURL item]
+	[#local url = item.getURL()]
+	[#if url?contains("tel:")]
+		[#return "tel:" + url?keep_after("tel:")]
+	[/#if]
+	[#if url?contains("mailto:")]
+		[#return "mailto:" + url?keep_after("mailto:")]
+	[/#if]
+	[#return url]
+[/#function]
+
+[#-- Links to other websites open in a new tab. --]
+[#function linkTarget item]
+	[#local url = linkURL(item)]
+	[#if url?starts_with("http") && !url?starts_with(themeDisplay.getPortalURL())]
+		[#return ' target="_blank" rel="noopener"']
+	[/#if]
+	[#return ""]
+[/#function]
+
+[#-- ===== Data ===== --]
+
+[#-- The menu's top level items, split into footer columns (groups) and legal links (everything else). Empty when no menu is available. --]
+[#assign menuItems = (footerMenuObject.navItems)![]]
+[#assign columns = []]
+[#assign legalLinks = []]
+[#list menuItems as item]
+	[#if isGroup(item)]
+		[#assign columns = columns + [item]]
+	[#else]
+		[#assign legalLinks = legalLinks + [item]]
+	[/#if]
+[/#list]
+
+[#-- ===== Menu markup ===== --]
+
+[#-- A list of links: one <li> per page or URL item. A group in the list is skipped, it is not a link. --]
+[#macro linkList items]
+	<ul>
+		[#list items as item]
+			[#if !isGroup(item)]
+				<li><a href="${linkURL(item)}"${linkTarget(item)}>${item.getName()?html}</a></li>
+			[/#if]
+		[/#list]
+	</ul>
+[/#macro]
+
+[#-- One footer column: the group's name and pages, then one more heading and list for each group inside it. --]
+[#macro footerColumn group]
+	<div>
+		<h2>${group.getName()?html}</h2>
+		[@linkList items=group.getChildren() /]
+
+		[#list group.getChildren() as child]
+			[#if isGroup(child)]
+				<h2 class="foot__h2nd">${child.getName()?html}</h2>
+				[@linkList items=child.getChildren() /]
+			[/#if]
+		[/#list]
+	</div>
+[/#macro]
+
+[#-- ===== Footer ===== --]
+
 <div class="nrc-footer" data-nrc-scope>
 <section class="band" aria-label="Contact"><div class="wrap"><div class="band__in rv">
   <span class="band__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><div class="band__tx"><p data-lfr-editable-id="bandText" data-lfr-editable-type="text">A person when you need one</p><a href="tel:8002252" data-lfr-editable-id="bandPhone" data-lfr-editable-type="link">800 2252</a></div>
   <button type="button" class="btn btn--mint btn--lg btn--orb" data-ask-open=""><span class="disc disc--orb"><canvas class="zorb" data-size="36" aria-hidden="true"></canvas></span>Ask the assistant</button></div></div></section>
 <footer class="foot"><div class="wrap">
-  <div class="foot__top" style="--cols:5">
+  [#-- --cols tells the kit's CSS grid how many menu columns follow the logo column --]
+  <div class="foot__top"[#if columns?has_content] style="--cols:${columns?size}"[/#if]>
     <div class="foot__id"><img src="/o/nrc-theme/logo/nrc-logo.png" alt="NRC" width="48" height="69" loading="lazy" data-lfr-editable-id="logo" data-lfr-editable-type="image">
       <p data-lfr-editable-id="orgName" data-lfr-editable-type="text">National Rehabilitation Center</p><div class="foot__addr" data-lfr-editable-id="address" data-lfr-editable-type="html"><p>New NRC Building, Shakhbout City, Abu Dhabi, UAE<br><a href="tel:+97123060000">02 306 0000</a> · toll-free <a href="tel:8002252">800 2252</a><br><a href="mailto:info@nrc.gov.ae">info@nrc.gov.ae</a></p></div>
       <div class="socials" data-lfr-editable-id="socials" data-lfr-editable-type="html"><a href="#" data-soon="" aria-label="Facebook"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a href="#" data-soon="" aria-label="Instagram"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg></a><a href="#" data-soon="" aria-label="LinkedIn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path><circle cx="4" cy="4" r="2"></circle></svg></a><a href="#" data-soon="" aria-label="X"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.7 16H20L8.3 4zM4 20l6.8-6.8M13.2 10.8 20 4"></path></svg></a><a href="https://www.youtube.com/user/nrcuae" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path><path d="m10 15 5-3-5-3z"></path></svg></a></div></div>
-    
-    
-    
-    
-    
-  <i data-nrc-slot="cols" hidden=""></i><div class="nrc-dz"><lfr-drop-zone data-lfr-drop-zone-id="menu"></lfr-drop-zone></div></div>
-  <div class="foot__legal"><span>© ${.now?string("yyyy")} NRC</span><i data-nrc-slot="legal" hidden=""></i>
-    
+
+    [#-- Footer columns --]
+    [#list columns as group]
+      [@footerColumn group=group /]
+    [/#list]
+  </div>
+
+  <div class="foot__legal"><span>© ${.now?string("yyyy")} NRC</span>
+    [#-- Legal links --]
+    [#list legalLinks as item]
+      <a href="${linkURL(item)}"${linkTarget(item)}>${item.getName()?html}</a>
+    [/#list]
     <button type="button" class="lang" data-lang="">العربية</button></div></div></footer>
 <div class="trust"><button type="button" class="trust__face" aria-expanded="false" aria-controls="trust-panel">
   <span class="trust__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 10 4-1.7 7-5.6 7-10V6z"></path><path d="m9 12 2 2 4-4"></path></svg></span><span class="trust__lbl">An official website of The Government of Abu Dhabi</span>

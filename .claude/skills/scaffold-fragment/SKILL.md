@@ -252,6 +252,14 @@ Without this prefix, styles leak across fragments and produce unpredictable casc
 
 `[@liferay.navigation_menu /]` in a fragment renders the site's navigation portlet **without an instance ID**, so it keeps its settings (which menu, which template) in one preference row at the site level, which the theme's own header also uses and creates first. Nothing in a site initializer tree reaches that row, so on a new site the fragment lists every page. To show a named menu, use the Menu Display renderer with `fragmentConfig.source` (`skills/manage-pages/SKILL.md`), or write the row after the import (`rules/site-initializer-format.md` → "A fragment's `[@liferay.navigation_menu /]`"; verified on 2026.Q3.5).
 
+### Rendering a Named Menu With `navigationMenuSelector`
+
+Use this for a menu with custom markup, such as a mega menu or footer columns. It replaces a `SiteNavigationMenuPortlet` widget with a navigation menu ADT, and needs no drop zone. Verified on 2026.Q1.14 by reading the bundle and rendering as Guest:
+
+- **`<name>Object` is a map**, built by `NavItemUtil.getNavigationMenuContext`. It has `navItems`, `branchNavItems`, `displayDepth`, `includedLayouts`, `preview`, `rootLayoutLevel`, and `rootLayoutType`. `navItems` is the same `List<NavItem>` that a navigation menu ADT gets as `entries`, so ADT FreeMarker ports with `entries` replaced by `(<name>Object.navItems)![]` and its directives rewritten in square brackets. `displayDepth` is `1`, but `getChildren()` still returns every level. A three level mega menu rendered the same markup as its ADT, byte for byte.
+- **Preset the menu from a tree** with `fragmentConfig.<name>` set to a string of JSON, the same form as Menu Display's `source`: `"mainMenu": "{\"siteNavigationMenuExternalReferenceCode\": \"NRC-MAIN-MENU\"}"`. `FragmentEntryMenuDisplayConfiguration` resolves the ERC in the scope group each time the page renders, so nothing depends on the environment. It also accepts `siteNavigationMenuId`, `parentSiteNavigationMenuItemExternalReferenceCode`, `siteNavigationMenuScopeExternalReferenceCode`, and `{"contextualMenu": "children"}`.
+- **An ERC that matches no menu raises no error.** The ID falls back to `0`, and the fragment then lists the site's page tree, not the menu. After an import, check the rendered page for an item that exists only in the menu.
+
 ### Drop Zones
 
 To create a container fragment that accepts nested content, use the `<lfr-drop-zone>` tag — exact spelling, not `lfr-dropzone` or any other variant.

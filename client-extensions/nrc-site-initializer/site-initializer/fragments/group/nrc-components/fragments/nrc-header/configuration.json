@@ -3,6 +3,17 @@
 		{
 			"fields": [
 				{
+					"description": "The menu shown as the header navigation and the phone menu. Top level items with children open a panel; a node inside a panel becomes a titled group; a tel: link becomes the help line.",
+					"label": "Main menu",
+					"name": "mainMenu",
+					"type": "navigationMenuSelector"
+				}
+			],
+			"label": "Navigation"
+		},
+		{
+			"fields": [
+				{
 					"defaultValue": false,
 					"description": "Turn on when the Arabic translation is published: the language buttons then switch to /ar instead of showing the \"comes next\" message.",
 					"label": "Arabic version is live",

@@ -1,0 +1,22 @@
+/*
+ * The kit (nrc-theme CSS) fixes the home hero to the viewport height with overflow hidden. On a short window
+ * (about 800px or less) the heading, intro, search box and appointment buttons need more room than that, and
+ * the centred content spills over both edges: the heading's first line ends up under the header and the note
+ * at the bottom runs into the news bar.
+ *
+ * The hero fills the window as before, and grows past it when its content needs more room, so nothing is cut off.
+ */
+
+#wrapper .hero-run .hero--home {
+	display: flex;
+	flex-direction: column;
+	height: auto;
+	min-height: 600px;
+	min-height: max(600px, 100vh);
+	min-height: max(600px, 100svh);
+}
+
+#wrapper .hero-run .hero--home .hero__in {
+	flex: 1 0 auto;
+	height: auto;
+}

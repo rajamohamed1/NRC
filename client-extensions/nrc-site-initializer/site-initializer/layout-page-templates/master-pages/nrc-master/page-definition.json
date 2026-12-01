@@ -8,7 +8,8 @@
 						"siteKey": "[$GROUP_KEY$]"
 					},
 					"fragmentConfig": {
-						"arabicEnabled": false
+						"arabicEnabled": false,
+						"mainMenu": "{\"siteNavigationMenuExternalReferenceCode\": \"NRC-MAIN-MENU\"}"
 					},
 					"fragmentFields": [
 						{
@@ -31,35 +32,6 @@
 					],
 					"indexed": true
 				},
-				"pageElements": [
-					{
-						"definition": {
-							"fragmentDropZoneId": "nav"
-						},
-						"pageElements": [
-							{
-								"definition": {
-									"widgetInstance": {
-										"widgetConfig": {
-											"displayDepth": "0",
-											"displayStyle": "ddmTemplate_NRC-MEGA-MENU",
-											"expandedLevels": "auto",
-											"portletSetupPortletDecoratorId": "barebone",
-											"rootMenuItemLevel": "0",
-											"rootMenuItemType": "absolute",
-											"siteNavigationMenuExternalReferenceCode": "NRC-MAIN-MENU",
-											"siteNavigationMenuName": "NRC Main Menu",
-											"siteNavigationMenuType": "-1"
-										},
-										"widgetName": "com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet"
-									}
-								},
-								"type": "Widget"
-							}
-						],
-						"type": "FragmentDropZone"
-					}
-				],
 				"type": "Fragment"
 			},
 			{
@@ -88,7 +60,9 @@
 						"key": "nrc-footer",
 						"siteKey": "[$GROUP_KEY$]"
 					},
-					"fragmentConfig": {},
+					"fragmentConfig": {
+						"footerMenu": "{\"siteNavigationMenuExternalReferenceCode\": \"NRC-FOOTER-MENU\"}"
+					},
 					"fragmentFields": [
 						{
 							"id": "bandText",
@@ -167,35 +141,6 @@
 					],
 					"indexed": true
 				},
-				"pageElements": [
-					{
-						"definition": {
-							"fragmentDropZoneId": "menu"
-						},
-						"pageElements": [
-							{
-								"definition": {
-									"widgetInstance": {
-										"widgetConfig": {
-											"displayDepth": "0",
-											"displayStyle": "ddmTemplate_NRC-FOOTER-MENU",
-											"expandedLevels": "auto",
-											"portletSetupPortletDecoratorId": "barebone",
-											"rootMenuItemLevel": "0",
-											"rootMenuItemType": "absolute",
-											"siteNavigationMenuExternalReferenceCode": "NRC-FOOTER-MENU",
-											"siteNavigationMenuName": "NRC Footer Menu",
-											"siteNavigationMenuType": "-1"
-										},
-										"widgetName": "com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet"
-									}
-								},
-								"type": "Widget"
-							}
-						],
-						"type": "FragmentDropZone"
-					}
-				],
 				"type": "Fragment"
 			}
 		],

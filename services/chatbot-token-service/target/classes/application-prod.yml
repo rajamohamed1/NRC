@@ -1,5 +1,0 @@
-tamm:
-  token-url: https://api.abudhabi.ae/gateway/TammJourneyAuth/2.0/token
-
-chatbot:
-  allowed-origins: ${CHATBOT_ALLOWED_ORIGINS:https://www.entity.gov.ae}
