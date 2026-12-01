@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "A 4-week inpatient programme"
+	},
+	"friendlyURL": "/inpatient-relapse-prevention",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Inpatient relapse prevention programme"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Inpatient relapse prevention programme"
+	},
+	"type": "Content"
+}

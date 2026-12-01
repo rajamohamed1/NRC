@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "What NRC offers, and six services you complete on TAMM"
+	},
+	"friendlyURL": "/services",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Services"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Services"
+	},
+	"type": "Content"
+}

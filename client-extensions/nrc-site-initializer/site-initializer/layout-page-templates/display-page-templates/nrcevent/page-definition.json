@@ -1,0 +1,105 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": "News|/web/nrc-website/news;Events|/web/nrc-website/events"
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"mapping": {
+										"fieldKey": "ObjectField_title",
+										"itemReference": {
+											"contextSource": "DisplayPageItem"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"mapping": {
+										"fieldKey": "ObjectField_summary",
+										"itemReference": {
+											"contextSource": "DisplayPageItem"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC)"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"url": {
+										"mapping": {
+											"fieldKey": "ddmTemplate_[$TEMPLATE_ENTRY_ID:NRC Event Image URL$]",
+											"itemReference": {
+												"contextSource": "DisplayPageItem"
+											}
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"mapping": {
+										"fieldKey": "ObjectField_body",
+										"itemReference": {
+											"contextSource": "DisplayPageItem"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Programmes for families, children, young people, adults and women."
+	},
+	"friendlyURL": "/prevention",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Prevention"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Prevention"
+	},
+	"type": "Content"
+}

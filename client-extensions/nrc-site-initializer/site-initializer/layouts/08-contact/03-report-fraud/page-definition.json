@@ -1,0 +1,143 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Report fraud"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Report suspected or confirmed fraud, in confidence."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-split",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"background": "tint"
+					},
+					"fragmentFields": [
+						{
+							"id": "eyebrow",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Report fraud"
+									}
+								}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Your report is confidential"
+									}
+								}
+							}
+						},
+						{
+							"id": "body",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "<p class=\"lede\">Employees, suppliers and anyone else who works with NRC can use this form to report suspected or confirmed fraud. Your report is confidential.</p>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"formwrap formwrap--single rv\"><form class=\"form\" data-enquiry=\"\" data-sent=\"Thank you. Your report is sent to NRC in confidence.\" novalidate=\"\"><div class=\"form-grid\"><div class=\"field\"><label for=\"f-first\">First name</label><input id=\"f-first\" type=\"text\" placeholder=\"\" autocomplete=\"given-name\" required=\"\"><p class=\"err\">Enter your first name.</p></div><div class=\"field\"><label for=\"f-last\">Last name</label><input id=\"f-last\" type=\"text\" placeholder=\"\" autocomplete=\"family-name\" required=\"\"><p class=\"err\">Enter your last name.</p></div><div class=\"field\"><label for=\"f-mail\">Email address</label><input id=\"f-mail\" type=\"email\" placeholder=\"name@example.com\" autocomplete=\"email\" required=\"\"><p class=\"err\">Enter your email address.</p></div><div class=\"field\"><label for=\"f-mob\">Mobile number</label><input id=\"f-mob\" type=\"tel\" placeholder=\"\" autocomplete=\"tel\" required=\"\"><p class=\"err\">Enter your mobile number.</p></div><div class=\"field wide\"><label for=\"r-msg\">Message</label><textarea id=\"r-msg\" placeholder=\"\" required=\"\"></textarea><p class=\"err\">Enter your message.</p></div><div class=\"field wide\"><label for=\"r-ev\">Evidence (PDF or Word, up to 10 MB) (optional)</label><input id=\"r-ev\" type=\"file\" accept=\".pdf,.doc,.docx\"></div></div><div><button type=\"submit\" class=\"btn btn--mint btn--lg\">Send report<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></button></div></form></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

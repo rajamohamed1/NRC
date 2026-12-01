@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Support after treatment ends"
+	},
+	"friendlyURL": "/aftercare",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Aftercare programme"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Aftercare programme"
+	},
+	"type": "Content"
+}

@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "A structured outpatient programme"
+	},
+	"friendlyURL": "/matrix-programme",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Matrix relapse prevention programme"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Matrix relapse prevention programme"
+	},
+	"type": "Content"
+}

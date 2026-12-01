@@ -1,0 +1,14 @@
+nrc-site-initializer:
+    name: NRC Site Initializer
+    oAuthApplicationHeadlessServer: nrc-site-oauth
+    siteExternalReferenceCode: nrc
+    siteName: NRC
+    type: siteInitializer
+
+nrc-site-oauth:
+    .serviceAddress: localhost:8080
+    .serviceScheme: http
+    name: NRC Site OAuth
+    scopes:
+        - Liferay.Headless.Site.everything
+    type: oAuthApplicationHeadlessServer

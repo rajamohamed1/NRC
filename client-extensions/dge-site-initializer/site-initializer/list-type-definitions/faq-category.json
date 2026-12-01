@@ -1,0 +1,31 @@
+{
+	"externalReferenceCode": "DGE_FAQ_CATEGORY",
+	"name": "FAQ Category",
+	"listTypeEntries": [
+		{
+			"externalReferenceCode": "DGE_FAQ_CATEGORY_HR",
+			"key": "hr",
+			"name": "HR"
+		},
+		{
+			"externalReferenceCode": "DGE_FAQ_CATEGORY_IT",
+			"key": "it",
+			"name": "IT"
+		},
+		{
+			"externalReferenceCode": "DGE_FAQ_CATEGORY_FINANCE",
+			"key": "finance",
+			"name": "Finance"
+		},
+		{
+			"externalReferenceCode": "DGE_FAQ_CATEGORY_GENERAL",
+			"key": "general",
+			"name": "General"
+		},
+		{
+			"externalReferenceCode": "DGE_FAQ_CATEGORY_FACILITIES",
+			"key": "facilities",
+			"name": "Facilities"
+		}
+	]
+}

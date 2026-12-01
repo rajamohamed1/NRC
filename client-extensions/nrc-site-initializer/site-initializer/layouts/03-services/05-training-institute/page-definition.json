@@ -1,0 +1,143 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Training institute"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "In the 2020s NRC launched an institute to train professionals and advance research in addiction treatment and prevention."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-towers.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-split",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"background": "tint"
+					},
+					"fragmentFields": [
+						{
+							"id": "eyebrow",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Training institute"
+									}
+								}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "What NRC offers"
+									}
+								}
+							}
+						},
+						{
+							"id": "body",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "<p class=\"lede\">In the 2020s NRC launched an institute to train professionals and advance research in addiction treatment and prevention. Building skills and capacity in addiction and mental health is one of NRC’s seven strategic objectives.</p>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><a class=\"handover handover--tamm rv\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/RequestAddictionRecoveryTraining\" target=\"_blank\" rel=\"noopener\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Training for your organisation</p><h2>Request specialised training</h2><p>For organisations and professionals. You complete the request on TAMM.</p><span class=\"btn btn--tamm btn--tamm-w\">Request specialised training<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></a></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

@@ -1,0 +1,228 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-home-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"poster": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Video/home-poster.jpg$]",
+						"videoMp4": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Video/home.mp4$]",
+						"videoWebm": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Video/home.webm$]"
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Supportive family, safe community."
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "The National Rehabilitation Center (NRC) gives hope to people living with addiction, with prevention, treatment and rehabilitation."
+									}
+								}
+							}
+						},
+						{
+							"id": "ask",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<div class=\"hask__row\"><span class=\"hask__falcon\" aria-hidden=\"true\"><canvas class=\"zorb\" data-size=\"34\"></canvas></span><label for=\"hero-q\" class=\"sr-only\">Search or ask the assistant</label><input id=\"hero-q\" type=\"text\" name=\"q\" autocomplete=\"off\" placeholder=\"Search or ask: book an assessment, signs of addiction\"></div>\n  <div class=\"hask__row hask__foot\"><div class=\"hask__chips\"><button type=\"button\" data-ask-q=\"How do I book an assessment?\">How do I book an assessment?</button><button type=\"button\" data-ask-q=\"Is my treatment confidential?\">Is my treatment confidential?</button><button type=\"button\" data-ask-q=\"What are the signs of addiction?\">What are the signs of addiction?</button></div><div class=\"hask__acts\"><button type=\"button\" class=\"hask__voice\" aria-pressed=\"false\" aria-label=\"Ask by voice\" hidden=\"\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3\"></path></svg></button><button type=\"submit\" class=\"hask__send\" aria-label=\"Ask\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l7-7 7 7M12 19V5\"></path></svg></button></div></div>"
+									}
+								}
+							}
+						},
+						{
+							"id": "startHere",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<span class=\"hero-sos__h\">Start here</span><a href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/BookanAppointmentforMedicalObservation\" target=\"_blank\" rel=\"noopener\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"></rect><path d=\"M16 2v4M8 2v4M3 10h18\"></path></svg><span>Book an assessment</span><span class=\"sr-only\"> on TAMM (opens in a new tab)</span></a><a href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/RequestaSpecialisedConsultationonAddiction\" target=\"_blank\" rel=\"noopener\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21C1.99992 19.4603 2.44413 17.9533 3.27935 16.6599C4.11456 15.3664 5.30527 14.3415 6.7086 13.708C8.11193 13.0746 9.66824 12.8595 11.1908 13.0887C12.7133 13.3178 14.1373 13.9815 15.292 15M16 19L18 21L22 17M15 8C15 10.7614 12.7614 13 10 13C7.23858 13 5 10.7614 5 8C5 5.23858 7.23858 3 10 3C12.7614 3 15 5.23858 15 8Z\"></path></svg><span>Request a consultation</span><span class=\"sr-only\"> on TAMM (opens in a new tab)</span></a><a href=\"tel:8002252\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22.0001 16.92V19.92C22.0012 20.1985 21.9441 20.4742 21.8326 20.7294C21.721 20.9845 21.5574 21.2136 21.3521 21.4019C21.1469 21.5901 20.9046 21.7335 20.6408 21.8227C20.377 21.9119 20.0974 21.9451 19.8201 21.92C16.7429 21.5856 13.7871 20.5342 11.1901 18.85C8.77388 17.3147 6.72539 15.2662 5.19006 12.85C3.50003 10.2412 2.4483 7.271 2.12006 4.18001C2.09507 3.90347 2.12793 3.62477 2.21656 3.36163C2.30518 3.09849 2.44763 2.85669 2.63482 2.65163C2.82202 2.44656 3.04986 2.28271 3.30385 2.17053C3.55783 2.05834 3.8324 2.00027 4.11006 2.00001H7.11006C7.59536 1.99523 8.06585 2.16708 8.43382 2.48354C8.80179 2.79999 9.04213 3.23945 9.11005 3.72001C9.23668 4.68007 9.47151 5.62273 9.81006 6.53001C9.9446 6.88793 9.97372 7.27692 9.89396 7.65089C9.81421 8.02485 9.62892 8.36812 9.36005 8.64001L8.09006 9.91001C9.51361 12.4136 11.5865 14.4865 14.0901 15.91L15.3601 14.64C15.6319 14.3711 15.9752 14.1859 16.3492 14.1061C16.7231 14.0263 17.1121 14.0555 17.4701 14.19C18.3773 14.5286 19.32 14.7634 20.2801 14.89C20.7658 14.9585 21.2095 15.2032 21.5266 15.5775C21.8437 15.9518 22.0122 16.4296 22.0001 16.92Z\"></path></svg><b>800 2252</b><span>Toll-free</span></a>"
+									}
+								}
+							}
+						},
+						{
+							"id": "note",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "You can request an appointment without using your own account. A relative or friend can book the appointment for you."
+									}
+								}
+							}
+						},
+						{
+							"id": "featured",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<div class=\"hnews\" role=\"region\" aria-label=\"Featured from NRC\" data-items=\"[{&quot;tag&quot;: &quot;Campaign&quot;, &quot;title&quot;: &quot;Supportive family, safe community · International Day Against Drug Abuse, 26 June&quot;, &quot;href&quot;: &quot;/web/nrc-website/prevention-and-awareness&quot;}, {&quot;tag&quot;: &quot;News&quot;, &quot;title&quot;: &quot;NRC marks the International Day Against Drug Abuse with events from 24 to 28 June&quot;, &quot;href&quot;: &quot;/web/nrc-website/news&quot;}, {&quot;tag&quot;: &quot;News&quot;, &quot;title&quot;: &quot;NRC concludes its participation in the sixth Sakina Integrated Mental Health Conference&quot;, &quot;href&quot;: &quot;/web/nrc-website/news&quot;}, {&quot;tag&quot;: &quot;News&quot;, &quot;title&quot;: &quot;NRC earns three-year CARF accreditation&quot;, &quot;href&quot;: &quot;/web/nrc-website/achievements&quot;}]\"><a class=\"hnews__link\" href=\"/web/nrc-website/prevention-and-awareness\" aria-live=\"off\"><span class=\"hnews__tag\">Campaign</span><span class=\"hnews__title\">Supportive family, safe community · International Day Against Drug Abuse, 26 June</span><span class=\"hnews__read\" aria-hidden=\"true\">Read<svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"></path></svg></span></a><span class=\"hnews__prog\" aria-hidden=\"true\"></span><span class=\"hnews__pos\">1 / 4</span><button type=\"button\" class=\"hnews__btn\" data-dir=\"-1\" aria-label=\"Previous announcement\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button><button type=\"button\" class=\"hnews__btn\" data-dir=\"1\" aria-label=\"Next announcement\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white deal-sec\" aria-labelledby=\"start-h\"><div class=\"deal\" data-deal=\"\"><div class=\"deal__stage\"><div class=\"wrap deal__head rv\"><h2 id=\"start-h\" class=\"h-gate\">Start here. <span>How can we help?</span></h2></div><div class=\"wrap doors rv-st\">\n  <a class=\"door door--photo door--visit\" href=\"/web/nrc-website/treatment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span>\n    <div class=\"door__top\"><span class=\"door__go\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></div><div class=\"door__txt\"><h3>I need help for myself</h3><p>Treatment and rehabilitation: what happens from your first visit</p></div></a>\n  <a class=\"door door--photo\" href=\"/web/nrc-website/treatment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span>\n    <div class=\"door__top\"><span class=\"door__go\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></div><div class=\"door__txt\"><h3>I am worried about someone</h3><p>How a relative or friend can book an assessment for them</p></div></a>\n  <a class=\"door door--photo\" href=\"/web/nrc-website/understanding-addiction\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span>\n    <div class=\"door__top\"><span class=\"door__go\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></div><div class=\"door__txt\"><h3>I want to protect my children or students</h3><p>Understanding addiction: signs, substances and prevention</p></div></a>\n</div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Services</p><h2 class=\"h-sec\">Our services. Each one continues on TAMM.</h2></div><a class=\"btn\" href=\"/web/nrc-website/services\">All services<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div><div class=\"ptrack ptrack--3 rv\" tabindex=\"0\" aria-label=\"Our services, scroll sideways or use the arrow buttons\" data-track=\"\"><a class=\"card card--white\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/BookanAppointmentforMedicalObservation\" target=\"_blank\" rel=\"noopener\"><div class=\"card__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"chip chip--tamm\"><span class=\"sr-only\">Apply on </span><img class=\"tamm-logo\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/tamm-color.svg$]\" alt=\"TAMM\" width=\"58\" height=\"15\"></span></div>\n  <div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Service on TAMM</span></div><h3 class=\"card__title\">Book an appointment for assessment</h3><p class=\"card__text\">Anyone living in the UAE. A relative or friend can book for you.</p><div class=\"card__foot\"><span class=\"btn btn--tamm\">Start service<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div></div></a><a class=\"card card--white\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/RequestaSpecialisedConsultationonAddiction\" target=\"_blank\" rel=\"noopener\"><div class=\"card__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-cloud.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"chip chip--tamm\"><span class=\"sr-only\">Apply on </span><img class=\"tamm-logo\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/tamm-color.svg$]\" alt=\"TAMM\" width=\"58\" height=\"15\"></span></div>\n  <div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Service on TAMM</span></div><h3 class=\"card__title\">Request a specialised consultation about addiction</h3><p class=\"card__text\">Any UAE resident. A specialist calls you within 24 hours.</p><div class=\"card__foot\"><span class=\"btn btn--tamm\">Start service<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div></div></a><a class=\"card card--white\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/RequestMedicalReport\" target=\"_blank\" rel=\"noopener\"><div class=\"card__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"chip chip--tamm\"><span class=\"sr-only\">Apply on </span><img class=\"tamm-logo\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/tamm-color.svg$]\" alt=\"TAMM\" width=\"58\" height=\"15\"></span></div>\n  <div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Service on TAMM</span></div><h3 class=\"card__title\">Request a medical report</h3><p class=\"card__text\">For patients. UAE PASS sign-in required.</p><div class=\"card__foot\"><span class=\"btn btn--tamm\">Start service<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div></div></a><a class=\"card card--white\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/RequestatoWhomItMayConcernCertificateNRC\" target=\"_blank\" rel=\"noopener\"><div class=\"card__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"chip chip--tamm\"><span class=\"sr-only\">Apply on </span><img class=\"tamm-logo\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/tamm-color.svg$]\" alt=\"TAMM\" width=\"58\" height=\"15\"></span></div>\n  <div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Service on TAMM</span></div><h3 class=\"card__title\">Request a To Whom It May Concern certificate</h3><p class=\"card__text\">For patients.</p><div class=\"card__foot\"><span class=\"btn btn--tamm\">Start service<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div></div></a><a class=\"card card--white\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/RequestAddictionRecoveryTraining\" target=\"_blank\" rel=\"noopener\"><div class=\"card__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-etihad-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"chip chip--tamm\"><span class=\"sr-only\">Apply on </span><img class=\"tamm-logo\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/tamm-color.svg$]\" alt=\"TAMM\" width=\"58\" height=\"15\"></span></div>\n  <div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Service on TAMM</span></div><h3 class=\"card__title\">Request specialised training in addiction</h3><p class=\"card__text\">For organisations and professionals.</p><div class=\"card__foot\"><span class=\"btn btn--tamm\">Start service<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div></div></a><a class=\"card card--white\" href=\"https://www.tamm.abudhabi/en/life-events/individual/WorkEducation/Workshops-Training/RequestAwarenessWorkshop\" target=\"_blank\" rel=\"noopener\"><div class=\"card__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"chip chip--tamm\"><span class=\"sr-only\">Apply on </span><img class=\"tamm-logo\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/tamm-color.svg$]\" alt=\"TAMM\" width=\"58\" height=\"15\"></span></div>\n  <div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Service on TAMM</span></div><h3 class=\"card__title\">Request an awareness workshop</h3><p class=\"card__text\">Companies, government entities and schools in the UAE.</p><div class=\"card__foot\"><span class=\"btn btn--tamm\">Start service<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div></div></a></div><div class=\"ptrack__nav\"><button type=\"button\" class=\"r3-btn\" data-tdir=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button><span class=\"r3-count\" aria-live=\"polite\" data-tcount=\"\">1 / 6</span><button type=\"button\" class=\"r3-btn\" data-tdir=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--alt xsec\" aria-labelledby=\"work-h\"><div class=\"wrap\">\n  <div class=\"xhead rv-st\"><p class=\"eyebrow\">Treatment and rehabilitation</p><h2 id=\"work-h\" class=\"h-big\">Care for every stage of recovery. <span>Programmes, and plain answers about addiction.</span></h2></div>\n  <div class=\"xstats rv-st\" style=\"--n:4\"><div class=\"xstat\"><b>2002</b><span>NRC established</span></div><div class=\"xstat\"><b>7</b><span>Buildings at Shakhbout City</span></div><div class=\"xstat\"><b>169</b><span>Inpatient beds for men and women</span></div><div class=\"xstat xstat--dark\"><b>3 years</b><span>CARF accreditation, 2025</span></div></div>\n  <div class=\"xrow rv-st\">\n  <a class=\"xc\" href=\"/web/nrc-website/treatment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"xc__sq xc__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span><div class=\"xc__top\"><span class=\"chip\">Treatment and rehabilitation</span></div><div class=\"xc__end\"><div class=\"xc__txt\"><h3>Treatment programmes</h3></div><div class=\"xc__bar\"><span>Assessment, outpatient and inpatient programmes, and aftercare.</span></div></div></a>\n  <a class=\"xc\" href=\"/web/nrc-website/facilities\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"xc__sq xc__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span><div class=\"xc__top\"><span class=\"chip\">Treatment and rehabilitation</span></div><div class=\"xc__end\"><div class=\"xc__txt\"><h3>Supportive rehabilitation programmes</h3><p>Programmes that strengthen psychological and behavioural skills alongside treatment.</p></div></div></a>\n  <a class=\"xc\" href=\"/web/nrc-website/understanding-addiction\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"xc__sq xc__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span><div class=\"xc__top\"><span class=\"chip\">Understanding addiction</span></div><div class=\"xc__end\"><div class=\"xc__txt\"><h3>What is addiction?</h3><p>What it is, the risk factors, the stages, and the signs to look for.</p></div></div></a>\n  </div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white rsec\" aria-labelledby=\"ring-h\"><div class=\"wrap\">\n  <div class=\"rhead rv-st\"><p class=\"eyebrow\">News and events</p><div class=\"rhead__row\"><h2 id=\"ring-h\" class=\"h-big\">Latest from NRC. <span>News, and the events NRC took part in.</span></h2><a class=\"btn\" href=\"/web/nrc-website/news\">News and events<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div>\n  <div class=\"r3 rv\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Latest from NRC\">\n  <div class=\"r3-stage\" tabindex=\"0\" aria-label=\"Latest from NRC, use the left and right arrow keys\"><div class=\"r3-ring\">\n  <a class=\"r3c\" href=\"/web/nrc-website/news\" data-ri=\"0\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-corniche.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-corniche.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-corniche.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><div class=\"r3c__top\"><span class=\"chip\">News</span></div><div class=\"r3c__end\"><p class=\"r3c__date\">24 Jun</p><h3>NRC marks the International Day Against Drug Abuse with events from 24 to 28 June</h3><span class=\"btn btn--white\">View all news<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div></a>\n  <a class=\"r3c\" href=\"/web/nrc-website/events#ev-nrc-welcomes-h-e-sheikh-zayed-bin-hamad-al-nahyan\" data-ri=\"1\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><div class=\"r3c__top\"><span class=\"chip\">Event</span></div><div class=\"r3c__end\"><p class=\"r3c__date\">3 Aug 2025</p><h3>NRC welcomes H.E. Sheikh Zayed bin Hamad Al Nahyan</h3><span class=\"btn btn--white\">See the event<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div></a>\n  <a class=\"r3c\" href=\"/web/nrc-website/news\" data-ri=\"2\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><div class=\"r3c__top\"><span class=\"chip\">News</span></div><div class=\"r3c__end\"><p class=\"r3c__date\">16 Feb 2026</p><h3>NRC concludes its participation in the sixth Sakina Integrated Mental Health Conference</h3><span class=\"btn btn--white\">Read the article<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div></a>\n  <a class=\"r3c\" href=\"/web/nrc-website/events\" data-ri=\"3\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><div class=\"r3c__top\"><span class=\"chip\">Event</span></div><div class=\"r3c__end\"><p class=\"r3c__date\">2 Dec 2024</p><h3>UAE National Day</h3><span class=\"btn btn--white\">See the event<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div></a>\n  <a class=\"r3c\" href=\"/web/nrc-website/news\" data-ri=\"4\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><div class=\"r3c__top\"><span class=\"chip\">News</span></div><div class=\"r3c__end\"><p class=\"r3c__date\">7 Jul 2025</p><h3>From drug addiction to advocacy: a recovery story from NRC</h3><span class=\"btn btn--white\">View all news<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div></a>\n  <a class=\"r3c\" href=\"/web/nrc-website/events#ev-commemoration-day\" data-ri=\"5\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-etihad-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-etihad-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-etihad-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><div class=\"r3c__top\"><span class=\"chip\">Event</span></div><div class=\"r3c__end\"><p class=\"r3c__date\">30 Nov 2024</p><h3>Commemoration Day</h3><span class=\"btn btn--white\">See the event<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div></a>\n  </div></div>\n  <div class=\"r3-nav\"><button type=\"button\" class=\"r3-btn\" data-dir=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button><span class=\"r3-count\" aria-live=\"polite\">1 / 6</span><button type=\"button\" class=\"r3-btn\" data-dir=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div>\n  </div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"split\"><div class=\"stack-12 rv\"><p class=\"eyebrow\">About NRC</p><h2 class=\"h-sec\">Hope for people living with addiction</h2></div>\n      <div class=\"stack-24 rv\"><p class=\"lede\">NRC was established in 2002 on the directives of the late Sheikh Zayed bin Sultan Al Nahyan to give hope to people living with addiction. It keeps developing its services using the latest scientific methods of addiction treatment.</p>\n      <div class=\"btns\"><a class=\"btn\" href=\"/web/nrc-website/about\">Read more about NRC<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Our staff</p><h2 class=\"h-sec\">The people who care for you</h2></div><a class=\"btn\" href=\"/web/nrc-website/treatment-team\">Meet the treatment team<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div><div class=\"ptrack ptrack--4 rv\" tabindex=\"0\" aria-label=\"Our staff, scroll sideways or use the arrow buttons\" data-track=\"\"><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>AA</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Amal Alghafri</a></h3><p class=\"person__role\">Organization Development Department Director</p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>Master’s in International Business, University of Wollongong (2006); bachelor’s in applied science, HCT.</p></details></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>MA</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Dr. Mohammed Aljneibi</a></h3><p class=\"person__role\">Consultant Psychiatrist<span class=\"ptag\">Treatment team</span></p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>Arab Board-certified psychiatrist. Treats general adult psychiatry and addiction with co-occurring conditions.</p></details></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>KS</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Dr. Khalid Saran</a></h3><p class=\"person__role\">Specialist Internal Medicine<span class=\"ptag\">Treatment team</span></p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>MRCP (UK) and Arab Board in internal medicine. Worked at Al Ain Hospital from 2006 to 2014.</p></details></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>AA</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Dr. Ahmed Yousif Ali</a></h3><p class=\"person__role\">Head, Psychiatry Department<span class=\"ptag\">Treatment team</span></p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>Consultant psychiatrist. Graduated from the University of Khartoum and trained at St George’s Hospital Medical School, University of London. Joined NRC in 2002.</p></details></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>MS</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Dr. Mansour M. Shawky</a></h3><p class=\"person__role\">Consultant Psychiatrist<span class=\"ptag\">Treatment team</span></p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>Medicine at Assiut University (1998), master’s in neurology and psychiatry (2003), then two years at UCLA training in addiction psychiatry.</p></details></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>SM</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Dr. Samya Mohammed Al Mamari</a></h3><p class=\"person__role\">Acting Medical Services Sector Director</p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>BSc in nursing, University of Sharjah; Master of Quality Management, University of Wollongong in Dubai (2007); Master of Public Health (2011).</p></details></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>AE</span></div>\n      <div class=\"person__tx\"><h3><a href=\"/web/nrc-website/our-staff\">Dr. Abuelgasim Elrasheed</a></h3><p class=\"person__role\">Laboratory Supervisor<span class=\"ptag\">Treatment team</span></p>\n      <details class=\"bio\" style=\"margin-top:auto\"><summary>Biography</summary><p>Joined NRC in January 2012 as clinical scientist and laboratory supervisor. Specialty certificate in clinical chemistry (doctorate), Medical University of Sofia.</p></details></div></div></div><div class=\"ptrack__nav\"><button type=\"button\" class=\"r3-btn\" data-tdir=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button><span class=\"r3-count\" aria-live=\"polite\" data-tcount=\"\">1 / 7</span><button type=\"button\" class=\"r3-btn\" data-tdir=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-plain-master"
+		}
+	},
+	"version": 1.1
+}

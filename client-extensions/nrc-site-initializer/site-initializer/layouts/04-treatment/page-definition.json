@@ -1,0 +1,180 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-landing-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Treatment and rehabilitation"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "NRC provides full addiction treatment and rehabilitation. It starts with a thorough assessment, led by a team from several specialties."
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"cw\" data-cw=\"\" aria-label=\"Good to know\"><div class=\"cw__pin\"><div class=\"wrap cw__in\"><div class=\"cw__copy stack-16 rv\"><p class=\"eyebrow\">Good to know</p><p class=\"statement statement--big\">Before your first visit</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"/web/nrc-website/faq\">Frequently asked questions<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div><div class=\"cw__pager\" role=\"group\" aria-label=\"Cards\"><button type=\"button\" class=\"cw__dot\" aria-label=\"Show NRC does not share a patient’s identity with anyone\" aria-current=\"true\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show A relative or friend can book for you\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show You can come without an appointment; patients with appointments are seen first\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Services are free for UAE nationals; fees apply for others. Call 800 2252 for details\" aria-current=\"false\"></button></div></div><div class=\"cw__stage\"><div class=\"cw__drum\"><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"NRC does not share a patient’s identity with anyone\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 12L11 14L15 10M20 13C20 18 16.5 20.5 12.34 21.95C12.1222 22.0238 11.8855 22.0203 11.67 21.94C7.5 20.5 4 18 4 13V6.00002C4 5.73481 4.10536 5.48045 4.29289 5.29292C4.48043 5.10538 4.73478 5.00002 5 5.00002C7 5.00002 9.5 3.80002 11.24 2.28002C11.4519 2.09902 11.7214 1.99957 12 1.99957C12.2786 1.99957 12.5481 2.09902 12.76 2.28002C14.51 3.81002 17 5.00002 19 5.00002C19.2652 5.00002 19.5196 5.10538 19.7071 5.29292C19.8946 5.48045 20 5.73481 20 6.00002V13Z\"></path></svg></span><span class=\"cw__k\">Point 01 / 04</span></div><div class=\"cw__body\"><h3>NRC does not share a patient’s identity with anyone</h3></div></div><div class=\"cw__card cw__card--b\" tabindex=\"0\" aria-label=\"A relative or friend can book for you\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--d\"></span><span class=\"cw__art cw__art--f\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 21V19C16 17.9391 15.5786 16.9217 14.8284 16.1716C14.0783 15.4214 13.0609 15 12 15H6C4.93913 15 3.92172 15.4214 3.17157 16.1716C2.42143 16.9217 2 17.9391 2 19V21M22 21V19C21.9993 18.1137 21.7044 17.2528 21.1614 16.5523C20.6184 15.8519 19.8581 15.3516 19 15.13M16 3.13C16.8604 3.3503 17.623 3.8507 18.1676 4.55231C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89317 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z\"></path></svg></span><span class=\"cw__k\">Point 02 / 04</span></div><div class=\"cw__body\"><h3>A relative or friend can book for you</h3></div></div><div class=\"cw__card cw__card--c\" tabindex=\"0\" aria-label=\"You can come without an appointment; patients with appointments are seen first\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--o\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 21V13C15 12.7348 14.8946 12.4804 14.7071 12.2929C14.5196 12.1054 14.2652 12 14 12H10C9.73478 12 9.48043 12.1054 9.29289 12.2929C9.10536 12.4804 9 12.7348 9 13V21M3 10C2.99993 9.70907 3.06333 9.42162 3.18579 9.15771C3.30824 8.89381 3.4868 8.65979 3.709 8.472L10.709 2.473C11.07 2.16791 11.5274 2.00052 12 2.00052C12.4726 2.00052 12.93 2.16791 13.291 2.473L20.291 8.472C20.5132 8.65979 20.6918 8.89381 20.8142 9.15771C20.9367 9.42162 21.0001 9.70907 21 10V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V10Z\"></path></svg></span><span class=\"cw__k\">Point 03 / 04</span></div><div class=\"cw__body\"><h3>You can come without an appointment; patients with appointments are seen first</h3></div></div><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"Services are free for UAE nationals; fees apply for others. Call 800 2252 for details\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3\"></path><path d=\"M21 12h-5a2 2 0 0 0 0 4h5z\"></path></svg></span><span class=\"cw__k\">Point 04 / 04</span></div><div class=\"cw__body\"><h3>Services are free for UAE nationals; fees apply for others. Call 800 2252 for details</h3></div></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white cf\" aria-labelledby=\"cf-step-h\"><div class=\"wrap\">\n  <div class=\"cf__head rv-st\"><div class=\"stack-12\"><p class=\"eyebrow\">Your assessment</p><h2 class=\"h-sec\" id=\"cf-step-h\">Six assessments, one team</h2></div><div class=\"stack-16\" style=\"justify-items:start\"><p class=\"cf__sub\">Each one looks at their own area, so the team understands your health, psychological and social needs.</p></div></div>\n  <div class=\"cf__stage\" data-fan=\"\" aria-roledescription=\"carousel\" aria-label=\"Six assessments, one team\" tabindex=\"0\"><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"0\" aria-label=\"Step 01: Welcome\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Step 01</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Welcome</span><span class=\"cf__d\">Patient affairs staff greet and guide you and your family</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"1\" aria-label=\"Step 02: Nursing assessment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Step 02</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Nursing assessment</span><span class=\"cf__d\">A nurse checks your general health and vital signs</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"2\" aria-label=\"Step 03: Psychiatric assessment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Step 03</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Psychiatric assessment</span><span class=\"cf__d\">A psychiatrist completes a full assessment</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"3\" aria-label=\"Step 04: Psychological assessment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Step 04</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Psychological assessment</span><span class=\"cf__d\">A clinical psychologist completes the evaluation and any tests</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"4\" aria-label=\"Step 05: Medical assessment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Step 05</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Medical assessment</span><span class=\"cf__d\">A doctor checks for acute or chronic health problems</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"5\" aria-label=\"Step 06: Social assessment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Step 06</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Social assessment</span><span class=\"cf__d\">A social worker looks at your family, social and financial background</span></span></button></div>\n  <div class=\"cf__bar\"><p class=\"cf__desc\" aria-live=\"polite\"><b></b><span></span></p><div class=\"cf__ctrl\"><button type=\"button\" class=\"cf__btn\" data-cf-step=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button>\n  <button type=\"button\" class=\"cf__btn\" data-cf-pause=\"\" aria-pressed=\"false\" aria-label=\"Pause the cards\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect></svg></button><button type=\"button\" class=\"cf__btn\" data-cf-step=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div></div>\n  <ol class=\"cf__data\" hidden=\"\"><li>Patient affairs staff greet and guide you and your family</li><li>A nurse checks your general health and vital signs</li><li>A psychiatrist completes a full assessment</li><li>A clinical psychologist completes the evaluation and any tests</li><li>A doctor checks for acute or chronic health problems</li><li>A social worker looks at your family, social and financial background</li></ol></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"split\"><div class=\"stack-12 rv\"><p class=\"eyebrow\">Your treatment plan</p><h2 class=\"h-sec\">A plan made for you</h2></div>\n      <div class=\"stack-24 rv\"><p class=\"lede\">After the assessment, the team refers you to the department or facility that best fits your needs and stays in touch with the receiving team, so care continues without a gap. In an emergency, you are referred straight to the emergency department.</p></div></div>\n      <div style=\"margin-top:48px\"><div class=\"grid g3 flipin\" data-flipin=\"\"><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Step 01</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 14H13C13.5304 14 14.0391 13.7893 14.4142 13.4142C14.7893 13.0391 15 12.5304 15 12C15 11.4696 14.7893 10.9609 14.4142 10.5858C14.0391 10.2107 13.5304 10 13 10H10C9.4 10 8.9 10.2 8.6 10.6L3 16M7 20L8.6 18.6C8.9 18.2 9.4 18 10 18H14C15.1 18 16.1 17.6 16.8 16.8L21.4 12.4C21.7859 12.0353 22.0111 11.5323 22.0261 11.0016C22.0411 10.4708 21.8447 9.95589 21.48 9.57C21.1153 9.18411 20.6123 8.95889 20.0816 8.94389C19.5508 8.92889 19.0359 9.12533 18.65 9.49L14.45 13.39M2 15L8 21M19.5 8.5C20.2 7.8 21 6.9 21 5.8C21.0699 5.18893 20.9314 4.57216 20.6069 4.04964C20.2825 3.52712 19.7911 3.12947 19.2124 2.92114C18.6337 2.71281 18.0016 2.706 17.4185 2.90182C16.8355 3.09763 16.3356 3.4846 16 4C15.643 3.52458 15.143 3.17613 14.5735 3.00578C14.0039 2.83544 13.3947 2.85219 12.8353 3.05356C12.2759 3.25494 11.7958 3.63034 11.4655 4.12465C11.1352 4.61896 10.972 5.20614 11 5.8C11 7 11.8 7.8 12.5 8.6L16 12L19.5 8.5Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Build trust</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">A therapeutic relationship with you</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Step 02</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 4H18C18.5304 4 19.0391 4.21071 19.4142 4.58579C19.7893 4.96086 20 5.46957 20 6V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22H6C5.46957 22 4.96086 21.7893 4.58579 21.4142C4.21071 21.0391 4 20.5304 4 20V6C4 5.46957 4.21071 4.96086 4.58579 4.58579C4.96086 4.21071 5.46957 4 6 4H8M9 14L11 16L15 12M9 2H15C15.5523 2 16 2.44772 16 3V5C16 5.55228 15.5523 6 15 6H9C8.44772 6 8 5.55228 8 5V3C8 2.44772 8.44772 2 9 2Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Comprehensive history</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Substance use, mental and physical health, and social context</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Step 03</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 21V19C16 17.9391 15.5786 16.9217 14.8284 16.1716C14.0783 15.4214 13.0609 15 12 15H6C4.93913 15 3.92172 15.4214 3.17157 16.1716C2.42143 16.9217 2 17.9391 2 19V21M22 21V19C21.9993 18.1137 21.7044 17.2528 21.1614 16.5523C20.6184 15.8519 19.8581 15.3516 19 15.13M16 3.13C16.8604 3.3503 17.623 3.8507 18.1676 4.55231C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89317 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Treatment plan</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">A plan from the whole team, made for you</p></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--alt flow\" aria-labelledby=\"flow-h\"><div class=\"wrap\"><h2 id=\"flow-h\" class=\"h-sec rv\">Treatment and rehabilitation</h2></div>\n  <div class=\"flow__track rv\" tabindex=\"0\" aria-label=\"Pages in this section, scroll sideways or use the arrow keys\">\n  <a class=\"flow__card\" href=\"/web/nrc-website/medical-and-psychological-assessment\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Medical and psychological assessment</b><span>The first step of outpatient care</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/follow-up-visits\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Follow-up visits</b><span>Regular appointments after the first phase</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/matrix-programme\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Matrix relapse prevention programme</b><span>A structured outpatient programme</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/aftercare\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Aftercare programme</b><span>Support after treatment ends</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/detox-programme\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Detox programme</b><span>Manage withdrawal safely</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/stabilisation-unit\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-cloud.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Stabilisation unit</b><span>Managing intoxication and withdrawal</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/motivational-programmes\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Motivational programmes</b><span>For the later stages of recovery</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/inpatient-relapse-prevention\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Inpatient relapse prevention programme</b><span>A 4-week inpatient programme</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/facilities\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Facilities and supportive programmes</b><span>Library, gym, majlis, garden and more</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/patient-stories\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Patient stories</b><span>People who recovered at NRC</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  <a class=\"flow__card\" href=\"/web/nrc-website/patient-rights\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"flow__txt\"><b>Patient rights and responsibilities</b><span>Your rights, and what we ask of you</span><span class=\"btn btn--white flow__btn\" aria-hidden=\"true\">Read more<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></span></a>\n  </div>\n  <div class=\"flow__nav\"><button type=\"button\" class=\"r3-btn\" data-dir=\"-1\" aria-label=\"Previous page\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button><span class=\"r3-count flow__count\" aria-live=\"polite\">1 / 11</span><button type=\"button\" class=\"r3-btn\" data-dir=\"1\" aria-label=\"Next page\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div>\n</section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Ready for the first step?</p><h2>Book an assessment</h2><p>NRC calls you to confirm. You can ask without using your own account, and a relative or friend can book for you.</p><div class=\"btns\"><a class=\"btn btn--tamm\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/BookanAppointmentforMedicalObservation\" target=\"_blank\" rel=\"noopener\">Book an assessment<span class=\"sr-only\"> (opens in a new tab)</span><span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></a><a class=\"btn btn--white\" href=\"tel:8002252\">Call 800 2252, toll-free<span class=\"disc\"><svg class=\"act-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

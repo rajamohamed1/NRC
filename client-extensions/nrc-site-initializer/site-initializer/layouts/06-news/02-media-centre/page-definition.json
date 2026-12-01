@@ -1,0 +1,98 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Media centre"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Photos, videos, sounds and awareness films from NRC."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"filters\" style=\"margin-bottom:32px\"><a class=\"filter\" href=\"/web/nrc-website/news\" style=\"text-decoration:none\">News</a><a class=\"filter\" href=\"/web/nrc-website/events\" style=\"text-decoration:none\">Events</a><a class=\"filter\" href=\"/web/nrc-website/media-centre\" style=\"text-decoration:none\" aria-pressed=\"true\" aria-current=\"page\">Media centre</a></div><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Media centre</p><h2 class=\"h-sec\">Photos, videos, sounds and films</h2></div></div><div class=\"sec-head\" style=\"align-items:center\"><div class=\"filters\" data-filters=\"mc\"><button class=\"filter\" type=\"button\" data-f=\"all\" aria-pressed=\"true\">All</button><button class=\"filter\" type=\"button\" data-f=\"photos\" aria-pressed=\"false\">Photos</button><button class=\"filter\" type=\"button\" data-f=\"videos\" aria-pressed=\"false\">Videos</button><button class=\"filter\" type=\"button\" data-f=\"sounds\" aria-pressed=\"false\">Sounds</button><button class=\"filter\" type=\"button\" data-f=\"films\" aria-pressed=\"false\">Awareness films</button></div><span class=\"muted\" data-count=\"mc\">7 items</span></div>\n      <div class=\"grid g4 rv-st\" id=\"mc\"><div class=\"card card--white mc\" data-cat=\"photos\"><div class=\"mc__art mc__art--ph\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-cloud.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Photos</span></div><h3 class=\"card__title\">Exhibitions and events, October 2025</h3><p class=\"card__text\">48 photos on four pages</p><div class=\"card__foot\"><a class=\"btn\" href=\"#\" data-soon=\"\" style=\"pointer-events:auto\">View photos<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div><div class=\"card card--white mc\" data-cat=\"videos\"><div class=\"mc__art mc__art--ph\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mc__play\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 5.5v13l11-6.5z\"></path></svg></span></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Videos</span></div><h3 class=\"card__title\">NRC exhibition highlights</h3><p class=\"card__text\">4 November 2025 · video on the website</p><div class=\"card__foot\"><a class=\"btn\" href=\"#\" data-soon=\"\" style=\"pointer-events:auto\">Watch<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div><div class=\"card card--white mc\" data-cat=\"videos\"><div class=\"mc__art mc__art--ph\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mc__play\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 5.5v13l11-6.5z\"></path></svg></span></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Videos</span></div><h3 class=\"card__title\">NRC on YouTube</h3><p class=\"card__text\">Six more videos</p><div class=\"card__foot\"><a class=\"btn\" href=\"https://www.youtube.com/user/nrcuae\" target=\"_blank\" rel=\"noopener\">Open YouTube<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></a></div></div></div><div class=\"card card--white mc\" data-cat=\"sounds\"><div class=\"mc__art mc__art--snd\" aria-hidden=\"true\"><span class=\"mc__wave\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class=\"mc__play\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 5.5v13l11-6.5z\"></path></svg></span></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Sounds</span></div><h3 class=\"card__title\">Audio 1</h3><p class=\"card__text\">Played from SoundCloud</p><div class=\"card__foot\"><a class=\"btn\" href=\"#\" data-soon=\"\" style=\"pointer-events:auto\">Listen<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div><div class=\"card card--white mc\" data-cat=\"sounds\"><div class=\"mc__art mc__art--snd\" aria-hidden=\"true\"><span class=\"mc__wave\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class=\"mc__play\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 5.5v13l11-6.5z\"></path></svg></span></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Sounds</span></div><h3 class=\"card__title\">Audio 2</h3><p class=\"card__text\">Played from SoundCloud</p><div class=\"card__foot\"><a class=\"btn\" href=\"#\" data-soon=\"\" style=\"pointer-events:auto\">Listen<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div><div class=\"card card--white mc\" data-cat=\"sounds\"><div class=\"mc__art mc__art--snd\" aria-hidden=\"true\"><span class=\"mc__wave\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class=\"mc__play\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 5.5v13l11-6.5z\"></path></svg></span></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Sounds</span></div><h3 class=\"card__title\">Audio 3</h3><p class=\"card__text\">Played from SoundCloud</p><div class=\"card__foot\"><a class=\"btn\" href=\"#\" data-soon=\"\" style=\"pointer-events:auto\">Listen<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div><div class=\"card card--white mc\" data-cat=\"films\"><div class=\"mc__art mc__art--ph\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mc__play\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 5.5v13l11-6.5z\"></path></svg></span></div><div class=\"card__body\"><div class=\"card__meta\"><span class=\"type\">Awareness films</span></div><h3 class=\"card__title\">Awareness film</h3><p class=\"card__text\">October 2025 · a file on the website</p><div class=\"card__foot\"><a class=\"btn\" href=\"#\" data-soon=\"\" style=\"pointer-events:auto\">Watch<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

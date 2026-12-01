@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "An 8-week inpatient programme for adult men referred by the criminal justice system."
+	},
+	"friendlyURL": "/motivational-programme-involuntary",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Motivational programme: involuntary admission"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Motivational programme: involuntary admission"
+	},
+	"type": "Content"
+}

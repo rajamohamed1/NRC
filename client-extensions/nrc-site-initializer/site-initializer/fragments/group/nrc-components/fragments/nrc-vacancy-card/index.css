@@ -1,0 +1,8 @@
+#wrapper .nrc-vacancy .nrc-card__link {
+	color: inherit;
+	text-decoration: none;
+}
+
+#wrapper .nrc-vacancy .chip:empty {
+	display: none;
+}

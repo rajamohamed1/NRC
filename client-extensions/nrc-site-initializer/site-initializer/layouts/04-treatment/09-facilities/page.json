@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Library, gym, majlis, garden and more"
+	},
+	"friendlyURL": "/facilities",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Facilities and supportive programmes"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Facilities and supportive programmes"
+	},
+	"type": "Content"
+}

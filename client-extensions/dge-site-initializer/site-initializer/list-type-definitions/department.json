@@ -1,0 +1,36 @@
+{
+	"externalReferenceCode": "DGE_DEPARTMENT",
+	"name": "Department",
+	"listTypeEntries": [
+		{
+			"externalReferenceCode": "DGE_DEPARTMENT_ENGINEERING",
+			"key": "engineering",
+			"name": "Engineering"
+		},
+		{
+			"externalReferenceCode": "DGE_DEPARTMENT_HR",
+			"key": "hr",
+			"name": "HR"
+		},
+		{
+			"externalReferenceCode": "DGE_DEPARTMENT_FINANCE",
+			"key": "finance",
+			"name": "Finance"
+		},
+		{
+			"externalReferenceCode": "DGE_DEPARTMENT_SALES",
+			"key": "sales",
+			"name": "Sales"
+		},
+		{
+			"externalReferenceCode": "DGE_DEPARTMENT_OPERATIONS",
+			"key": "operations",
+			"name": "Operations"
+		},
+		{
+			"externalReferenceCode": "DGE_DEPARTMENT_IT",
+			"key": "it",
+			"name": "IT"
+		}
+	]
+}

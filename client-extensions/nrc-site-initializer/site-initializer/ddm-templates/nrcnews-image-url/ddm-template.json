@@ -1,0 +1,8 @@
+{
+	"className": "com.liferay.template.model.TemplateEntry",
+	"ddmTemplateKey": "NRCNEWS-IMAGE-URL",
+	"infoItemClassName": "[$OBJECT_DEFINITION_CLASS_NAME:NRCNews$]",
+	"infoItemKey": "",
+	"name": "NRC News Image URL",
+	"resourceClassName": "com.liferay.template.model.TemplateEntry"
+}

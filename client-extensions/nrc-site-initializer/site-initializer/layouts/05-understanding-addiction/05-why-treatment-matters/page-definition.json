@@ -1,0 +1,167 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Why treatment matters"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Whether treatment works and what its stages are."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"cw\" data-cw=\"\" aria-label=\"Why treatment matters\"><div class=\"cw__pin\"><div class=\"wrap cw__in\"><div class=\"cw__copy stack-16 rv\"><p class=\"eyebrow\">Why treatment matters</p><p class=\"statement statement--big\">Recovery is a journey back to physical, emotional and social wellbeing.</p><p class=\"cw__lede\">Does treatment work? Yes. It works best when it is shaped around the person and covers medical care, mental health, behaviour and social stability. Some people need more than one stage. Following the plan and finishing the programme improve results and lower the risk of relapse.</p><div class=\"cw__pager\" role=\"group\" aria-label=\"Cards\"><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Provide safe, medically supervised detox and manage withdrawal\" aria-current=\"true\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Help people stop using and stay in recovery, with personal treatment and relapse prevention\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Help people rebuild daily life: emotional stability, relationships, work and responsibilities\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Reduce serious risks: chronic illness, accidents and life-threatening harm\" aria-current=\"false\"></button></div></div><div class=\"cw__stage\"><div class=\"cw__drum\"><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"Provide safe, medically supervised detox and manage withdrawal\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 2v2M5 2v2\"></path><path d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\"></path><path d=\"M8 15a6 6 0 0 0 12 0v-3\"></path><circle cx=\"20\" cy=\"10\" r=\"2\"></circle></svg></span><span class=\"cw__k\">Treatment aims to 01 / 04</span></div><div class=\"cw__body\"><h3>Provide safe, medically supervised detox and manage withdrawal</h3></div></div><div class=\"cw__card cw__card--b\" tabindex=\"0\" aria-label=\"Help people stop using and stay in recovery, with personal treatment and relapse prevention\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--d\"></span><span class=\"cw__art cw__art--f\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 12L11 14L15 10M20 13C20 18 16.5 20.5 12.34 21.95C12.1222 22.0238 11.8855 22.0203 11.67 21.94C7.5 20.5 4 18 4 13V6.00002C4 5.73481 4.10536 5.48045 4.29289 5.29292C4.48043 5.10538 4.73478 5.00002 5 5.00002C7 5.00002 9.5 3.80002 11.24 2.28002C11.4519 2.09902 11.7214 1.99957 12 1.99957C12.2786 1.99957 12.5481 2.09902 12.76 2.28002C14.51 3.81002 17 5.00002 19 5.00002C19.2652 5.00002 19.5196 5.10538 19.7071 5.29292C19.8946 5.48045 20 5.73481 20 6.00002V13Z\"></path></svg></span><span class=\"cw__k\">Treatment aims to 02 / 04</span></div><div class=\"cw__body\"><h3>Help people stop using and stay in recovery, with personal treatment and relapse prevention</h3></div></div><div class=\"cw__card cw__card--c\" tabindex=\"0\" aria-label=\"Help people rebuild daily life: emotional stability, relationships, work and responsibilities\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--o\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 21V13C15 12.7348 14.8946 12.4804 14.7071 12.2929C14.5196 12.1054 14.2652 12 14 12H10C9.73478 12 9.48043 12.1054 9.29289 12.2929C9.10536 12.4804 9 12.7348 9 13V21M3 10C2.99993 9.70907 3.06333 9.42162 3.18579 9.15771C3.30824 8.89381 3.4868 8.65979 3.709 8.472L10.709 2.473C11.07 2.16791 11.5274 2.00052 12 2.00052C12.4726 2.00052 12.93 2.16791 13.291 2.473L20.291 8.472C20.5132 8.65979 20.6918 8.89381 20.8142 9.15771C20.9367 9.42162 21.0001 9.70907 21 10V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V10Z\"></path></svg></span><span class=\"cw__k\">Treatment aims to 03 / 04</span></div><div class=\"cw__body\"><h3>Help people rebuild daily life: emotional stability, relationships, work and responsibilities</h3></div></div><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"Reduce serious risks: chronic illness, accidents and life-threatening harm\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.22 12H9.5L10 11L12 15.5L14 8.5L15.5 12H20.77M19 14C20.49 12.54 22 10.79 22 8.5C22 7.04131 21.4205 5.64236 20.3891 4.61091C19.3576 3.57946 17.9587 3 16.5 3C14.74 3 13.5 3.5 12 5C10.5 3.5 9.26 3 7.5 3C6.04131 3 4.64236 3.57946 3.61091 4.61091C2.57946 5.64236 2 7.04131 2 8.5C2 10.8 3.5 12.55 5 14L12 21L19 14Z\"></path></svg></span><span class=\"cw__k\">Treatment aims to 04 / 04</span></div><div class=\"cw__body\"><h3>Reduce serious risks: chronic illness, accidents and life-threatening harm</h3></div></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white cf\" aria-labelledby=\"cf-stage-h\"><div class=\"wrap\">\n  <div class=\"cf__head rv-st\"><div class=\"stack-12\"><p class=\"eyebrow\">Stages of treatment</p><h2 class=\"h-sec\" id=\"cf-stage-h\">Five stages</h2></div><div class=\"stack-16\" style=\"justify-items:start\"><p class=\"cf__sub\">Some people need more than one stage. Choose one to read it.</p><div class=\"btns\" style=\"gap:12px\"><a class=\"btn btn--white\" href=\"/web/nrc-website/treatment\">Treatment and rehabilitation<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/detox-programme\">Detox programme<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/aftercare\">Aftercare programme<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div>\n  <div class=\"cf__stage\" data-fan=\"\" aria-roledescription=\"carousel\" aria-label=\"Five stages\" tabindex=\"0\"><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"0\" aria-label=\"Stage 01: Assessment, treatment planning and progress reviews\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Stage 01</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Assessment, treatment planning and progress reviews</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"1\" aria-label=\"Stage 02: Medically supervised detox\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Stage 02</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Medically supervised detox</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"2\" aria-label=\"Stage 03: Inpatient treatment and rehabilitation\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Stage 03</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Inpatient treatment and rehabilitation</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"3\" aria-label=\"Stage 04: Outpatient treatment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Stage 04</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Outpatient treatment</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"4\" aria-label=\"Stage 05: Recovery maintenance and relapse prevention\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Stage 05</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Recovery maintenance and relapse prevention</span></span></button></div>\n  <div class=\"cf__bar\"><p class=\"cf__desc\" aria-live=\"polite\"><b></b><span></span></p><div class=\"cf__ctrl\"><button type=\"button\" class=\"cf__btn\" data-cf-step=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button>\n  <button type=\"button\" class=\"cf__btn\" data-cf-pause=\"\" aria-pressed=\"false\" aria-label=\"Pause the cards\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect></svg></button><button type=\"button\" class=\"cf__btn\" data-cf-step=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div></div>\n  <ol class=\"cf__data\" hidden=\"\"><li>Assessment, treatment planning and progress reviews</li><li>Medically supervised detox</li><li>Inpatient treatment and rehabilitation</li><li>Outpatient treatment</li><li>Recovery maintenance and relapse prevention</li></ol></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Prevention</p><h2 class=\"h-sec\">Three levels</h2></div></div><div class=\"grid g3 flipin\" data-flipin=\"\"><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Primary</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 12L11 14L15 10M20 13C20 18 16.5 20.5 12.34 21.95C12.1222 22.0238 11.8855 22.0203 11.67 21.94C7.5 20.5 4 18 4 13V6.00002C4 5.73481 4.10536 5.48045 4.29289 5.29292C4.48043 5.10538 4.73478 5.00002 5 5.00002C7 5.00002 9.5 3.80002 11.24 2.28002C11.4519 2.09902 11.7214 1.99957 12 1.99957C12.2786 1.99957 12.5481 2.09902 12.76 2.28002C14.51 3.81002 17 5.00002 19 5.00002C19.2652 5.00002 19.5196 5.10538 19.7071 5.29292C19.8946 5.48045 20 5.73481 20 6.00002V13Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Primary</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Lower the chance of use before it starts.</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Secondary</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 21L16.7 16.7M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Secondary</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Spot problems early and step in.</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Tertiary</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.22 12H9.5L10 11L12 15.5L14 8.5L15.5 12H20.77M19 14C20.49 12.54 22 10.79 22 8.5C22 7.04131 21.4205 5.64236 20.3891 4.61091C19.3576 3.57946 17.9587 3 16.5 3C14.74 3 13.5 3.5 12 5C10.5 3.5 9.26 3 7.5 3C6.04131 3 4.64236 3.57946 3.61091 4.61091C2.57946 5.64236 2 7.04131 2 8.5C2 10.8 3.5 12.55 5 14L12 21L19 14Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Tertiary</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Ongoing care to limit long-term harm.</p></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Ready for the first step?</p><h2>Book an assessment</h2><p>NRC calls you to confirm. You can ask without using your own account, and a relative or friend can book for you.</p><div class=\"btns\"><a class=\"btn btn--tamm\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/BookanAppointmentforMedicalObservation\" target=\"_blank\" rel=\"noopener\">Book an assessment<span class=\"sr-only\"> (opens in a new tab)</span><span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></a><a class=\"btn btn--white\" href=\"tel:8002252\">Call 800 2252, toll-free<span class=\"disc\"><svg class=\"act-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

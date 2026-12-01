@@ -1,0 +1,8 @@
+{
+	"className": "com.liferay.template.model.TemplateEntry",
+	"ddmTemplateKey": "NRCVACANCY-IMAGE-URL",
+	"infoItemClassName": "[$OBJECT_DEFINITION_CLASS_NAME:NRCVacancy$]",
+	"infoItemKey": "",
+	"name": "NRC Vacancy Image URL",
+	"resourceClassName": "com.liferay.template.model.TemplateEntry"
+}

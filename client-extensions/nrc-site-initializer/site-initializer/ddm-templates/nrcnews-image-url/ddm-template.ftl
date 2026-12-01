@@ -1,0 +1,1 @@
+<#list .data_model?keys as key><#if key?starts_with("ObjectField_") && key?ends_with("#previewURL")>${.data_model[key].getData()}<#break></#if></#list>

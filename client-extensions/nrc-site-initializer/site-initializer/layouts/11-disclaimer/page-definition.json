@@ -1,0 +1,98 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Disclaimer"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "What NRC is and is not responsible for on this website."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"cw\" data-cw=\"\" aria-label=\"Disclaimer\"><div class=\"cw__pin\"><div class=\"wrap cw__in\"><div class=\"cw__copy stack-16 rv\"><p class=\"eyebrow\">Disclaimer</p><p class=\"statement statement--big\">What NRC is and is not responsible for on this website.</p><div class=\"cw__pager\" role=\"group\" aria-label=\"Cards\"><button type=\"button\" class=\"cw__dot\" aria-label=\"Show NRC is not responsible for loss or damage from using, or not being able to use, the website\" aria-current=\"true\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Links to other websites are for convenience; NRC is not responsible for their content\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Other websites may link to pages on this website\" aria-current=\"false\"></button></div></div><div class=\"cw__stage\"><div class=\"cw__drum\"><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"NRC is not responsible for loss or damage from using, or not being able to use, the website\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 16V12M12 8H12.01M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z\"></path></svg></span><span class=\"cw__k\">Point 01 / 03</span></div><div class=\"cw__body\"><h3>NRC is not responsible for loss or damage from using, or not being able to use, the website</h3></div></div><div class=\"cw__card cw__card--b\" tabindex=\"0\" aria-label=\"Links to other websites are for convenience; NRC is not responsible for their content\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--d\"></span><span class=\"cw__art cw__art--f\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 12C22 17.5228 17.5228 22 12 22M22 12C22 6.47715 17.5228 2 12 2M22 12H2M12 22C6.47715 22 2 17.5228 2 12M12 22C9.43223 19.3038 8 15.7233 8 12C8 8.27674 9.43223 4.69615 12 2M12 22C14.5678 19.3038 16 15.7233 16 12C16 8.27674 14.5678 4.69615 12 2M2 12C2 6.47715 6.47715 2 12 2\"></path></svg></span><span class=\"cw__k\">Point 02 / 03</span></div><div class=\"cw__body\"><h3>Links to other websites are for convenience; NRC is not responsible for their content</h3></div></div><div class=\"cw__card cw__card--c\" tabindex=\"0\" aria-label=\"Other websites may link to pages on this website\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--o\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 12C22 17.5228 17.5228 22 12 22M22 12C22 6.47715 17.5228 2 12 2M22 12H2M12 22C6.47715 22 2 17.5228 2 12M12 22C9.43223 19.3038 8 15.7233 8 12C8 8.27674 9.43223 4.69615 12 2M12 22C14.5678 19.3038 16 15.7233 16 12C16 8.27674 14.5678 4.69615 12 2M2 12C2 6.47715 6.47715 2 12 2\"></path></svg></span><span class=\"cw__k\">Point 03 / 03</span></div><div class=\"cw__body\"><h3>Other websites may link to pages on this website</h3></div></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

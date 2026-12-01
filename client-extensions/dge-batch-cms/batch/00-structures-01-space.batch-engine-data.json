@@ -1,0 +1,17 @@
+{
+	"configuration": {
+		"className": "com.liferay.headless.asset.library.dto.v1_0.AssetLibrary",
+		"parameters": {
+			"createStrategy": "INSERT",
+			"importStrategy": "ON_ERROR_CONTINUE"
+		}
+	},
+	"items": [
+		{
+			"description": "Content for the DGE website: news, services and banners.",
+			"externalReferenceCode": "DGE_SPACE",
+			"name": "DGE_SPACE",
+			"type": "Space"
+		}
+	]
+}

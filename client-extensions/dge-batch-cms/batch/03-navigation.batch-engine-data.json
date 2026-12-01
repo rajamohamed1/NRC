@@ -1,0 +1,80 @@
+{
+	"configuration": {
+		"className": "com.liferay.headless.admin.site.dto.v1_0.NavigationMenu",
+		"parameters": {
+			"createStrategy": "INSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"siteExternalReferenceCode": "L_GUEST"
+		}
+	},
+	"items": [
+		{
+			"auto": false,
+			"externalReferenceCode": "DGE_MAIN_MENU",
+			"name": "DGE Main Menu",
+			"navigationMenuItems": [
+				{
+					"externalReferenceCode": "DGE_MAIN_MENU_HOME",
+					"name": "Home",
+					"name_i18n": {
+						"en_US": "Home"
+					},
+					"navigationMenuItemSettings": {
+						"url": "/home",
+						"useNewTab": false
+					},
+					"type": "url"
+				},
+				{
+					"externalReferenceCode": "DGE_MAIN_MENU_ABOUT_US",
+					"name": "About Us",
+					"name_i18n": {
+						"en_US": "About Us"
+					},
+					"navigationMenuItemSettings": {
+						"url": "/about-us",
+						"useNewTab": false
+					},
+					"type": "url"
+				},
+				{
+					"externalReferenceCode": "DGE_MAIN_MENU_SERVICES",
+					"name": "Services",
+					"name_i18n": {
+						"en_US": "Services"
+					},
+					"navigationMenuItemSettings": {
+						"url": "/services",
+						"useNewTab": false
+					},
+					"type": "url"
+				},
+				{
+					"externalReferenceCode": "DGE_MAIN_MENU_NEWS",
+					"name": "News",
+					"name_i18n": {
+						"en_US": "News"
+					},
+					"navigationMenuItemSettings": {
+						"url": "/news",
+						"useNewTab": false
+					},
+					"type": "url"
+				},
+				{
+					"externalReferenceCode": "DGE_MAIN_MENU_CONTACT_US",
+					"name": "Contact Us",
+					"name_i18n": {
+						"en_US": "Contact Us"
+					},
+					"navigationMenuItemSettings": {
+						"url": "/contact-us",
+						"useNewTab": false
+					},
+					"type": "url"
+				}
+			],
+			"navigationType": "Primary"
+		}
+	]
+}

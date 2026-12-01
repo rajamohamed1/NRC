@@ -1,0 +1,66 @@
+{
+	"externalReferenceCode": "DGE_ANNOUNCEMENT",
+	"label": {
+		"en_US": "Announcement"
+	},
+	"name": "Announcement",
+	"objectFields": [
+		{
+			"businessType": "Text",
+			"indexed": true,
+			"label": {
+				"en_US": "Title"
+			},
+			"name": "title",
+			"required": true
+		},
+		{
+			"businessType": "LongText",
+			"indexed": true,
+			"label": {
+				"en_US": "Description"
+			},
+			"name": "description",
+			"required": true
+		},
+		{
+			"businessType": "Date",
+			"label": {
+				"en_US": "Publish Date"
+			},
+			"name": "publishDate",
+			"required": true
+		},
+		{
+			"businessType": "Picklist",
+			"label": {
+				"en_US": "Status"
+			},
+			"listTypeDefinitionExternalReferenceCode": "DGE_STATUS",
+			"name": "announcementStatus",
+			"objectFieldSettings": [
+				{
+					"name": "defaultValue",
+					"value": "draft"
+				},
+				{
+					"name": "defaultValueType",
+					"value": "inputAsValue"
+				}
+			],
+			"required": true,
+			"state": true
+		}
+	],
+	"panelCategoryKey": "control_panel.object",
+	"pluralLabel": {
+		"en_US": "Announcements"
+	},
+	"scope": "company",
+	"titleObjectFieldName": "title",
+	"workflowDefinitionLinks": [
+		{
+			"workflowDefinitionName": "DGE Content Review and Approve"
+		}
+	]
+}

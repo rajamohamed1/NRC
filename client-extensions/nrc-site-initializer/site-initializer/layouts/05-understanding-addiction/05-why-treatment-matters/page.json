@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Whether treatment works and what its stages are"
+	},
+	"friendlyURL": "/why-treatment-matters",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Why treatment matters"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Why treatment matters"
+	},
+	"type": "Content"
+}

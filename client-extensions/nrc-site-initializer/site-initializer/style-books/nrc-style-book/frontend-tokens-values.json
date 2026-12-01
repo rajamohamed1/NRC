@@ -1,0 +1,78 @@
+{
+	"primaryColor": {
+		"cssVariableMapping": "primary",
+		"value": "#244345"
+	},
+	"secondaryColor": {
+		"cssVariableMapping": "secondary",
+		"value": "#2F787E"
+	},
+	"bodyColor": {
+		"cssVariableMapping": "body-color",
+		"value": "#18181C"
+	},
+	"bodyBgColor": {
+		"cssVariableMapping": "body-bg",
+		"value": "#FFFFFF"
+	},
+	"textMuted": {
+		"cssVariableMapping": "text-muted",
+		"value": "#596060"
+	},
+	"fontFamilyBase": {
+		"cssVariableMapping": "font-family-base",
+		"value": "\"Site Calibri\", Calibri, \"Segoe UI\", Tahoma, Arial, sans-serif"
+	},
+	"fontFamilySansSerif": {
+		"cssVariableMapping": "font-family-sans-serif",
+		"value": "\"Site Calibri\", Calibri, \"Segoe UI\", Tahoma, Arial, sans-serif"
+	},
+	"btnPrimaryBackgroundColor": {
+		"cssVariableMapping": "btn-primary-background-color",
+		"value": "#244345"
+	},
+	"btnPrimaryBorderColor": {
+		"cssVariableMapping": "btn-primary-border-color",
+		"value": "#244345"
+	},
+	"btnPrimaryColor": {
+		"cssVariableMapping": "btn-primary-color",
+		"value": "#FFFFFF"
+	},
+	"btnPrimaryHoverBackgroundColor": {
+		"cssVariableMapping": "btn-primary-hover-background-color",
+		"value": "#182425"
+	},
+	"btnPrimaryHoverBorderColor": {
+		"cssVariableMapping": "btn-primary-hover-border-color",
+		"value": "#182425"
+	},
+	"btnPrimaryHoverColor": {
+		"cssVariableMapping": "btn-primary-hover-color",
+		"value": "#FFFFFF"
+	},
+	"btnSecondaryBackgroundColor": {
+		"cssVariableMapping": "btn-secondary-background-color",
+		"value": "#BFDADC"
+	},
+	"btnSecondaryBorderColor": {
+		"cssVariableMapping": "btn-secondary-border-color",
+		"value": "#BFDADC"
+	},
+	"btnSecondaryHoverBackgroundColor": {
+		"cssVariableMapping": "btn-secondary-hover-background-color",
+		"value": "#E7F1F2"
+	},
+	"btnSecondaryHoverBorderColor": {
+		"cssVariableMapping": "btn-secondary-hover-border-color",
+		"value": "#E7F1F2"
+	},
+	"btnLinkColor": {
+		"cssVariableMapping": "btn-link-color",
+		"value": "#2F787E"
+	},
+	"btnLinkHoverColor": {
+		"cssVariableMapping": "btn-link-hover-color",
+		"value": "#244345"
+	}
+}

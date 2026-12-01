@@ -1,0 +1,245 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.rest.dto.v1_0.ObjectEntry",
+		"parameters": {
+			"createStrategy": "UPSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"scopeKey": "NRC_Space"
+		},
+		"taskItemDelegateName": "C_NRCNews"
+	},
+	"items": [
+		{
+			"externalReferenceCode": "NRC_NEWS_001",
+			"friendlyUrlPath": "nrc-ceo-yousef-altheeb-alketbi-on-world-health-day-2025",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC CEO Yousef Altheeb Alketbi on World Health Day 2025"
+			},
+			"summary_i18n": {
+				"en_US": "NRC CEO Yousef Altheeb Alketbi on World Health Day 2025"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_CITY_AERIAL"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC CEO Yousef Altheeb Alketbi on World Health Day 2025.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_002",
+			"friendlyUrlPath": "nrc-and-who-conclude-a-regional-forum-on-public-health-and-substance-use-disorders",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC and WHO conclude a regional forum on public health and substance use disorders"
+			},
+			"summary_i18n": {
+				"en_US": "NRC and WHO conclude a regional forum on public health and substance use disorders"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_CORNICHE_PROMENADE"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC and WHO conclude a regional forum on public health and substance use disorders.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_003",
+			"friendlyUrlPath": "11-warning-signs-your-child-might-be-using-drugs-what-parents-need-to-know",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "11 warning signs your child might be using drugs: what parents need to know"
+			},
+			"summary_i18n": {
+				"en_US": "11 warning signs your child might be using drugs: what parents need to know"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_OASIS"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">11 warning signs your child might be using drugs: what parents need to know.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_004",
+			"friendlyUrlPath": "nrc-concludes-summer-forum-2025-with-strong-community-participation",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC concludes “Summer Forum 2025” with strong community participation"
+			},
+			"summary_i18n": {
+				"en_US": "NRC concludes “Summer Forum 2025” with strong community participation"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_SKYLINE_WATER"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC concludes “Summer Forum 2025” with strong community participation.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_005",
+			"friendlyUrlPath": "nrc-shows-prevention-and-treatment-initiatives-at-al-dhafra-hospitals-fourth-health-forum-",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC shows prevention and treatment initiatives at Al Dhafra Hospitals’ fourth Health Forum 2025"
+			},
+			"summary_i18n": {
+				"en_US": "NRC shows prevention and treatment initiatives at Al Dhafra Hospitals’ fourth Health Forum 2025"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_JEBEL_HAFEET"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC shows prevention and treatment initiatives at Al Dhafra Hospitals’ fourth Health Forum 2025.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_006",
+			"friendlyUrlPath": "nrc-takes-part-in-the-liwa-international-festival-tal-moreeb-2025",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC takes part in the Liwa International Festival “Tal Moreeb 2025”"
+			},
+			"summary_i18n": {
+				"en_US": "NRC takes part in the Liwa International Festival “Tal Moreeb 2025”"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_COASTLINE_AERIAL"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC takes part in the Liwa International Festival “Tal Moreeb 2025”.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_007",
+			"friendlyUrlPath": "nrc-takes-part-in-the-military-police-exhibition-on-combating-drugs-and-cybercrime",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC takes part in the Military Police exhibition on combating drugs and cybercrime"
+			},
+			"summary_i18n": {
+				"en_US": "NRC takes part in the Military Police exhibition on combating drugs and cybercrime"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_PALMS_DUSK"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC takes part in the Military Police exhibition on combating drugs and cybercrime.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_008",
+			"friendlyUrlPath": "nrc-takes-part-in-the-first-al-ain-international-hunting-and-equestrian-exhibition-2025",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "NRC takes part in the first Al Ain International Hunting and Equestrian Exhibition 2025"
+			},
+			"summary_i18n": {
+				"en_US": "NRC takes part in the first Al Ain International Hunting and Equestrian Exhibition 2025"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_SUNSET_SKYLINE"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC takes part in the first Al Ain International Hunting and Equestrian Exhibition 2025.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_009",
+			"friendlyUrlPath": "nrc-earns-three-year-carf-accreditation",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2025-05-11T08:00:00Z",
+			"title_i18n": {
+				"en_US": "NRC earns three-year CARF accreditation"
+			},
+			"summary_i18n": {
+				"en_US": "NRC earns three-year CARF accreditation"
+			},
+			"dateLabel_i18n": {
+				"en_US": "11 May 2025"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_CITY_AERIAL"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC earns three-year CARF accreditation.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_010",
+			"friendlyUrlPath": "from-drug-addiction-to-advocacy-a-recovery-story-from-nrc",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2025-07-07T08:00:00Z",
+			"title_i18n": {
+				"en_US": "From drug addiction to advocacy: a recovery story from NRC"
+			},
+			"summary_i18n": {
+				"en_US": "From drug addiction to advocacy: a recovery story from NRC"
+			},
+			"dateLabel_i18n": {
+				"en_US": "7 Jul 2025"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_PALMS_DUSK"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">From drug addiction to advocacy: a recovery story from NRC.</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_011",
+			"friendlyUrlPath": "sakina-integrated-mental-health-conference",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2026-02-16T08:00:00Z",
+			"title_i18n": {
+				"en_US": "NRC concludes its participation in the sixth Sakina Integrated Mental Health Conference"
+			},
+			"summary_i18n": {
+				"en_US": "News · 16 February 2026"
+			},
+			"dateLabel_i18n": {
+				"en_US": "16 Feb 2026"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_SKYLINE_TOWERS"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"split\"><div class=\"stack-12 rv\"><p class=\"eyebrow\">News · 16 February 2026</p><h2 class=\"h-sec\">Theme: “From Insight to Impact: Driving the Future of Mental Health”</h2></div>\n      <div class=\"stack-24 rv\"><p class=\"lede\">NRC took part in sessions across the two-day conference. Its experts presented scientific papers on addiction treatment and prevention.</p>\n      <blockquote class=\"quote\">“Our participation affirms the Center’s commitment to engaging with the community and keeping pace with global developments in prevention and treatment.”<cite>Yousef Altheeb Alketbi, Chief Executive Officer</cite></blockquote></div></div></div></section>\n<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Speakers from NRC</p><h2 class=\"h-sec\">Who presented</h2></div></div><div class=\"people rv-st\" style=\"grid-template-columns:repeat(3,minmax(0,1fr))\"><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>DH</span></div><div class=\"person__tx\"><h3>Dr Doaa Hashem</h3><p class=\"person__role\">Consultant Psychiatrist</p></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>MA</span></div><div class=\"person__tx\"><h3>Dr Michael Awad</h3><p class=\"person__role\">Specialist Psychiatrist</p></div></div><div class=\"person person--dge\"><div class=\"person__ph person__ph--init\" aria-hidden=\"true\"><span>MF</span></div><div class=\"person__tx\"><h3>Dr Mohamed Fahmy</h3><p class=\"person__role\">Specialist Psychiatrist</p></div></div></div></div></section>\n<section class=\"sec sec--tint\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Where next</p><h2>Keep reading</h2><p>The latest from NRC.</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"/web/nrc-website/news\">All news<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/events\">Events<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"/documents/d/nrc-website/tmp-jebel-hafeet-jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_012",
+			"friendlyUrlPath": "nrc-marks-the-international-day-against-drug-abuse-with-events-from-24-to-28-june",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2026-06-24T08:00:00Z",
+			"title_i18n": {
+				"en_US": "NRC marks the International Day Against Drug Abuse with events from 24 to 28 June"
+			},
+			"summary_i18n": {
+				"en_US": "NRC marks the International Day Against Drug Abuse with events from 24 to 28 June"
+			},
+			"dateLabel_i18n": {
+				"en_US": "24 Jun"
+			},
+			"newsType": "news",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_SUNSET_CORNICHE"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC marks the International Day Against Drug Abuse with events from 24 to 28 June.</p></div></div></section>"
+			}
+		}
+	]
+}

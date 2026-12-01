@@ -1,0 +1,18 @@
+assemble:
+    - from: assets
+      into: static
+
+nrc-theme-css:
+    name: NRC Theme CSS
+    type: globalCSS
+    url: css/nrc-kit.css
+
+nrc-theme-favicon:
+    name: NRC Favicon
+    type: themeFavicon
+    url: logo/crest-seal.svg
+
+nrc-theme-js:
+    name: NRC Theme JS
+    type: globalJS
+    url: js/nrc-kit.js

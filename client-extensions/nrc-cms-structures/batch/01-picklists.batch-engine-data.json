@@ -1,0 +1,144 @@
+{
+	"configuration": {
+		"className": "com.liferay.headless.admin.list.type.dto.v1_0.ListTypeDefinition",
+		"parameters": {
+			"createStrategy": "UPSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"updateStrategy": "UPDATE"
+		}
+	},
+	"items": [
+		{
+			"externalReferenceCode": "NRC_EVENT_STATUS",
+			"listTypeEntries": [
+				{
+					"externalReferenceCode": "NRC_EVENT_STATUS_UPCOMING",
+					"key": "upcoming",
+					"name": "Upcoming",
+					"name_i18n": {
+						"en_US": "Upcoming"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_EVENT_STATUS_PAST",
+					"key": "past",
+					"name": "Past",
+					"name_i18n": {
+						"en_US": "Past"
+					}
+				}
+			],
+			"name": "NRC Event Status",
+			"name_i18n": {
+				"en_US": "NRC Event Status"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_TOPIC",
+			"listTypeEntries": [
+				{
+					"externalReferenceCode": "NRC_FAQ_TOPIC_CONFIDENTIALITYANDCOST",
+					"key": "confidentialityAndCost",
+					"name": "Confidentiality and cost",
+					"name_i18n": {
+						"en_US": "Confidentiality and cost"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_FAQ_TOPIC_APPOINTMENTS",
+					"key": "appointments",
+					"name": "Appointments",
+					"name_i18n": {
+						"en_US": "Appointments"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_FAQ_TOPIC_STAYINGATNRC",
+					"key": "stayingAtNrc",
+					"name": "Staying at NRC",
+					"name_i18n": {
+						"en_US": "Staying at NRC"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_FAQ_TOPIC_TREATMENT",
+					"key": "treatment",
+					"name": "Treatment",
+					"name_i18n": {
+						"en_US": "Treatment"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_FAQ_TOPIC_WORKSHOPSANDTRAINING",
+					"key": "workshopsAndTraining",
+					"name": "Workshops and training",
+					"name_i18n": {
+						"en_US": "Workshops and training"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_FAQ_TOPIC_CONTACT",
+					"key": "contact",
+					"name": "Contact",
+					"name_i18n": {
+						"en_US": "Contact"
+					}
+				}
+			],
+			"name": "NRC FAQ Topic",
+			"name_i18n": {
+				"en_US": "NRC FAQ Topic"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_NEWS_TYPE",
+			"listTypeEntries": [
+				{
+					"externalReferenceCode": "NRC_NEWS_TYPE_NEWS",
+					"key": "news",
+					"name": "News",
+					"name_i18n": {
+						"en_US": "News"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_NEWS_TYPE_CAMPAIGN",
+					"key": "campaign",
+					"name": "Campaign",
+					"name_i18n": {
+						"en_US": "Campaign"
+					}
+				}
+			],
+			"name": "NRC News Type",
+			"name_i18n": {
+				"en_US": "NRC News Type"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_STAFF_TEAM",
+			"listTypeEntries": [
+				{
+					"externalReferenceCode": "NRC_STAFF_TEAM_LEADERSHIP",
+					"key": "leadership",
+					"name": "Leadership",
+					"name_i18n": {
+						"en_US": "Leadership"
+					}
+				},
+				{
+					"externalReferenceCode": "NRC_STAFF_TEAM_TREATMENTTEAM",
+					"key": "treatmentTeam",
+					"name": "Treatment team",
+					"name_i18n": {
+						"en_US": "Treatment team"
+					}
+				}
+			],
+			"name": "NRC Staff Team",
+			"name_i18n": {
+				"en_US": "NRC Staff Team"
+			}
+		}
+	]
+}

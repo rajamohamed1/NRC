@@ -1,0 +1,98 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Complaints and suggestions"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Send NRC a complaint or a suggestion."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"formwrap formwrap--single rv\"><form class=\"form\" data-enquiry=\"\" data-sent=\"Thank you. Your complaint or suggestion is sent to NRC.\" novalidate=\"\"><div class=\"form-grid\"><div class=\"field\"><label for=\"f-first\">First name</label><input id=\"f-first\" type=\"text\" placeholder=\"\" autocomplete=\"given-name\" required=\"\"><p class=\"err\">Enter your first name.</p></div><div class=\"field\"><label for=\"f-last\">Last name</label><input id=\"f-last\" type=\"text\" placeholder=\"\" autocomplete=\"family-name\" required=\"\"><p class=\"err\">Enter your last name.</p></div><div class=\"field\"><label for=\"f-mail\">Email address</label><input id=\"f-mail\" type=\"email\" placeholder=\"name@example.com\" autocomplete=\"email\" required=\"\"><p class=\"err\">Enter your email address.</p></div><div class=\"field\"><label for=\"f-mob\">Mobile number</label><input id=\"f-mob\" type=\"tel\" placeholder=\"\" autocomplete=\"tel\" required=\"\"><p class=\"err\">Enter your mobile number.</p></div><div class=\"field\"><label for=\"k-gen\">Gender</label><select id=\"k-gen\" required=\"\"><option value=\"\">Choose one</option><option>Male</option><option>Female</option></select><p class=\"err\">Enter your gender.</p></div><div class=\"field\"><label for=\"k-type\">Complaint or suggestion</label><select id=\"k-type\" required=\"\"><option value=\"\">Choose one</option><option>Complaint</option><option>Suggestion</option></select><p class=\"err\">Enter your complaint or suggestion.</p></div><div class=\"field wide\"><label for=\"k-msg\">Message</label><textarea id=\"k-msg\" placeholder=\"\" required=\"\"></textarea><p class=\"err\">Enter your message.</p></div><div class=\"field wide\"><label for=\"k-exp\">How was your experience of this website? (optional)</label><select id=\"k-exp\"><option value=\"\">Choose one</option><option>Excellent</option><option>Good</option><option>Average</option><option>Poor</option><option>Very poor</option></select></div></div><div><button type=\"submit\" class=\"btn btn--mint btn--lg\">Send<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></button></div></form></div><div class=\"route rv\" style=\"margin-top:16px\"><div><h3>Patients at the centre</h3><p>Patients can also dial 0 on the switchboard for Patients’ Affairs, or use the complaint form and box at the centre.</p></div><a class=\"btn btn--white\" href=\"/web/nrc-website/patient-rights\">Patient rights and responsibilities<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

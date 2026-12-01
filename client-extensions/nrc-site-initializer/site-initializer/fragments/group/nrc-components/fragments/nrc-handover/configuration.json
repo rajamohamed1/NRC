@@ -1,0 +1,97 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "white",
+					"label": "Background",
+					"name": "background",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "White",
+								"value": "white"
+							},
+							{
+								"label": "Tint",
+								"value": "tint"
+							},
+							{
+								"label": "Alternate",
+								"value": "alt"
+							}
+						]
+					}
+				},
+				{
+					"dataType": "string",
+					"defaultValue": "nrc",
+					"label": "Style",
+					"name": "variant",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "NRC (dark)",
+								"value": "nrc"
+							},
+							{
+								"label": "Light",
+								"value": "light"
+							}
+						]
+					}
+				},
+				{
+					"dataType": "string",
+					"defaultValue": "2",
+					"label": "Number of links",
+					"name": "buttons",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "None",
+								"value": "0"
+							},
+							{
+								"label": "One",
+								"value": "1"
+							},
+							{
+								"label": "Two",
+								"value": "2"
+							}
+						]
+					}
+				},
+				{
+					"dataType": "string",
+					"defaultValue": "btn--white",
+					"label": "Link style",
+					"name": "buttonStyle",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "White",
+								"value": "btn--white"
+							},
+							{
+								"label": "Dark",
+								"value": "btn--dark"
+							},
+							{
+								"label": "Mint",
+								"value": "btn--mint"
+							}
+						]
+					}
+				}
+			],
+			"label": "Handover"
+		}
+	]
+}

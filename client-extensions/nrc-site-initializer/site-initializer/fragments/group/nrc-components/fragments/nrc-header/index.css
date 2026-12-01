@@ -1,0 +1,4 @@
+/* The kit styles the header (nrc-theme CSS). This only keeps the editors' view readable. */
+body.has-edit-mode-menu #wrapper .nrc-header .strip {
+	position: relative;
+}

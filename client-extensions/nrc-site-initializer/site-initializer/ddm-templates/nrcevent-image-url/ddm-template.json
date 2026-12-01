@@ -1,0 +1,8 @@
+{
+	"className": "com.liferay.template.model.TemplateEntry",
+	"ddmTemplateKey": "NRCEVENT-IMAGE-URL",
+	"infoItemClassName": "[$OBJECT_DEFINITION_CLASS_NAME:NRCEvent$]",
+	"infoItemKey": "",
+	"name": "NRC Event Image URL",
+	"resourceClassName": "com.liferay.template.model.TemplateEntry"
+}

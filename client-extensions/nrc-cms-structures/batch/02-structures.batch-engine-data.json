@@ -1,0 +1,715 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.admin.rest.dto.v1_0.ObjectDefinition",
+		"parameters": {
+			"createStrategy": "UPSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"updateStrategy": "UPDATE"
+		}
+	},
+	"items": [
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": true,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "NRC_STRUCTURE_NEWS",
+			"friendlyURLSeparator": "nrc-news",
+			"label": {
+				"en_US": "NRC News"
+			},
+			"name": "NRCNews",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Title"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true,
+					"externalReferenceCode": "NRC_STRUCTURE_NEWS_TITLE"
+				},
+				{
+					"businessType": "LongText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Summary"
+					},
+					"localized": true,
+					"name": "summary",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_NEWS_SUMMARY"
+				},
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Date (as shown)"
+					},
+					"localized": true,
+					"name": "dateLabel",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_NEWS_DATELABEL"
+				},
+				{
+					"businessType": "Picklist",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": true,
+					"label": {
+						"en_US": "Type"
+					},
+					"listTypeDefinitionExternalReferenceCode": "NRC_NEWS_TYPE",
+					"localized": false,
+					"name": "newsType",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_NEWS_NEWSTYPE"
+				},
+				{
+					"businessType": "Attachment",
+					"label": {
+						"en_US": "Image"
+					},
+					"name": "image",
+					"objectFieldSettings": [
+						{
+							"name": "acceptedFileExtensions",
+							"value": "jpg, jpeg, png, webp, svg, gif"
+						},
+						{
+							"name": "fileSource",
+							"value": "CMSBasicDocument"
+						},
+						{
+							"name": "maximumFileSize",
+							"value": "20"
+						}
+					],
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_NEWS_IMAGE"
+				},
+				{
+					"businessType": "RichText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Body"
+					},
+					"localized": true,
+					"name": "body",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_NEWS_BODY"
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "NRC News Articles"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		},
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": true,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "NRC_STRUCTURE_EVENT",
+			"friendlyURLSeparator": "nrc-event",
+			"label": {
+				"en_US": "NRC Event"
+			},
+			"name": "NRCEvent",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Title"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_TITLE"
+				},
+				{
+					"businessType": "LongText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Summary"
+					},
+					"localized": true,
+					"name": "summary",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_SUMMARY"
+				},
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Date (as shown)"
+					},
+					"localized": true,
+					"name": "dateLabel",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_DATELABEL"
+				},
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Location"
+					},
+					"localized": true,
+					"name": "location",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_LOCATION"
+				},
+				{
+					"businessType": "Picklist",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": true,
+					"label": {
+						"en_US": "Status"
+					},
+					"listTypeDefinitionExternalReferenceCode": "NRC_EVENT_STATUS",
+					"localized": false,
+					"name": "eventStatus",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_EVENTSTATUS"
+				},
+				{
+					"businessType": "Attachment",
+					"label": {
+						"en_US": "Image"
+					},
+					"name": "image",
+					"objectFieldSettings": [
+						{
+							"name": "acceptedFileExtensions",
+							"value": "jpg, jpeg, png, webp, svg, gif"
+						},
+						{
+							"name": "fileSource",
+							"value": "CMSBasicDocument"
+						},
+						{
+							"name": "maximumFileSize",
+							"value": "20"
+						}
+					],
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_IMAGE"
+				},
+				{
+					"businessType": "RichText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Body"
+					},
+					"localized": true,
+					"name": "body",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_EVENT_BODY"
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "NRC Events"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		},
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": true,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE",
+			"friendlyURLSeparator": "nrc-staff",
+			"label": {
+				"en_US": "NRC Staff Profile"
+			},
+			"name": "NRCStaffProfile",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Name"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true,
+					"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE_TITLE"
+				},
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Role"
+					},
+					"localized": true,
+					"name": "role",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE_ROLE"
+				},
+				{
+					"businessType": "Picklist",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": true,
+					"label": {
+						"en_US": "Team"
+					},
+					"listTypeDefinitionExternalReferenceCode": "NRC_STAFF_TEAM",
+					"localized": false,
+					"name": "staffTeam",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE_STAFFTEAM"
+				},
+				{
+					"businessType": "LongText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Short biography"
+					},
+					"localized": true,
+					"name": "shortBio",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE_SHORTBIO"
+				},
+				{
+					"businessType": "Attachment",
+					"label": {
+						"en_US": "Banner image"
+					},
+					"name": "image",
+					"objectFieldSettings": [
+						{
+							"name": "acceptedFileExtensions",
+							"value": "jpg, jpeg, png, webp, svg, gif"
+						},
+						{
+							"name": "fileSource",
+							"value": "CMSBasicDocument"
+						},
+						{
+							"name": "maximumFileSize",
+							"value": "20"
+						}
+					],
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE_IMAGE"
+				},
+				{
+					"businessType": "RichText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Profile"
+					},
+					"localized": true,
+					"name": "body",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_STAFF_PROFILE_BODY"
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "NRC Staff Profiles"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		},
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": true,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "NRC_STRUCTURE_PATIENT_STORY",
+			"friendlyURLSeparator": "nrc-story",
+			"label": {
+				"en_US": "NRC Patient Story"
+			},
+			"name": "NRCPatientStory",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Title"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true,
+					"externalReferenceCode": "NRC_STRUCTURE_PATIENT_STORY_TITLE"
+				},
+				{
+					"businessType": "LongText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Summary"
+					},
+					"localized": true,
+					"name": "summary",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_PATIENT_STORY_SUMMARY"
+				},
+				{
+					"businessType": "Attachment",
+					"label": {
+						"en_US": "Image"
+					},
+					"name": "image",
+					"objectFieldSettings": [
+						{
+							"name": "acceptedFileExtensions",
+							"value": "jpg, jpeg, png, webp, svg, gif"
+						},
+						{
+							"name": "fileSource",
+							"value": "CMSBasicDocument"
+						},
+						{
+							"name": "maximumFileSize",
+							"value": "20"
+						}
+					],
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_PATIENT_STORY_IMAGE"
+				},
+				{
+					"businessType": "RichText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Story"
+					},
+					"localized": true,
+					"name": "body",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_PATIENT_STORY_BODY"
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "NRC Patient Stories"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		},
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": true,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "NRC_STRUCTURE_VACANCY",
+			"friendlyURLSeparator": "nrc-vacancy",
+			"label": {
+				"en_US": "NRC Vacancy"
+			},
+			"name": "NRCVacancy",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Title"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true,
+					"externalReferenceCode": "NRC_STRUCTURE_VACANCY_TITLE"
+				},
+				{
+					"businessType": "LongText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Summary"
+					},
+					"localized": true,
+					"name": "summary",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_VACANCY_SUMMARY"
+				},
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Department"
+					},
+					"localized": true,
+					"name": "department",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_VACANCY_DEPARTMENT"
+				},
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Openings and closing date"
+					},
+					"localized": true,
+					"name": "openings",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_VACANCY_OPENINGS"
+				},
+				{
+					"businessType": "Attachment",
+					"label": {
+						"en_US": "Image"
+					},
+					"name": "image",
+					"objectFieldSettings": [
+						{
+							"name": "acceptedFileExtensions",
+							"value": "jpg, jpeg, png, webp, svg, gif"
+						},
+						{
+							"name": "fileSource",
+							"value": "CMSBasicDocument"
+						},
+						{
+							"name": "maximumFileSize",
+							"value": "20"
+						}
+					],
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_VACANCY_IMAGE"
+				},
+				{
+					"businessType": "RichText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Details"
+					},
+					"localized": true,
+					"name": "body",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_VACANCY_BODY"
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "NRC Vacancies"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		},
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": true,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "NRC_STRUCTURE_FAQ",
+			"friendlyURLSeparator": "nrc-faq",
+			"label": {
+				"en_US": "NRC FAQ"
+			},
+			"name": "NRCFAQ",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"businessType": "Text",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Question"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true,
+					"externalReferenceCode": "NRC_STRUCTURE_FAQ_TITLE"
+				},
+				{
+					"businessType": "Picklist",
+					"DBType": "String",
+					"indexed": true,
+					"indexedAsKeyword": true,
+					"label": {
+						"en_US": "Topic"
+					},
+					"listTypeDefinitionExternalReferenceCode": "NRC_FAQ_TOPIC",
+					"localized": false,
+					"name": "faqTopic",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_FAQ_FAQTOPIC"
+				},
+				{
+					"businessType": "RichText",
+					"DBType": "Clob",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Answer"
+					},
+					"localized": true,
+					"name": "answer",
+					"required": false,
+					"externalReferenceCode": "NRC_STRUCTURE_FAQ_ANSWER"
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "NRC FAQs"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		}
+	]
+}

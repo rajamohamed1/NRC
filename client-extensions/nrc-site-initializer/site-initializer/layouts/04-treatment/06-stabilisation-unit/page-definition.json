@@ -1,0 +1,144 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Stabilisation unit"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Managing acute intoxication and withdrawal safely."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"split\"><div class=\"stack-12 rv\"><p class=\"eyebrow\">Stabilisation unit</p><h2 class=\"h-sec\">Managing intoxication and withdrawal</h2></div>\n      <div class=\"stack-24 rv\"><p class=\"lede\">Detoxification is a set of interventions that manage acute intoxication and withdrawal, and limit the physical harm that substances cause.</p><div class=\"note rv\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 2v2M5 2v2\"></path><path d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\"></path><path d=\"M8 15a6 6 0 0 0 12 0v-3\"></path><circle cx=\"20\" cy=\"10\" r=\"2\"></circle></svg><p>The medical model: doctors and nurses give medication to help people through withdrawal safely.</p></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white cf\" aria-labelledby=\"cf-sign-h\"><div class=\"wrap\">\n  <div class=\"cf__head rv-st\"><div class=\"stack-12\"><p class=\"eyebrow\">Signs that need immediate medical attention</p><h2 class=\"h-sec\" id=\"cf-sign-h\">What to watch for</h2></div><div class=\"stack-16\" style=\"justify-items:start\"><p class=\"cf__sub\">Choose one to read it.</p></div></div>\n  <div class=\"cf__stage\" data-fan=\"\" aria-roledescription=\"carousel\" aria-label=\"What to watch for\" tabindex=\"0\"><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"0\" aria-label=\"Sign 01: A change in mental state\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 01</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">A change in mental state</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"1\" aria-label=\"Sign 02: Rising anxiety\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 02</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Rising anxiety</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"2\" aria-label=\"Sign 03: Hallucinations\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 03</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Hallucinations</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"3\" aria-label=\"Sign 04: A temperature above 38°C\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 04</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">A temperature above 38°C</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"4\" aria-label=\"Sign 05: A sharp rise or fall in blood pressure or heart rate\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 05</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">A sharp rise or fall in blood pressure or heart rate</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"5\" aria-label=\"Sign 06: Insomnia\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 06</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Insomnia</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"6\" aria-label=\"Sign 07: Abdominal pain\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 07</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Abdominal pain</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"7\" aria-label=\"Sign 08: Bleeding from the stomach or bowel\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 08</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Bleeding from the stomach or bowel</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"8\" aria-label=\"Sign 09: A change in how the pupils respond\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 09</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">A change in how the pupils respond</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"9\" aria-label=\"Sign 10: Heightened reflexes, which can come before a seizure\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Sign 10</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Heightened reflexes, which can come before a seizure</span></span></button></div>\n  <div class=\"cf__bar\"><p class=\"cf__desc\" aria-live=\"polite\"><b></b><span></span></p><div class=\"cf__ctrl\"><button type=\"button\" class=\"cf__btn\" data-cf-step=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button>\n  <button type=\"button\" class=\"cf__btn\" data-cf-pause=\"\" aria-pressed=\"false\" aria-label=\"Pause the cards\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect></svg></button><button type=\"button\" class=\"cf__btn\" data-cf-step=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div></div>\n  <ol class=\"cf__data\" hidden=\"\"><li>A change in mental state</li><li>Rising anxiety</li><li>Hallucinations</li><li>A temperature above 38°C</li><li>A sharp rise or fall in blood pressure or heart rate</li><li>Insomnia</li><li>Abdominal pain</li><li>Bleeding from the stomach or bowel</li><li>A change in how the pupils respond</li><li>Heightened reflexes, which can come before a seizure</li></ol></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Ready for the first step?</p><h2>Book an assessment</h2><p>NRC calls you to confirm. You can ask without using your own account, and a relative or friend can book for you.</p><div class=\"btns\"><a class=\"btn btn--tamm\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/BookanAppointmentforMedicalObservation\" target=\"_blank\" rel=\"noopener\">Book an assessment<span class=\"sr-only\"> (opens in a new tab)</span><span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></a><a class=\"btn btn--white\" href=\"tel:8002252\">Call 800 2252, toll-free<span class=\"disc\"><svg class=\"act-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

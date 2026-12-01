@@ -1,0 +1,1133 @@
+[
+	{
+		"auto": false,
+		"externalReferenceCode": "NRC-MAIN-MENU",
+		"menuItems": [
+			{
+				"externalReferenceCode": "NRC-MAIN-001",
+				"friendlyURL": "/home",
+				"name_i18n": {
+					"en_US": "Home"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true
+			},
+			{
+				"externalReferenceCode": "NRC-MAIN-014",
+				"friendlyURL": "/about",
+				"name_i18n": {
+					"en_US": "About NRC"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true,
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-MAIN-007",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-002",
+								"friendlyURL": "/mandate",
+								"name_i18n": {
+									"en_US": "Our mandate"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-003",
+								"friendlyURL": "/history",
+								"name_i18n": {
+									"en_US": "Our history"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-004",
+								"friendlyURL": "/strategic-plan",
+								"name_i18n": {
+									"en_US": "Strategic plan"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-005",
+								"friendlyURL": "/organisational-structure",
+								"name_i18n": {
+									"en_US": "Organisational structure"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-006",
+								"friendlyURL": "/our-staff",
+								"name_i18n": {
+									"en_US": "Our staff"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Who we are, structure and staff"
+						},
+						"title": "Who we are, structure and staff",
+						"type": "node"
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-013",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-008",
+								"friendlyURL": "/achievements",
+								"name_i18n": {
+									"en_US": "Achievements and accreditations"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-009",
+								"friendlyURL": "/partnerships",
+								"name_i18n": {
+									"en_US": "Partnerships"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-010",
+								"friendlyURL": "/policies",
+								"name_i18n": {
+									"en_US": "Policies"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-011",
+								"friendlyURL": "/about-the-uae",
+								"name_i18n": {
+									"en_US": "About the UAE"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-012",
+								"friendlyURL": "/reports",
+								"name_i18n": {
+									"en_US": "Reports and publications"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Partnerships, policies, reports"
+						},
+						"title": "Partnerships, policies, reports",
+						"type": "node"
+					}
+				]
+			},
+			{
+				"externalReferenceCode": "NRC-MAIN-020",
+				"friendlyURL": "/services",
+				"name_i18n": {
+					"en_US": "Services"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true,
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-MAIN-015",
+						"friendlyURL": "/prevention",
+						"name_i18n": {
+							"en_US": "Prevention"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-016",
+						"friendlyURL": "/treatment-services",
+						"name_i18n": {
+							"en_US": "Treatment"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-017",
+						"friendlyURL": "/rehabilitation",
+						"name_i18n": {
+							"en_US": "Rehabilitation"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-018",
+						"friendlyURL": "/scientific-research",
+						"name_i18n": {
+							"en_US": "Scientific research"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-019",
+						"friendlyURL": "/training-institute",
+						"name_i18n": {
+							"en_US": "Training institute"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					}
+				]
+			},
+			{
+				"externalReferenceCode": "NRC-MAIN-035",
+				"friendlyURL": "/treatment",
+				"name_i18n": {
+					"en_US": "Treatment and rehabilitation"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true,
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-MAIN-025",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-021",
+								"friendlyURL": "/medical-and-psychological-assessment",
+								"name_i18n": {
+									"en_US": "Medical and psychological assessment"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-022",
+								"friendlyURL": "/follow-up-visits",
+								"name_i18n": {
+									"en_US": "Follow-up visits"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-023",
+								"friendlyURL": "/matrix-programme",
+								"name_i18n": {
+									"en_US": "Matrix relapse prevention programme"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-024",
+								"friendlyURL": "/aftercare",
+								"name_i18n": {
+									"en_US": "Aftercare programme"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Outpatient treatment"
+						},
+						"title": "Outpatient treatment",
+						"type": "node"
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-030",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-026",
+								"friendlyURL": "/detox-programme",
+								"name_i18n": {
+									"en_US": "Detox programme"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-027",
+								"friendlyURL": "/stabilisation-unit",
+								"name_i18n": {
+									"en_US": "Stabilisation unit"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-028",
+								"friendlyURL": "/motivational-programmes",
+								"name_i18n": {
+									"en_US": "Motivational programmes"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-029",
+								"friendlyURL": "/inpatient-relapse-prevention",
+								"name_i18n": {
+									"en_US": "Inpatient relapse prevention programme"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Inpatient treatment"
+						},
+						"title": "Inpatient treatment",
+						"type": "node"
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-034",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-031",
+								"friendlyURL": "/facilities",
+								"name_i18n": {
+									"en_US": "Facilities and supportive programmes"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-032",
+								"friendlyURL": "/patient-stories",
+								"name_i18n": {
+									"en_US": "Patient stories"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-033",
+								"friendlyURL": "/patient-rights",
+								"name_i18n": {
+									"en_US": "Patient rights and responsibilities"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Facilities and patients"
+						},
+						"title": "Facilities and patients",
+						"type": "node"
+					}
+				]
+			},
+			{
+				"externalReferenceCode": "NRC-MAIN-041",
+				"friendlyURL": "/understanding-addiction",
+				"name_i18n": {
+					"en_US": "Understanding addiction"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true,
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-MAIN-036",
+						"friendlyURL": "/what-is-addiction",
+						"name_i18n": {
+							"en_US": "What is addiction?"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-037",
+						"friendlyURL": "/psychoactive-substances",
+						"name_i18n": {
+							"en_US": "What are psychoactive substances?"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-038",
+						"friendlyURL": "/gaming-addiction",
+						"name_i18n": {
+							"en_US": "Internet and gaming addiction"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-039",
+						"friendlyURL": "/prevention-and-awareness",
+						"name_i18n": {
+							"en_US": "Prevention and awareness"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-040",
+						"friendlyURL": "/why-treatment-matters",
+						"name_i18n": {
+							"en_US": "Why treatment matters"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					}
+				]
+			},
+			{
+				"externalReferenceCode": "NRC-MAIN-045",
+				"friendlyURL": "/news",
+				"name_i18n": {
+					"en_US": "News and media"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true,
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-MAIN-042",
+						"friendlyURL": "/news",
+						"name_i18n": {
+							"en_US": "News"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-043",
+						"friendlyURL": "/events",
+						"name_i18n": {
+							"en_US": "Events"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-044",
+						"friendlyURL": "/media-centre",
+						"name_i18n": {
+							"en_US": "Media centre"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					}
+				]
+			},
+			{
+				"externalReferenceCode": "NRC-MAIN-054",
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-MAIN-047",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-046",
+								"friendlyURL": "/careers",
+								"name_i18n": {
+									"en_US": "Careers at NRC"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Careers at NRC"
+						},
+						"title": "Careers at NRC",
+						"type": "node"
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-052",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-MAIN-048",
+								"friendlyURL": "/contact",
+								"name_i18n": {
+									"en_US": "Contact us"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-049",
+								"friendlyURL": "/faq",
+								"name_i18n": {
+									"en_US": "Frequently asked questions"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-050",
+								"friendlyURL": "/complaints-and-suggestions",
+								"name_i18n": {
+									"en_US": "Complaints and suggestions"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-MAIN-051",
+								"friendlyURL": "/report-fraud",
+								"name_i18n": {
+									"en_US": "Report fraud"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "Help and contact"
+						},
+						"title": "Help and contact",
+						"type": "node"
+					},
+					{
+						"externalReferenceCode": "NRC-MAIN-053",
+						"name_i18n": {
+							"en_US": "Call 800 2252, toll-free"
+						},
+						"type": "url",
+						"url": "tel:8002252",
+						"useNewTab": false
+					}
+				],
+				"name_i18n": {
+					"en_US": "More"
+				},
+				"title": "More",
+				"type": "node"
+			}
+		],
+		"name": "NRC Main Menu",
+		"typeSite": 1
+	},
+	{
+		"auto": false,
+		"externalReferenceCode": "NRC-FOOTER-MENU",
+		"menuItems": [
+			{
+				"externalReferenceCode": "NRC-FOOT-066",
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-FOOT-055",
+						"friendlyURL": "/about",
+						"name_i18n": {
+							"en_US": "About NRC overview"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-056",
+						"friendlyURL": "/mandate",
+						"name_i18n": {
+							"en_US": "Our mandate"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-057",
+						"friendlyURL": "/history",
+						"name_i18n": {
+							"en_US": "Our history"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-058",
+						"friendlyURL": "/strategic-plan",
+						"name_i18n": {
+							"en_US": "Strategic plan"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-059",
+						"friendlyURL": "/organisational-structure",
+						"name_i18n": {
+							"en_US": "Organisational structure"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-060",
+						"friendlyURL": "/our-staff",
+						"name_i18n": {
+							"en_US": "Our staff"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-061",
+						"friendlyURL": "/achievements",
+						"name_i18n": {
+							"en_US": "Achievements and accreditations"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-062",
+						"friendlyURL": "/partnerships",
+						"name_i18n": {
+							"en_US": "Partnerships"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-063",
+						"friendlyURL": "/policies",
+						"name_i18n": {
+							"en_US": "Policies"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-064",
+						"friendlyURL": "/about-the-uae",
+						"name_i18n": {
+							"en_US": "About the UAE"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-065",
+						"friendlyURL": "/reports",
+						"name_i18n": {
+							"en_US": "Reports and publications"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					}
+				],
+				"name_i18n": {
+					"en_US": "About NRC"
+				},
+				"title": "About NRC",
+				"type": "node"
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-074",
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-FOOT-067",
+						"friendlyURL": "/services",
+						"name_i18n": {
+							"en_US": "Services overview"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-068",
+						"friendlyURL": "/prevention",
+						"name_i18n": {
+							"en_US": "Prevention"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-069",
+						"friendlyURL": "/treatment-services",
+						"name_i18n": {
+							"en_US": "Treatment"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-070",
+						"friendlyURL": "/rehabilitation",
+						"name_i18n": {
+							"en_US": "Rehabilitation"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-071",
+						"friendlyURL": "/scientific-research",
+						"name_i18n": {
+							"en_US": "Scientific research"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-072",
+						"friendlyURL": "/training-institute",
+						"name_i18n": {
+							"en_US": "Training institute"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-073",
+						"name_i18n": {
+							"en_US": "Services on TAMM"
+						},
+						"type": "url",
+						"url": "/web/nrc-website/services#on-tamm",
+						"useNewTab": false
+					}
+				],
+				"name_i18n": {
+					"en_US": "Services"
+				},
+				"title": "Services",
+				"type": "node"
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-087",
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-FOOT-075",
+						"friendlyURL": "/treatment",
+						"name_i18n": {
+							"en_US": "Treatment and rehabilitation overview"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-076",
+						"friendlyURL": "/medical-and-psychological-assessment",
+						"name_i18n": {
+							"en_US": "Medical and psychological assessment"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-077",
+						"friendlyURL": "/follow-up-visits",
+						"name_i18n": {
+							"en_US": "Follow-up visits"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-078",
+						"friendlyURL": "/matrix-programme",
+						"name_i18n": {
+							"en_US": "Matrix relapse prevention programme"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-079",
+						"friendlyURL": "/aftercare",
+						"name_i18n": {
+							"en_US": "Aftercare programme"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-080",
+						"friendlyURL": "/detox-programme",
+						"name_i18n": {
+							"en_US": "Detox programme"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-081",
+						"friendlyURL": "/stabilisation-unit",
+						"name_i18n": {
+							"en_US": "Stabilisation unit"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-082",
+						"friendlyURL": "/motivational-programmes",
+						"name_i18n": {
+							"en_US": "Motivational programmes"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-083",
+						"friendlyURL": "/inpatient-relapse-prevention",
+						"name_i18n": {
+							"en_US": "Inpatient relapse prevention programme"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-084",
+						"friendlyURL": "/facilities",
+						"name_i18n": {
+							"en_US": "Facilities and supportive programmes"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-085",
+						"friendlyURL": "/patient-stories",
+						"name_i18n": {
+							"en_US": "Patient stories"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-086",
+						"friendlyURL": "/patient-rights",
+						"name_i18n": {
+							"en_US": "Patient rights and responsibilities"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					}
+				],
+				"name_i18n": {
+					"en_US": "Treatment and rehabilitation"
+				},
+				"title": "Treatment and rehabilitation",
+				"type": "node"
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-101",
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-FOOT-088",
+						"friendlyURL": "/understanding-addiction",
+						"name_i18n": {
+							"en_US": "Understanding addiction overview"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-089",
+						"friendlyURL": "/what-is-addiction",
+						"name_i18n": {
+							"en_US": "What is addiction?"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-090",
+						"friendlyURL": "/psychoactive-substances",
+						"name_i18n": {
+							"en_US": "What are psychoactive substances?"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-091",
+						"friendlyURL": "/gaming-addiction",
+						"name_i18n": {
+							"en_US": "Internet and gaming addiction"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-092",
+						"friendlyURL": "/prevention-and-awareness",
+						"name_i18n": {
+							"en_US": "Prevention and awareness"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-093",
+						"friendlyURL": "/why-treatment-matters",
+						"name_i18n": {
+							"en_US": "Why treatment matters"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-100",
+						"menuItems": [
+							{
+								"externalReferenceCode": "NRC-FOOT-094",
+								"friendlyURL": "/news",
+								"name_i18n": {
+									"en_US": "News"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-FOOT-095",
+								"friendlyURL": "/events",
+								"name_i18n": {
+									"en_US": "Events"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-FOOT-096",
+								"friendlyURL": "/media-centre",
+								"name_i18n": {
+									"en_US": "Media centre"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							},
+							{
+								"externalReferenceCode": "NRC-FOOT-097",
+								"name_i18n": {
+									"en_US": "Videos"
+								},
+								"type": "url",
+								"url": "/web/nrc-website/media-centre#videos",
+								"useNewTab": false
+							},
+							{
+								"externalReferenceCode": "NRC-FOOT-098",
+								"name_i18n": {
+									"en_US": "Sounds"
+								},
+								"type": "url",
+								"url": "/web/nrc-website/media-centre#sounds",
+								"useNewTab": false
+							},
+							{
+								"externalReferenceCode": "NRC-FOOT-099",
+								"friendlyURL": "/journals",
+								"name_i18n": {
+									"en_US": "Journals"
+								},
+								"privateLayout": false,
+								"type": "layout",
+								"useCustomName": true
+							}
+						],
+						"name_i18n": {
+							"en_US": "News and media"
+						},
+						"title": "News and media",
+						"type": "node"
+					}
+				],
+				"name_i18n": {
+					"en_US": "Understanding addiction"
+				},
+				"title": "Understanding addiction",
+				"type": "node"
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-107",
+				"menuItems": [
+					{
+						"externalReferenceCode": "NRC-FOOT-102",
+						"friendlyURL": "/careers",
+						"name_i18n": {
+							"en_US": "Careers at NRC"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-103",
+						"friendlyURL": "/contact",
+						"name_i18n": {
+							"en_US": "Contact us"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-104",
+						"friendlyURL": "/faq",
+						"name_i18n": {
+							"en_US": "Frequently asked questions"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-105",
+						"friendlyURL": "/complaints-and-suggestions",
+						"name_i18n": {
+							"en_US": "Complaints and suggestions"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					},
+					{
+						"externalReferenceCode": "NRC-FOOT-106",
+						"friendlyURL": "/report-fraud",
+						"name_i18n": {
+							"en_US": "Report fraud"
+						},
+						"privateLayout": false,
+						"type": "layout",
+						"useCustomName": true
+					}
+				],
+				"name_i18n": {
+					"en_US": "More"
+				},
+				"title": "More",
+				"type": "node"
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-108",
+				"friendlyURL": "/accessibility",
+				"name_i18n": {
+					"en_US": "Accessibility"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-109",
+				"friendlyURL": "/privacy",
+				"name_i18n": {
+					"en_US": "Privacy policy"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-110",
+				"friendlyURL": "/disclaimer",
+				"name_i18n": {
+					"en_US": "Disclaimer"
+				},
+				"privateLayout": false,
+				"type": "layout",
+				"useCustomName": true
+			},
+			{
+				"externalReferenceCode": "NRC-FOOT-111",
+				"name_i18n": {
+					"en_US": "The Government of Abu Dhabi portal"
+				},
+				"type": "url",
+				"url": "https://www.abudhabi.gov.ae/",
+				"useNewTab": true
+			}
+		],
+		"name": "NRC Footer Menu",
+		"typeSite": 2
+	}
+]

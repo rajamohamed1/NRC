@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Open vacancies and how to apply"
+	},
+	"friendlyURL": "/careers",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Careers at NRC"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Careers at NRC"
+	},
+	"type": "Content"
+}

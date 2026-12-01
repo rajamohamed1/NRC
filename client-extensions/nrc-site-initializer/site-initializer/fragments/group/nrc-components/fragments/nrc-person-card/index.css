@@ -1,0 +1,7 @@
+#wrapper .nrc-person {
+	height: 100%;
+}
+
+#wrapper .nrc-person .ptag:empty {
+	display: none;
+}

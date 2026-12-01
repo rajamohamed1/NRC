@@ -1,0 +1,16 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"defaultValue": false,
+					"description": "Turn on when the Arabic translation is published: the language buttons then switch to /ar instead of showing the \"comes next\" message.",
+					"label": "Arabic version is live",
+					"name": "arabicEnabled",
+					"type": "checkbox"
+				}
+			],
+			"label": "Language"
+		}
+	]
+}

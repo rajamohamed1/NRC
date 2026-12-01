@@ -1,0 +1,98 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.admin.rest.dto.v1_0.ObjectDefinition",
+		"parameters": {
+			"createStrategy": "UPSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"updateStrategy": "UPDATE"
+		}
+	},
+	"items": [
+		{
+			"enableCategorization": true,
+			"enableComments": false,
+			"enableFriendlyURLCustomization": false,
+			"enableIndexSearch": true,
+			"enableLocalization": true,
+			"enableObjectEntryDraft": true,
+			"enableObjectEntryHistory": true,
+			"enableObjectEntrySchedule": true,
+			"enableObjectEntryVersioning": true,
+			"externalReferenceCode": "DGE_STRUCTURE_SERVICE",
+			"label": {
+				"en_US": "Service"
+			},
+			"name": "DGEService",
+			"objectDefinitionSettings": [
+				{
+					"name": "acceptAllGroups",
+					"value": "true"
+				}
+			],
+			"objectFields": [
+				{
+					"DBType": "String",
+					"businessType": "Text",
+					"externalReferenceCode": "DGE_SERVICE_TITLE",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Title"
+					},
+					"localized": true,
+					"name": "title",
+					"required": true
+				},
+				{
+					"DBType": "Clob",
+					"businessType": "LongText",
+					"externalReferenceCode": "DGE_SERVICE_SUMMARY",
+					"indexed": true,
+					"indexedAsKeyword": false,
+					"indexedLanguageId": "en_US",
+					"label": {
+						"en_US": "Summary"
+					},
+					"localized": true,
+					"name": "summary",
+					"required": false
+				},
+				{
+					"DBType": "String",
+					"businessType": "Text",
+					"externalReferenceCode": "DGE_SERVICE_ICON",
+					"indexed": false,
+					"label": {
+						"en_US": "Icon"
+					},
+					"localized": false,
+					"name": "icon",
+					"required": false
+				},
+				{
+					"DBType": "String",
+					"businessType": "Text",
+					"externalReferenceCode": "DGE_SERVICE_LINK_URL",
+					"indexed": false,
+					"label": {
+						"en_US": "Link"
+					},
+					"localized": false,
+					"name": "linkUrl",
+					"required": false
+				}
+			],
+			"objectFolderExternalReferenceCode": "L_CMS_CONTENT_STRUCTURES",
+			"panelCategoryKey": "",
+			"pluralLabel": {
+				"en_US": "Services"
+			},
+			"scope": "depot",
+			"status": {
+				"code": 0
+			},
+			"titleObjectFieldName": "title"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+# Two batch-imported items, in filename order:
+#   01-roles.batch-engine-data.json              -- com.liferay.headless.admin.user.dto.v1_0.Role
+#   02-workflow-definition.batch-engine-data.json -- com.liferay.headless.admin.workflow.dto.v1_0.WorkflowDefinition
+#
+# Both DTOs ARE importable via Batch Engine -- confirmed live on this
+# 2026.Q1 bundle (check bundles/tomcat*/logs/catalina.out, or the
+# liferay-dxp/logs log on this workspace, for "Started/Finished batch
+# engine import task" after deploy). The WorkflowDefinition item's
+# "content" is the Kaleo XML expressed as a #tag-name/#child-nodes JSON
+# tree, not a raw XML string.
+#
+# Still NOT covered by this batch entry: linking the deployed workflow
+# definition to an object definition (workflow-definition-links has no
+# Batch Engine DTO either). See deploy.sh for that step, run once an
+# object exists.
+
+assemble:
+    - from: batch
+      into: batch
+
+dge-batch-workflows:
+    name: DGE Batch Workflows
+    oAuthApplicationHeadlessServer: dge-batch-workflows-oauth
+    type: batch
+
+dge-batch-workflows-oauth:
+    .serviceAddress: localhost:8091
+    .serviceScheme: http
+    name: DGE Batch Workflows OAuth
+    scopes:
+        - Liferay.Headless.Batch.Engine.everything
+        - Liferay.Headless.Admin.User.everything
+        - Liferay.Headless.Admin.Workflow.everything
+    type: oAuthApplicationHeadlessServer

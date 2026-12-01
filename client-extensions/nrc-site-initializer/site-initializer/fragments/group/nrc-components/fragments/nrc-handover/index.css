@@ -1,0 +1,7 @@
+#wrapper .nrc-btns[data-nrc-buttons="0"] {
+	display: none;
+}
+
+#wrapper .nrc-btns[data-nrc-buttons="1"] > a:nth-child(2) {
+	display: none;
+}

@@ -1,0 +1,12 @@
+[#assign nrcBase = "/web/nrc"]
+[#attempt]
+[#assign nrcBase = themeDisplay.getPathFriendlyURLPublic() + themeDisplay.getScopeGroup().getFriendlyURL()]
+[#recover]
+[/#attempt]
+<section class="head head--ihx" data-ihx="photo"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${nrcBase}">Home</a>[#if configuration.trail?has_content][#list configuration.trail?split(";") as t][#if t?contains("|")]<span class="sep" aria-hidden="true">›</span><a href="${t?keep_after("|")?trim}">${t?keep_before("|")?trim?html}</a>[/#if][/#list][#else][#attempt][#list themeDisplay.getLayout().getAncestors()?reverse as a]<span class="sep" aria-hidden="true">›</span><a href="${nrcBase}${a.getFriendlyURL(locale)}">${a.getName(locale)?html}</a>[/#list][#recover][/#attempt][/#if]<span class="sep" aria-hidden="true">›</span><span aria-current="page" data-nrc-crumb-current>[#attempt][#if !themeDisplay.getLayout().isTypeAssetDisplay()]${themeDisplay.getLayout().getName(locale)?html}[/#if][#recover][/#attempt]</span></nav>
+<h1 data-lfr-editable-id="title" data-lfr-editable-type="text">Page title</h1>
+<p class="sub" data-lfr-editable-id="sub" data-lfr-editable-type="text">One or two sentences that say what this page is about.</p>
+<p class="marker"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 10 4-1.7 7-5.6 7-10V6z"></path><path d="m9 12 2 2 4-4"></path></svg><span data-lfr-editable-id="marker" data-lfr-editable-type="text">Published by National Rehabilitation Center (NRC)</span></p>
+</div><div class="head__media"><img data-lfr-editable-id="image" data-lfr-editable-type="image" src="/o/nrc-theme/img/cw/rings.svg" alt="" decoding="async"></div></div>
+<p class="ihx__hint" aria-hidden="true">Scroll<span></span></p></section>

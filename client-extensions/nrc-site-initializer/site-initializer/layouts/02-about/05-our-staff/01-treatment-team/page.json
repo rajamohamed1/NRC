@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Compassionate, expert care at every step of recovery."
+	},
+	"friendlyURL": "/treatment-team",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Treatment team"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Treatment team"
+	},
+	"type": "Content"
+}

@@ -1,0 +1,280 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Events"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Events NRC held or took part in."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"cssClasses": [
+						"sec",
+						"sec--white"
+					],
+					"htmlProperties": {
+						"htmlTag": "Section"
+					},
+					"indexed": true,
+					"layout": {
+						"widthType": "Fluid"
+					}
+				},
+				"pageElements": [
+					{
+						"definition": {
+							"cssClasses": [
+								"wrap"
+							],
+							"htmlProperties": {
+								"htmlTag": "Div"
+							},
+							"indexed": true,
+							"layout": {
+								"widthType": "Fluid"
+							}
+						},
+						"pageElements": [
+							{
+								"definition": {
+									"fragment": {
+										"key": "nrc-html-block",
+										"siteKey": "[$GROUP_KEY$]"
+									},
+									"fragmentConfig": {},
+									"fragmentFields": [
+										{
+											"id": "content",
+											"value": {
+												"html": {
+													"value_i18n": {
+														"en_US": "<div class=\"filters\" style=\"margin-bottom:32px\"><a class=\"filter\" href=\"/web/nrc-website/news\" style=\"text-decoration:none\">News</a><a class=\"filter\" href=\"/web/nrc-website/events\" style=\"text-decoration:none\" aria-pressed=\"true\" aria-current=\"page\">Events</a><a class=\"filter\" href=\"/web/nrc-website/media-centre\" style=\"text-decoration:none\">Media centre</a></div><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Events</p><h2 class=\"h-sec\">Events NRC held or took part in</h2></div></div><i hidden data-nrc-collection data-order=\"newest-first\"></i>"
+													}
+												}
+											}
+										}
+									],
+									"indexed": true
+								},
+								"type": "Fragment"
+							},
+							{
+								"definition": {
+									"collectionConfig": {
+										"collectionReference": {
+											"className": "[$OBJECT_DEFINITION_CLASS_NAME:NRCEvent$]"
+										},
+										"collectionType": "CollectionProvider"
+									},
+									"collectionViewports": [
+										{
+											"collectionViewportDefinition": {
+												"numberOfColumns": 1
+											},
+											"id": "landscapeMobile"
+										},
+										{
+											"collectionViewportDefinition": {
+												"numberOfColumns": 1
+											},
+											"id": "portraitMobile"
+										},
+										{
+											"collectionViewportDefinition": {
+												"numberOfColumns": 2
+											},
+											"id": "tablet"
+										}
+									],
+									"displayAllItems": true,
+									"displayAllPages": true,
+									"emptyCollectionConfig": {
+										"displayMessage": true
+									},
+									"listItemStyle": "",
+									"listStyle": "",
+									"numberOfColumns": 3,
+									"numberOfItems": 100,
+									"numberOfItemsPerPage": 100,
+									"numberOfPages": 1,
+									"paginationType": "None",
+									"showAllItems": false,
+									"templateKey": ""
+								},
+								"pageElements": [
+									{
+										"definition": {
+											"collectionItemConfig": {}
+										},
+										"pageElements": [
+											{
+												"definition": {
+													"fragment": {
+														"key": "nrc-event-card",
+														"siteKey": "[$GROUP_KEY$]"
+													},
+													"fragmentConfig": {},
+													"fragmentFields": [
+														{
+															"id": "image",
+															"value": {
+																"fragmentImage": {
+																	"url": {
+																		"mapping": {
+																			"fieldKey": "ddmTemplate_[$TEMPLATE_ENTRY_ID:NRC Event Image URL$]",
+																			"itemReference": {
+																				"contextSource": "CollectionItem"
+																			}
+																		}
+																	}
+																}
+															}
+														},
+														{
+															"id": "date",
+															"value": {
+																"text": {
+																	"mapping": {
+																		"fieldKey": "ObjectField_dateLabel",
+																		"itemReference": {
+																			"contextSource": "CollectionItem"
+																		}
+																	}
+																}
+															}
+														},
+														{
+															"id": "title",
+															"value": {
+																"fragmentLink": {
+																	"value": {
+																		"href": {
+																			"mapping": {
+																				"fieldKey": "displayPageURL",
+																				"itemReference": {
+																					"contextSource": "CollectionItem"
+																				}
+																			}
+																		}
+																	}
+																},
+																"text": {
+																	"mapping": {
+																		"fieldKey": "ObjectField_title",
+																		"itemReference": {
+																			"contextSource": "CollectionItem"
+																		}
+																	}
+																}
+															}
+														},
+														{
+															"id": "location",
+															"value": {
+																"text": {
+																	"mapping": {
+																		"fieldKey": "ObjectField_location",
+																		"itemReference": {
+																			"contextSource": "CollectionItem"
+																		}
+																	}
+																}
+															}
+														},
+														{
+															"id": "tag",
+															"value": {
+																"text": {
+																	"mapping": {
+																		"fieldKey": "ObjectField_eventStatus",
+																		"itemReference": {
+																			"contextSource": "CollectionItem"
+																		}
+																	}
+																}
+															}
+														}
+													],
+													"indexed": true
+												},
+												"type": "Fragment"
+											}
+										],
+										"type": "CollectionItem"
+									}
+								],
+								"type": "Collection"
+							}
+						],
+						"type": "Section"
+					}
+				],
+				"type": "Section"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

@@ -1,0 +1,121 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Business continuity management policy"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "NRC is committed to a Business Continuity Management System that complies with NCEMA 7000:2021 and ISO 22301, so the organisation stays resilient. The policy applies to all NRC sectors and keeps services running during a disaster, emergency or crisis."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-cloud.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white cf\" aria-labelledby=\"cf-commitment-h\"><div class=\"wrap\">\n  <div class=\"cf__head rv-st\"><div class=\"stack-12\"><p class=\"eyebrow\">Top management commits to</p><h2 class=\"h-sec\" id=\"cf-commitment-h\">Six commitments</h2></div><div class=\"stack-16\" style=\"justify-items:start\"><p class=\"cf__sub\">Top management commits to six things. Choose one to read it.</p></div></div>\n  <div class=\"cf__stage\" data-fan=\"\" aria-roledescription=\"carousel\" aria-label=\"Six commitments\" tabindex=\"0\"><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"0\" aria-label=\"Commitment 01: Align the system with NRC’s strategic objectives\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Commitment 01</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Align the system with NRC’s strategic objectives</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"1\" aria-label=\"Commitment 02: Apply and keep updating continuity strategies\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Commitment 02</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Apply and keep updating continuity strategies</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"2\" aria-label=\"Commitment 03: Provide the financial, technical and human resources, and the training, to keep critical services running\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Commitment 03</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Provide the financial, technical and human resources, and the training, to keep critical services running</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"3\" aria-label=\"Commitment 04: Make sure every sector runs a business impact analysis and risk assessment\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Commitment 04</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Make sure every sector runs a business impact analysis and risk assessment</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"4\" aria-label=\"Commitment 05: Make sure recovery strategies and continuity plans are in place\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Commitment 05</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Make sure recovery strategies and continuity plans are in place</span></span></button><button type=\"button\" class=\"cf__card cf__card--photo\" data-i=\"5\" aria-label=\"Commitment 06: Review the system through audits and assessments, and keep improving it\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"cf__top\"><span class=\"cf__k\">Commitment 06</span><span class=\"door__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span><span class=\"cf__txt\"><span class=\"cf__t\">Review the system through audits and assessments, and keep improving it</span></span></button></div>\n  <div class=\"cf__bar\"><p class=\"cf__desc\" aria-live=\"polite\"><b></b><span></span></p><div class=\"cf__ctrl\"><button type=\"button\" class=\"cf__btn\" data-cf-step=\"-1\" aria-label=\"Previous\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"></path></svg></button>\n  <button type=\"button\" class=\"cf__btn\" data-cf-pause=\"\" aria-pressed=\"false\" aria-label=\"Pause the cards\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"></rect></svg></button><button type=\"button\" class=\"cf__btn\" data-cf-step=\"1\" aria-label=\"Next\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"></path></svg></button></div></div>\n  <ol class=\"cf__data\" hidden=\"\"><li>Align the system with NRC’s strategic objectives</li><li>Apply and keep updating continuity strategies</li><li>Provide the financial, technical and human resources, and the training, to keep critical services running</li><li>Make sure every sector runs a business impact analysis and risk assessment</li><li>Make sure recovery strategies and continuity plans are in place</li><li>Review the system through audits and assessments, and keep improving it</li></ol></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><a class=\"handover rv\" href=\"/web/nrc-website/policies\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Where next</p><h2>More about NRC</h2><p>The policies NRC publishes.</p><span class=\"btn btn--white\">Policies<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></span></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-cloud.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></a></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

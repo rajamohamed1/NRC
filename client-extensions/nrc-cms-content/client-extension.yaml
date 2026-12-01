@@ -1,0 +1,17 @@
+assemble:
+    - from: batch
+      into: batch
+
+nrc-cms-content:
+    name: NRC CMS Content
+    oAuthApplicationHeadlessServer: nrc-cms-content-oauth
+    type: batch
+
+nrc-cms-content-oauth:
+    .serviceAddress: localhost:8080
+    .serviceScheme: http
+    name: NRC CMS Content OAuth
+    scopes:
+        - Liferay.Headless.Batch.Engine.everything
+        - Liferay.Object.Admin.REST.everything
+    type: oAuthApplicationHeadlessServer

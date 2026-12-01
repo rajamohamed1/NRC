@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Sets nursing policy around patients’ needs and NRC’s care model, and provides nursing care to every patient group at all NRC sites, in line with the Department of Health, Abu Dhabi."
+	},
+	"friendlyURL": "/nursing-department",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Nursing department"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Nursing department"
+	},
+	"type": "Content"
+}

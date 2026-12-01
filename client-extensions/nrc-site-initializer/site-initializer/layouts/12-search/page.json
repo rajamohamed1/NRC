@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Search this website."
+	},
+	"friendlyURL": "/search",
+	"hidden": true,
+	"name_i18n": {
+		"en_US": "Search"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Search"
+	},
+	"type": "Content"
+}

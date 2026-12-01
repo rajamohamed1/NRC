@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "The main families of substances and how they affect the brain and body"
+	},
+	"friendlyURL": "/psychoactive-substances",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "What are psychoactive substances?"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "What are psychoactive substances?"
+	},
+	"type": "Content"
+}

@@ -1,0 +1,7 @@
+{
+	"contentType": {
+		"className": "[$OBJECT_DEFINITION_CLASS_NAME:NRCEvent$]"
+	},
+	"defaultTemplate": true,
+	"name": "NRC Event"
+}

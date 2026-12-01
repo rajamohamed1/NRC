@@ -1,0 +1,17 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "",
+					"description": "Only for display page templates: Label|URL pairs separated by semicolons, for example News|/web/nrc/news. Site pages build the trail from the page tree.",
+					"label": "Breadcrumb trail",
+					"name": "trail",
+					"type": "text"
+				}
+			],
+			"label": "Breadcrumb"
+		}
+	]
+}

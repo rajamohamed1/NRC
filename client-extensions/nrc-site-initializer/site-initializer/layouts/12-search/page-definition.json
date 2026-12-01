@@ -1,0 +1,95 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"head head--text head--search\"><div class=\"wrap\"><div><nav class=\"crumbs\" aria-label=\"Breadcrumb\"><a href=\"/web/nrc-website\">Home</a><span class=\"sep\" aria-hidden=\"true\">›</span><span aria-current=\"page\" id=\"res-crumb\">Search results</span></nav>\n      <h1 id=\"res-title\">Search</h1><p class=\"sub\" id=\"res-sub\">Search our pages in your own words.</p>\n      <form class=\"sfield\" action=\"/web/nrc-website/search\" method=\"get\" role=\"search\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"m20 20-3.5-3.5\"></path></svg><input id=\"q\" name=\"q\" type=\"search\" aria-label=\"Search this website\" placeholder=\"Search or ask\"><button class=\"btn btn--dark\" type=\"submit\">Search<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></button></form>\n      <div class=\"alts\" data-empty=\"\" hidden=\"\" aria-live=\"polite\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"cssClasses": [
+						"sec",
+						"sec--tint"
+					],
+					"htmlProperties": {
+						"htmlTag": "Section"
+					},
+					"indexed": true,
+					"layout": {
+						"widthType": "Fluid"
+					}
+				},
+				"pageElements": [
+					{
+						"definition": {
+							"cssClasses": [
+								"wrap"
+							],
+							"htmlProperties": {
+								"htmlTag": "Div"
+							},
+							"indexed": true,
+							"layout": {
+								"widthType": "Fluid"
+							}
+						},
+						"pageElements": [
+							{
+								"definition": {
+									"widgetInstance": {
+										"widgetConfig": {
+											"destination": "/search",
+											"keywordsParameterName": "q",
+											"portletSetupPortletDecoratorId": "barebone"
+										},
+										"widgetName": "com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet"
+									}
+								},
+								"type": "Widget"
+							},
+							{
+								"definition": {
+									"widgetInstance": {
+										"widgetConfig": {
+											"portletSetupPortletDecoratorId": "barebone"
+										},
+										"widgetName": "com_liferay_portal_search_web_search_results_portlet_SearchResultsPortlet"
+									}
+								},
+								"type": "Widget"
+							}
+						],
+						"type": "Section"
+					}
+				],
+				"type": "Section"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-plain-master"
+		}
+	},
+	"version": 1.1
+}

@@ -1,0 +1,98 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Privacy policy"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "How NRC handles personal information on this website."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"cw\" data-cw=\"\" aria-label=\"Privacy policy\"><div class=\"cw__pin\"><div class=\"wrap cw__in\"><div class=\"cw__copy stack-16 rv\"><p class=\"eyebrow\">Privacy policy</p><p class=\"statement statement--big\">How NRC handles personal information on this website.</p><div class=\"cw__pager\" role=\"group\" aria-label=\"Cards\"><button type=\"button\" class=\"cw__dot\" aria-label=\"Show The website does not collect personal information unless you choose to give it\" aria-current=\"true\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Some services ask for details such as your identity and contact numbers\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show If you email or contact NRC, it may keep your details to reply\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show Only authorised staff can see personal information\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show NRC takes measures to protect information from loss, misuse or change\" aria-current=\"false\"></button><button type=\"button\" class=\"cw__dot\" aria-label=\"Show NRC may change the policy at any time without notice\" aria-current=\"false\"></button></div></div><div class=\"cw__stage\"><div class=\"cw__drum\"><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"The website does not collect personal information unless you choose to give it\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 12L11 14L15 10M20 13C20 18 16.5 20.5 12.34 21.95C12.1222 22.0238 11.8855 22.0203 11.67 21.94C7.5 20.5 4 18 4 13V6.00002C4 5.73481 4.10536 5.48045 4.29289 5.29292C4.48043 5.10538 4.73478 5.00002 5 5.00002C7 5.00002 9.5 3.80002 11.24 2.28002C11.4519 2.09902 11.7214 1.99957 12 1.99957C12.2786 1.99957 12.5481 2.09902 12.76 2.28002C14.51 3.81002 17 5.00002 19 5.00002C19.2652 5.00002 19.5196 5.10538 19.7071 5.29292C19.8946 5.48045 20 5.73481 20 6.00002V13Z\"></path></svg></span><span class=\"cw__k\">Point 01 / 06</span></div><div class=\"cw__body\"><h3>The website does not collect personal information unless you choose to give it</h3></div></div><div class=\"cw__card cw__card--b\" tabindex=\"0\" aria-label=\"Some services ask for details such as your identity and contact numbers\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--d\"></span><span class=\"cw__art cw__art--f\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21C1.99992 19.4603 2.44413 17.9533 3.27935 16.6599C4.11456 15.3664 5.30527 14.3415 6.7086 13.708C8.11193 13.0746 9.66824 12.8595 11.1908 13.0887C12.7133 13.3178 14.1373 13.9815 15.292 15M16 19L18 21L22 17M15 8C15 10.7614 12.7614 13 10 13C7.23858 13 5 10.7614 5 8C5 5.23858 7.23858 3 10 3C12.7614 3 15 5.23858 15 8Z\"></path></svg></span><span class=\"cw__k\">Point 02 / 06</span></div><div class=\"cw__body\"><h3>Some services ask for details such as your identity and contact numbers</h3></div></div><div class=\"cw__card cw__card--c\" tabindex=\"0\" aria-label=\"If you email or contact NRC, it may keep your details to reply\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--o\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 7L13.03 12.7C12.7213 12.8934 12.3643 12.996 12 12.996C11.6357 12.996 11.2787 12.8934 10.97 12.7L2 7M4 4H20C21.1046 4 22 4.89543 22 6V18C22 19.1046 21.1046 20 20 20H4C2.89543 20 2 19.1046 2 18V6C2 4.89543 2.89543 4 4 4Z\"></path></svg></span><span class=\"cw__k\">Point 03 / 06</span></div><div class=\"cw__body\"><h3>If you email or contact NRC, it may keep your details to reply</h3></div></div><div class=\"cw__card cw__card--a\" tabindex=\"0\" aria-label=\"Only authorised staff can see personal information\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--g\"></span><span class=\"cw__art cw__art--r\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"></rect><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"></path></svg></span><span class=\"cw__k\">Point 04 / 06</span></div><div class=\"cw__body\"><h3>Only authorised staff can see personal information</h3></div></div><div class=\"cw__card cw__card--b\" tabindex=\"0\" aria-label=\"NRC takes measures to protect information from loss, misuse or change\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--d\"></span><span class=\"cw__art cw__art--f\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 12L11 14L15 10M20 13C20 18 16.5 20.5 12.34 21.95C12.1222 22.0238 11.8855 22.0203 11.67 21.94C7.5 20.5 4 18 4 13V6.00002C4 5.73481 4.10536 5.48045 4.29289 5.29292C4.48043 5.10538 4.73478 5.00002 5 5.00002C7 5.00002 9.5 3.80002 11.24 2.28002C11.4519 2.09902 11.7214 1.99957 12 1.99957C12.2786 1.99957 12.5481 2.09902 12.76 2.28002C14.51 3.81002 17 5.00002 19 5.00002C19.2652 5.00002 19.5196 5.10538 19.7071 5.29292C19.8946 5.48045 20 5.73481 20 6.00002V13Z\"></path></svg></span><span class=\"cw__k\">Point 05 / 06</span></div><div class=\"cw__body\"><h3>NRC takes measures to protect information from loss, misuse or change</h3></div></div><div class=\"cw__card cw__card--c\" tabindex=\"0\" aria-label=\"NRC may change the policy at any time without notice\"><span aria-hidden=\"true\"><span class=\"cw__art cw__art--o\"></span></span><div class=\"cw__top\"><span class=\"cw__ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 16V12M12 8H12.01M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z\"></path></svg></span><span class=\"cw__k\">Point 06 / 06</span></div><div class=\"cw__body\"><h3>NRC may change the policy at any time without notice</h3></div></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

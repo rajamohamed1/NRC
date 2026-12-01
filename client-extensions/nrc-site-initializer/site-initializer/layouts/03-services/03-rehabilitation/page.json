@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "NRC offers rehabilitation and community reintegration services"
+	},
+	"friendlyURL": "/rehabilitation",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Rehabilitation"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Rehabilitation"
+	},
+	"type": "Content"
+}

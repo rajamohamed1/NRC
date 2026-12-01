@@ -1,0 +1,301 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.rest.dto.v1_0.ObjectEntry",
+		"parameters": {
+			"createStrategy": "UPSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"scopeKey": "NRC_Space"
+		},
+		"taskItemDelegateName": "C_NRCFAQ"
+	},
+	"items": [
+		{
+			"externalReferenceCode": "NRC_FAQ_001",
+			"friendlyUrlPath": "is-my-treatment-confidential",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Is my treatment confidential?"
+			},
+			"faqTopic": "confidentialityAndCost",
+			"answer_i18n": {
+				"en_US": "Yes. NRC does not share a patient’s identity with anyone."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_002",
+			"friendlyUrlPath": "what-does-treatment-cost",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "What does treatment cost?"
+			},
+			"faqTopic": "confidentialityAndCost",
+			"answer_i18n": {
+				"en_US": "It is free for UAE nationals. Fees apply for others; call 800 2252."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_003",
+			"friendlyUrlPath": "can-i-ask-for-an-assessment-anonymously",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can I ask for an assessment anonymously?"
+			},
+			"faqTopic": "confidentialityAndCost",
+			"answer_i18n": {
+				"en_US": "Yes, without using your own account."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_004",
+			"friendlyUrlPath": "how-do-i-book-an-assessment",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "How do I book an assessment?"
+			},
+			"faqTopic": "appointments",
+			"answer_i18n": {
+				"en_US": "Choose a date and time on TAMM; NRC calls to confirm."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_005",
+			"friendlyUrlPath": "can-i-come-without-an-appointment",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can I come without an appointment?"
+			},
+			"faqTopic": "appointments",
+			"answer_i18n": {
+				"en_US": "Yes, but patients with appointments are seen first."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_006",
+			"friendlyUrlPath": "who-can-book",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Who can book?"
+			},
+			"faqTopic": "appointments",
+			"answer_i18n": {
+				"en_US": "Anyone living in the UAE."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_007",
+			"friendlyUrlPath": "can-someone-book-for-me",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can someone book for me?"
+			},
+			"faqTopic": "appointments",
+			"answer_i18n": {
+				"en_US": "Yes: a relative, family member or friend."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_008",
+			"friendlyUrlPath": "who-can-ask-for-a-specialised-consultation",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Who can ask for a specialised consultation?"
+			},
+			"faqTopic": "appointments",
+			"answer_i18n": {
+				"en_US": "Any UAE resident. A specialist calls within 24 hours."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_009",
+			"friendlyUrlPath": "are-meals-and-laundry-provided",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Are meals and laundry provided?"
+			},
+			"faqTopic": "stayingAtNrc",
+			"answer_i18n": {
+				"en_US": "Yes: three meals a day planned by a nutritionist, and laundry, free of charge."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_010",
+			"friendlyUrlPath": "can-i-smoke",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can I smoke?"
+			},
+			"faqTopic": "stayingAtNrc",
+			"answer_i18n": {
+				"en_US": "Only in the designated areas."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_011",
+			"friendlyUrlPath": "can-i-use-my-phone",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can I use my phone?"
+			},
+			"faqTopic": "stayingAtNrc",
+			"answer_i18n": {
+				"en_US": "No. Inpatients can make and receive calls through the switchboard and use NRC’s computers at set times."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_012",
+			"friendlyUrlPath": "can-family-and-friends-visit",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can family and friends visit?"
+			},
+			"faqTopic": "stayingAtNrc",
+			"answer_i18n": {
+				"en_US": "Yes. Family involvement is part of treatment."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_013",
+			"friendlyUrlPath": "can-i-leave-inpatient-treatment-early",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can I leave inpatient treatment early?"
+			},
+			"faqTopic": "stayingAtNrc",
+			"answer_i18n": {
+				"en_US": "Voluntary patients can choose to leave."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_014",
+			"friendlyUrlPath": "is-addiction-treatable",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Is addiction treatable?"
+			},
+			"faqTopic": "treatment",
+			"answer_i18n": {
+				"en_US": "Yes. It is a chronic condition that can be treated."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_015",
+			"friendlyUrlPath": "can-i-be-treated-as-an-outpatient",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Can I be treated as an outpatient?"
+			},
+			"faqTopic": "treatment",
+			"answer_i18n": {
+				"en_US": "Yes, if you meet the criteria."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_016",
+			"friendlyUrlPath": "what-levels-of-care-does-nrc-offer",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "What levels of care does NRC offer?"
+			},
+			"faqTopic": "treatment",
+			"answer_i18n": {
+				"en_US": "The full range, starting with an assessment that decides the right level."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_017",
+			"friendlyUrlPath": "does-nrc-provide-home-care",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Does NRC provide home care?"
+			},
+			"faqTopic": "treatment",
+			"answer_i18n": {
+				"en_US": "Some assessments and interventions, depending on need."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_018",
+			"friendlyUrlPath": "does-nrc-handle-emergencies",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Does NRC handle emergencies?"
+			},
+			"faqTopic": "treatment",
+			"answer_i18n": {
+				"en_US": "No. Go to a hospital emergency department."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_019",
+			"friendlyUrlPath": "does-nrc-treat-physical-disability",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Does NRC treat physical disability?"
+			},
+			"faqTopic": "treatment",
+			"answer_i18n": {
+				"en_US": "No."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_020",
+			"friendlyUrlPath": "who-can-ask-for-an-awareness-workshop",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "Who can ask for an awareness workshop?"
+			},
+			"faqTopic": "workshopsAndTraining",
+			"answer_i18n": {
+				"en_US": "Companies, government entities and schools in the UAE."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_021",
+			"friendlyUrlPath": "what-kinds-are-there",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "What kinds are there?"
+			},
+			"faqTopic": "workshopsAndTraining",
+			"answer_i18n": {
+				"en_US": "A workshop, longer and more detailed, and a lecture, shorter and for younger audiences."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_022",
+			"friendlyUrlPath": "what-do-i-need",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "What do I need?"
+			},
+			"faqTopic": "workshopsAndTraining",
+			"answer_i18n": {
+				"en_US": "A formal letter, uploaded on TAMM."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_023",
+			"friendlyUrlPath": "how-long-does-it-take",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "How long does it take?"
+			},
+			"faqTopic": "workshopsAndTraining",
+			"answer_i18n": {
+				"en_US": "Up to two weeks."
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_FAQ_024",
+			"friendlyUrlPath": "how-can-i-reach-nrc",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"title_i18n": {
+				"en_US": "How can I reach NRC?"
+			},
+			"faqTopic": "contact",
+			"answer_i18n": {
+				"en_US": "Toll-free 800 2252 · 02 306 0000 · info@nrc.gov.ae · PO Box 55001, Abu Dhabi"
+			}
+		}
+	]
+}

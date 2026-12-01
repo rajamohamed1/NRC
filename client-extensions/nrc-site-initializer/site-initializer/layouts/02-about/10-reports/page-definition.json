@@ -1,0 +1,233 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Reports and publications"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Guides and brochures to download."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-street-skyline.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"shelf\" data-shelf=\"brochure\"><div class=\"shelf__label\"><h3>Brochure</h3><span class=\"muted\" data-shelf-count=\"\">1 document, English, PDF</span></div><div class=\"books books--shelf rv-st\"><div class=\"book\" data-type=\"brochure\"><div class=\"cover-3d\"><div class=\"cover cover--regulation\"><div class=\"cover__top\"><span class=\"cover__tag\">English</span></div><div class=\"cover__no cover__no--word\">NRC</div><div class=\"cover__of\">Brochure</div><div class=\"cover__title\">Prevention, treatment, rehabilitation</div></div></div><p class=\"book__name\">Excellence and leadership: prevention, treatment, rehabilitation</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div></div></div><div class=\"shelf\" data-shelf=\"guide\"><div class=\"shelf__label\"><h3>Arabic guides</h3><span class=\"muted\" data-shelf-count=\"\">7 documents, Arabic, PDF</span></div><div class=\"books books--shelf rv-st\"><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Addiction to psychoactive substances: recognising the symptoms and supporting the patient</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Basic parenting skills: a shield against drugs and psychoactive substances</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Let’s help together: a family guide</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Your path to recovery: a patient’s guide</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Psychoactive substances: alcohol</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Psychoactive substances: opioids</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div><div class=\"book\" data-type=\"guide\"><div class=\"cover-3d\"><div class=\"cover cover--policy\"><div class=\"cover__top\"><span class=\"cover__tag\">Arabic</span></div><div class=\"cover__no cover__no--word\">Guide</div><div class=\"cover__of\">Arabic</div></div></div><p class=\"book__name\">Types of psychoactive substances</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"#\" data-soon=\"\">PDF<span class=\"disc\"><svg class=\"dl-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12M7 11l5 5 5-5M5 20h14\"></path></svg></span></a></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-handover",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"background": "white",
+						"buttonStyle": "btn--white",
+						"buttons": "2",
+						"variant": "nrc"
+					},
+					"fragmentFields": [
+						{
+							"id": "eyebrow",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "More publications"
+									}
+								}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Journals and research"
+									}
+								}
+							}
+						},
+						{
+							"id": "text",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Journal issues published by NRC."
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "button1",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"mapping": {
+												"itemReference": {
+													"className": "com.liferay.portal.kernel.model.Layout",
+													"fields": [
+														{
+															"fieldName": "friendlyURL",
+															"fieldValue": "/journals"
+														},
+														{
+															"fieldName": "privatePage",
+															"fieldValue": "false"
+														},
+														{
+															"fieldName": "siteKey",
+															"fieldValue": "[$GROUP_KEY$]"
+														}
+													]
+												}
+											}
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "Journals"
+									}
+								}
+							}
+						},
+						{
+							"id": "button2",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"mapping": {
+												"itemReference": {
+													"className": "com.liferay.portal.kernel.model.Layout",
+													"fields": [
+														{
+															"fieldName": "friendlyURL",
+															"fieldValue": "/research"
+														},
+														{
+															"fieldName": "privatePage",
+															"fieldValue": "false"
+														},
+														{
+															"fieldName": "siteKey",
+															"fieldValue": "[$GROUP_KEY$]"
+														}
+													]
+												}
+											}
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "Research"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

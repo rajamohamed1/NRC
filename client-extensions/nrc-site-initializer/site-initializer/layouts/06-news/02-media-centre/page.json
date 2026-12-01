@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Photos, videos, sounds and awareness films"
+	},
+	"friendlyURL": "/media-centre",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Media centre"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Media centre"
+	},
+	"type": "Content"
+}

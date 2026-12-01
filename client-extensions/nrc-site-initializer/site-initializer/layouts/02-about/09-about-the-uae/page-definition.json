@@ -1,0 +1,233 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "About the UAE"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Since it was formed, the UAE has developed at great speed. Oil and natural gas moved the country away from pearl diving, fishing and agriculture. Today its economy is diverse, built on knowledge and future energy."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-skyline.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"grid g3 flipin\" data-flipin=\"\"><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Education</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 10V16M6.00004 12.5V16C6.00004 16.7957 6.63218 17.5587 7.7574 18.1213C8.88262 18.6839 10.4087 19 12 19C13.5913 19 15.1175 18.6839 16.2427 18.1213C17.3679 17.5587 18 16.7957 18 16V12.5M21.42 10.922C21.5991 10.843 21.751 10.7133 21.857 10.5488C21.963 10.3843 22.0184 10.1924 22.0164 9.99674C22.0143 9.80109 21.955 9.61033 21.8456 9.44809C21.7362 9.28585 21.5817 9.15926 21.401 9.08401L12.83 5.18001C12.5695 5.06115 12.2864 4.99965 12 4.99965C11.7137 4.99965 11.4306 5.06115 11.17 5.18001L2.60004 9.08001C2.42201 9.15798 2.27056 9.28614 2.16421 9.44882C2.05786 9.6115 2.00122 9.80165 2.00122 9.99601C2.00122 10.1904 2.05786 10.3805 2.16421 10.5432C2.27056 10.7059 2.42201 10.834 2.60004 10.912L11.17 14.82C11.4306 14.9389 11.7137 15.0004 12 15.0004C12.2864 15.0004 12.5695 14.9389 12.83 14.82L21.42 10.922Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Education</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">All UAE nationals have free public education at every level, including public universities and colleges. Several international universities have opened campuses in the UAE.</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Growth</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 22H21M6 18V11M10 18V11M14 18V11M18 18V11M12 2L20 7H4L12 2Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Economic and social growth</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">The UAE is a prominent financial and economic centre and a tourism destination, including medical tourism. Equal opportunities in education and work for UAE national men and women are set in law.</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"><span class=\"chip\">Health</span></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.22 12H9.5L10 11L12 15.5L14 8.5L15.5 12H20.77M19 14C20.49 12.54 22 10.79 22 8.5C22 7.04131 21.4205 5.64236 20.3891 4.61091C19.3576 3.57946 17.9587 3 16.5 3C14.74 3 13.5 3.5 12 5C10.5 3.5 9.26 3 7.5 3C6.04131 3 4.64236 3.57946 3.61091 4.61091C2.57946 5.64236 2 7.04131 2 8.5C2 10.8 3.5 12.55 5 14L12 21L19 14Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Healthcare</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Forty years ago healthcare was limited and hospital care almost non-existent. The government has since built a wide network of hospitals and clinics across the country. Infant mortality has dropped significantly and life expectancy is considerably higher.</p></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-handover",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"background": "white",
+						"buttonStyle": "btn--white",
+						"buttons": "2",
+						"variant": "nrc"
+					},
+					"fragmentFields": [
+						{
+							"id": "eyebrow",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Where next"
+									}
+								}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "More about NRC"
+									}
+								}
+							}
+						},
+						{
+							"id": "text",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Who NRC is and why it was set up."
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "button1",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"mapping": {
+												"itemReference": {
+													"className": "com.liferay.portal.kernel.model.Layout",
+													"fields": [
+														{
+															"fieldName": "friendlyURL",
+															"fieldValue": "/about"
+														},
+														{
+															"fieldName": "privatePage",
+															"fieldValue": "false"
+														},
+														{
+															"fieldName": "siteKey",
+															"fieldValue": "[$GROUP_KEY$]"
+														}
+													]
+												}
+											}
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "Who we are"
+									}
+								}
+							}
+						},
+						{
+							"id": "button2",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"mapping": {
+												"itemReference": {
+													"className": "com.liferay.portal.kernel.model.Layout",
+													"fields": [
+														{
+															"fieldName": "friendlyURL",
+															"fieldValue": "/history"
+														},
+														{
+															"fieldName": "privatePage",
+															"fieldValue": "false"
+														},
+														{
+															"fieldName": "siteKey",
+															"fieldValue": "[$GROUP_KEY$]"
+														}
+													]
+												}
+											}
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "Our history"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

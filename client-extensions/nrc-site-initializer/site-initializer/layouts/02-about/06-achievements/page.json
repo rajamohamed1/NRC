@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "CARF accreditation, the national survey and more"
+	},
+	"friendlyURL": "/achievements",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Achievements and accreditations"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Achievements and accreditations"
+	},
+	"type": "Content"
+}

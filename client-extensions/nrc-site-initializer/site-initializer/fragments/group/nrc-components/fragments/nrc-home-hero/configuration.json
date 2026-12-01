@@ -1,0 +1,30 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "",
+					"label": "Video (WebM) URL",
+					"name": "videoWebm",
+					"type": "text"
+				},
+				{
+					"dataType": "string",
+					"defaultValue": "",
+					"label": "Video (MP4) URL",
+					"name": "videoMp4",
+					"type": "text"
+				},
+				{
+					"dataType": "string",
+					"defaultValue": "",
+					"label": "Poster image URL",
+					"name": "poster",
+					"type": "text"
+				}
+			],
+			"label": "Film"
+		}
+	]
+}

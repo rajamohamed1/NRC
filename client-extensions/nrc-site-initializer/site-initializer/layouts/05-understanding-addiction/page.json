@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Plain answers about addiction, substances and treatment"
+	},
+	"friendlyURL": "/understanding-addiction",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Understanding addiction"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Understanding addiction"
+	},
+	"type": "Content"
+}

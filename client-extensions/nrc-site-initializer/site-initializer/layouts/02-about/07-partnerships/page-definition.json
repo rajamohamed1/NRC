@@ -1,0 +1,256 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Partnerships"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "The international and UAE partners NRC works with."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">International partners</p><h2 class=\"h-sec\">Working with partners around the world</h2></div></div><div class=\"grid g3 flipin\" data-flipin=\"\"><div class=\"cred cred--static cred--org\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--img\" aria-hidden=\"true\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/who.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><div class=\"cred__body\"><p class=\"cred__name\">World Health Organization</p><p class=\"cred__abbr\">WHO</p></div></div><div class=\"cred cred--static cred--org\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--img\" aria-hidden=\"true\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/unodc.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><div class=\"cred__body\"><p class=\"cred__name\">United Nations Office on Drugs and Crime</p><p class=\"cred__abbr\">UNODC</p></div></div><div class=\"cred cred--static cred--org\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--img\" aria-hidden=\"true\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/colombo-plan.png$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><div class=\"cred__body\"><p class=\"cred__name\">Colombo Plan</p></div></div><div class=\"cred cred--static cred--org\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--img\" aria-hidden=\"true\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/kcl.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><div class=\"cred__body\"><p class=\"cred__name\">King’s College London</p></div></div><div class=\"cred cred--static cred--org\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--img\" aria-hidden=\"true\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/mclean.png$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><div class=\"cred__body\"><p class=\"cred__name\">McLean Hospital, Harvard</p></div></div><div class=\"cred cred--static cred--org\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--img\" aria-hidden=\"true\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/carf.png$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><div class=\"cred__body\"><p class=\"cred__name\">CARF International</p></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"lwall rv\"><div class=\"stack-12\"><p class=\"eyebrow\">UAE partners</p><h2 class=\"h-sec\">Working with partners in the UAE</h2></div><ul class=\"lwall__grid\" style=\"--n:4\"><li class=\"lwall__i\"><span class=\"lwall__disc\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/crest-seal.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><span class=\"lwall__n\">Department of Health, Abu Dhabi</span></li><li class=\"lwall__i\"><span class=\"lwall__disc\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/uae-emblem.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><span class=\"lwall__n\">Ministry of Interior</span></li><li class=\"lwall__i\"><span class=\"lwall__disc\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/partners/adek.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><span class=\"lwall__n\">Abu Dhabi Education Council</span></li><li class=\"lwall__i\"><span class=\"lwall__disc\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Logos/crest-seal.svg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></span><span class=\"lwall__n\">Family Development Foundation</span></li></ul></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-handover",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"background": "tint",
+						"buttonStyle": "btn--white",
+						"buttons": "2",
+						"variant": "nrc"
+					},
+					"fragmentFields": [
+						{
+							"id": "eyebrow",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Where next"
+									}
+								}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "More about NRC"
+									}
+								}
+							}
+						},
+						{
+							"id": "text",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "CARF accreditation, the national survey and more."
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "button1",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"mapping": {
+												"itemReference": {
+													"className": "com.liferay.portal.kernel.model.Layout",
+													"fields": [
+														{
+															"fieldName": "friendlyURL",
+															"fieldValue": "/achievements"
+														},
+														{
+															"fieldName": "privatePage",
+															"fieldValue": "false"
+														},
+														{
+															"fieldName": "siteKey",
+															"fieldValue": "[$GROUP_KEY$]"
+														}
+													]
+												}
+											}
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "Achievements and accreditations"
+									}
+								}
+							}
+						},
+						{
+							"id": "button2",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"mapping": {
+												"itemReference": {
+													"className": "com.liferay.portal.kernel.model.Layout",
+													"fields": [
+														{
+															"fieldName": "friendlyURL",
+															"fieldValue": "/about"
+														},
+														{
+															"fieldName": "privatePage",
+															"fieldValue": "false"
+														},
+														{
+															"fieldName": "siteKey",
+															"fieldValue": "[$GROUP_KEY$]"
+														}
+													]
+												}
+											}
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "Who we are"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

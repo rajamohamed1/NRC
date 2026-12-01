@@ -1,0 +1,30 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.rest.dto.v1_0.ObjectEntry",
+		"parameters": {
+			"createStrategy": "INSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"scopeKey": "DGE_SPACE"
+		},
+		"taskItemDelegateName": "C_DGEBanner"
+	},
+	"items": [
+		{
+			"ctaLabel_i18n": {
+				"en_US": "Browse services"
+			},
+			"ctaUrl": "/services",
+			"externalReferenceCode": "DGE_BANNER_001",
+			"keywords": [
+				"home"
+			],
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"subtitle_i18n": {
+				"en_US": "Apply for services, track your requests and find the information you need, any time and on any device."
+			},
+			"title_i18n": {
+				"en_US": "Government services, simple and online Updated"
+			}
+		}
+	]
+}

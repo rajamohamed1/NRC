@@ -1,0 +1,8 @@
+{
+	"className": "com.liferay.template.model.TemplateEntry",
+	"ddmTemplateKey": "NRCSTAFFPROFILE-IMAGE-URL",
+	"infoItemClassName": "[$OBJECT_DEFINITION_CLASS_NAME:NRCStaffProfile$]",
+	"infoItemKey": "",
+	"name": "NRC Staff Profile Image URL",
+	"resourceClassName": "com.liferay.template.model.TemplateEntry"
+}

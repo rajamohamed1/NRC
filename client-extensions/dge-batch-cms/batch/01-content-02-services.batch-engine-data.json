@@ -1,0 +1,73 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.rest.dto.v1_0.ObjectEntry",
+		"parameters": {
+			"createStrategy": "INSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"scopeKey": "DGE_SPACE"
+		},
+		"taskItemDelegateName": "C_DGEService"
+	},
+	"items": [
+		{
+			"externalReferenceCode": "DGE_SERVICE_001",
+			"icon": "forms",
+			"keywords": [
+				"applications"
+			],
+			"linkUrl": "/contact-us",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"summary_i18n": {
+				"en_US": "Apply for permits, licences and certificates online, and follow each request until it is complete."
+			},
+			"title_i18n": {
+				"en_US": "Online applications"
+			}
+		},
+		{
+			"externalReferenceCode": "DGE_SERVICE_002",
+			"icon": "briefcase",
+			"keywords": [
+				"business"
+			],
+			"linkUrl": "/contact-us",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"summary_i18n": {
+				"en_US": "Register, renew and grow your business with step by step guidance from a dedicated team."
+			},
+			"title_i18n": {
+				"en_US": "Business services"
+			}
+		},
+		{
+			"externalReferenceCode": "DGE_SERVICE_003",
+			"icon": "community",
+			"keywords": [
+				"community"
+			],
+			"linkUrl": "/contact-us",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"summary_i18n": {
+				"en_US": "Programmes that support families, young people and senior residents across the community."
+			},
+			"title_i18n": {
+				"en_US": "Community programmes"
+			}
+		},
+		{
+			"externalReferenceCode": "DGE_SERVICE_004",
+			"icon": "phone",
+			"keywords": [
+				"support"
+			],
+			"linkUrl": "/contact-us",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"summary_i18n": {
+				"en_US": "Get help by phone, by email or in person at one of our service centres."
+			},
+			"title_i18n": {
+				"en_US": "Customer support"
+			}
+		}
+	]
+}

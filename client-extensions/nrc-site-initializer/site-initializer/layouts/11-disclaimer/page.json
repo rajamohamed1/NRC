@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "What NRC is and is not responsible for on this website."
+	},
+	"friendlyURL": "/disclaimer",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Disclaimer"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Disclaimer"
+	},
+	"type": "Content"
+}

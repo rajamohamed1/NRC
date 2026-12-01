@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "In the 2020s NRC launched an institute to train professionals and advance research in addiction treatment and prevention"
+	},
+	"friendlyURL": "/training-institute",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Training institute"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Training institute"
+	},
+	"type": "Content"
+}

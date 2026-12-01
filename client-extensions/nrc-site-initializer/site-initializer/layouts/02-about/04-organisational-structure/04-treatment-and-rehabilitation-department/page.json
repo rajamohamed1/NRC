@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Sets NRC’s treatment and rehabilitation strategy and develops treatment approaches from research-backed practice, in line with the Department of Health, Abu Dhabi. It runs treatment programmes for every patient group at all NRC facilities, and manages the pharmacies, laboratories and medical records."
+	},
+	"friendlyURL": "/treatment-and-rehabilitation-department",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Treatment and rehabilitation department"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Treatment and rehabilitation department"
+	},
+	"type": "Content"
+}

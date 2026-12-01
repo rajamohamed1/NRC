@@ -1,0 +1,121 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Our history"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "NRC’s milestones, oldest first."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint\"><div class=\"hist\" data-hist=\"\"><div class=\"hist__stage\"><div class=\"wrap hist__head\"><div class=\"sec-head rv-st\"><div class=\"stack-12\" style=\"max-width:820px\"><p class=\"eyebrow\">Our history</p><h2 class=\"h-sec\">From 2002 to today</h2><p class=\"lede\" style=\"font-size:20px;margin-top:16px\">NRC was established in 2002 on the directives of the late Sheikh Zayed bin Sultan Al Nahyan, to give hope to people living with addiction.</p></div></div></div><ol class=\"hist__years\" aria-label=\"Milestones\"><li><button type=\"button\" data-i=\"0\">2002</button></li><li><button type=\"button\" data-i=\"1\">2007</button></li><li><button type=\"button\" data-i=\"2\">2013 to 2015</button></li><li><button type=\"button\" data-i=\"3\">2014</button></li><li><button type=\"button\" data-i=\"4\">2017</button></li><li><button type=\"button\" data-i=\"5\">2020s</button></li><li><button type=\"button\" data-i=\"6\">2025</button></li></ol><div class=\"hist__world\"><article class=\"hcard\" data-i=\"0\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-oasis.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2002</b><h3>Founded</h3><p>Established on the directives of the late Sheikh Zayed bin Sultan Al Nahyan.</p></div></article><article class=\"hcard\" data-i=\"1\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-etihad-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2007</b><h3>First international conference</h3><p>NRC organised the Emirates International Conference on Addiction and partnered with King’s College London on a training programme in addiction and pharmacology.</p></div></article><article class=\"hcard\" data-i=\"2\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-aerial-city.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2013 to 2015</b><h3>National survey</h3><p>The country’s largest survey on drug use, run with UNODC and more than 20 local and federal entities. Results were released in May 2015.</p></div></article><article class=\"hcard\" data-i=\"3\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2014</b><h3>Global youth forum</h3><p>With the Colombo Plan, NRC hosted the First Global Forum for Youth Leaders on Drug Use Prevention in Abu Dhabi: 400 young people from 40 countries.</p></div></article><article class=\"hcard\" data-i=\"4\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-water.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2017</b><h3>Moved to Shakhbout City</h3><p>New headquarters with more capacity, comfort and quality of care across every stage of rehabilitation.</p></div></article><article class=\"hcard\" data-i=\"5\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-towers.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2020s</b><h3>Expansion, partnerships, institute launch</h3><p>More specialised services, stronger international partnerships, and an institute to train professionals and advance research.</p></div></article><article class=\"hcard\" data-i=\"6\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"hcard__txt\"><b>2025</b><h3>CARF accreditation</h3><p>Three-year accreditation from CARF International.</p></div></article></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Where next</p><h2>More about NRC</h2><p>CARF accreditation, the national survey and more.</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"/web/nrc-website/achievements\">Achievements and accreditations<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/about\">Who we are<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/news\">News<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

@@ -1,0 +1,121 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Public health and research department"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Sets the strategy for prevention, health education and awareness of addiction risks. It plans each year’s prevention programmes for every part of society in Abu Dhabi, develops early-warning tools, and runs research to understand addiction and propose solutions."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">Units</p><h2 class=\"h-sec\">What each unit does for patients</h2></div></div><div class=\"grid g3 flipin\" data-flipin=\"\"><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11.6 16.8C11.4949 17.1808 11.3159 17.5372 11.0731 17.8489C10.8303 18.1605 10.5285 18.4213 10.1849 18.6163C9.84135 18.8113 9.46273 18.9367 9.07068 18.9854C8.67863 19.0341 8.28083 19.0051 7.9 18.9C7.51917 18.7949 7.16275 18.6159 6.85111 18.3731C6.53947 18.1303 6.27871 17.8285 6.0837 17.4849C5.8887 17.1413 5.76328 16.7627 5.7146 16.3707C5.66592 15.9786 5.69494 15.5808 5.8 15.2M3 11L21 6V18L3 14V11Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Health education</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Plans and runs awareness programmes for each audience, and measures the effect of campaigns.</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7C12 5.93913 11.5786 4.92172 10.8284 4.17157C10.0783 3.42143 9.06087 3 8 3H2V18H9C9.79565 18 10.5587 18.3161 11.1213 18.8787C11.6839 19.4413 12 20.2044 12 21M12 7V21M12 7C12 5.93913 12.4214 4.92172 13.1716 4.17157C13.9217 3.42143 14.9391 3 16 3H22V18H15C14.2044 18 13.4413 18.3161 12.8787 18.8787C12.3161 19.4413 12 20.2044 12 21\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Research and studies</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Prepares clinical and scientific research, works with university researchers, and writes scientific articles.</p><div class=\"btns\" style=\"margin-top:14px\"><a class=\"btn btn--white\" href=\"/web/nrc-website/research\">Research<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.98998 3.33999C8.89742 2.23721 11.1157 1.79526 13.3001 2.08278C15.4845 2.3703 17.5129 3.3712 19.07 4.92999L13.41 10.59M3.99998 5.99999H4.00998M2.28998 9.61999C1.91508 11.147 1.90556 12.741 2.26221 14.2724C2.61886 15.8039 3.33162 17.2296 4.34262 18.4339C5.35362 19.6382 6.63437 20.5871 8.08088 21.2036C9.5274 21.8201 11.0989 22.0868 12.6678 21.982C14.2367 21.8773 15.7588 21.404 17.1105 20.6007C18.4623 19.7974 19.6055 18.6866 20.4474 17.3586C21.2893 16.0305 21.8062 14.5227 21.9561 12.9574C22.1059 11.3922 21.8846 9.81365 21.31 8.34999M16.24 7.75999C15.6645 7.18115 14.977 6.72582 14.2194 6.42186C13.4619 6.1179 12.6503 5.97169 11.8343 5.99219C11.0184 6.0127 10.2152 6.19947 9.47385 6.54109C8.73255 6.88271 8.06874 7.372 7.52305 7.979C6.97735 8.58601 6.56125 9.29798 6.3002 10.0713C6.03914 10.8447 5.93863 11.6632 6.0048 12.4767C6.07098 13.2903 6.30245 14.0818 6.68506 14.8028C7.06767 15.5238 7.59336 16.1592 8.22998 16.67M12 18H12.01M17.99 11.66C18.0444 12.6114 17.8714 13.562 17.4853 14.4332C17.0993 15.3045 16.5113 16.0712 15.77 16.67M14 12C14 13.1046 13.1046 14 12 14C10.8954 14 9.99998 13.1046 9.99998 12C9.99998 10.8954 10.8954 9.99999 12 9.99999C13.1046 9.99999 14 10.8954 14 12Z\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Surveillance and policy</p><p class=\"cred__abbr\" style=\"font-size:16px;color:var(--ink-2)\">Monitors addiction in the UAE with the judiciary, hospitals and schools; collects data on trends and publishes the results.</p></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Where next</p><h2>More about NRC</h2><p>The four departments and their units.</p><div class=\"btns\"><a class=\"btn btn--white\" href=\"/web/nrc-website/organisational-structure\">Organisational structure<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/research\">Research<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a><a class=\"btn btn--white\" href=\"/web/nrc-website/our-staff\">Our staff<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

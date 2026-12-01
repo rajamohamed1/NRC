@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Journal issues published by NRC."
+	},
+	"friendlyURL": "/journals",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Journals"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Journals"
+	},
+	"type": "Content"
+}

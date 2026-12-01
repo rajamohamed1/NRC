@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "The first step of outpatient care"
+	},
+	"friendlyURL": "/medical-and-psychological-assessment",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Medical and psychological assessment"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Medical and psychological assessment"
+	},
+	"type": "Content"
+}

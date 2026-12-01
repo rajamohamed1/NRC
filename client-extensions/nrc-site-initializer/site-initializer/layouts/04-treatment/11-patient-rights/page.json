@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Your rights, and what we ask of you"
+	},
+	"friendlyURL": "/patient-rights",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Patient rights and responsibilities"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Patient rights and responsibilities"
+	},
+	"type": "Content"
+}

@@ -1,0 +1,212 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "What are psychoactive substances?"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "The main families of substances and how they affect the brain and body."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-split",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"background": "tint"
+					},
+					"fragmentFields": [
+						{
+							"id": "eyebrow",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Psychoactive substances"
+									}
+								}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Chemicals that affect a person’s mental state"
+									}
+								}
+							}
+						},
+						{
+							"id": "body",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "<p class=\"lede\">The World Health Organization defines psychoactive substances as chemicals that affect a person’s mental state, including perception, mood and behaviour. There are three main groups: stimulants, depressants and hallucinogens.</p>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"split\"><div class=\"stack-12 rv\"><p class=\"eyebrow\">How they affect the brain</p><h2 class=\"h-sec\">The reward system</h2></div>\n      <div class=\"stack-24 rv\"><p class=\"lede\">Most act on the brain’s reward system by raising dopamine. The flood of dopamine gives an intense, unnatural high, and the brain learns to link the substance with pleasure. Tolerance can lead to:</p></div></div><div style=\"margin-top:48px\"><div class=\"grid g3 flipin\" data-flipin=\"\"><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m17 2 4 4-4 4\"></path><path d=\"M3 11v-1a4 4 0 0 1 4-4h14\"></path><path d=\"m7 22-4-4 4-4\"></path><path d=\"M21 13v1a4 4 0 0 1-4 4H3\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Dependence, and needing more to get the same effect</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z\"></path><path d=\"M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z\"></path><path d=\"M12 5v13\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">Loss of control over use</p></div></div><div class=\"cred cred--static\"><div class=\"cred__top\"><div class=\"cred__chips\"></div></div><span class=\"cred__logo cred__logo--ic\" aria-hidden=\"true\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 18V12C7 10.6739 7.52678 9.40215 8.46447 8.46447C9.40215 7.52678 10.6739 7 12 7C13.3261 7 14.5979 7.52678 15.5355 8.46447C16.4732 9.40215 17 10.6739 17 12V18M7 18H17M7 18C6.46957 18 5.96086 18.2107 5.58579 18.5858C5.21071 18.9609 5 19.4696 5 20V21C5 21.2652 5.10536 21.5196 5.29289 21.7071C5.48043 21.8946 5.73478 22 6 22H18C18.2652 22 18.5196 21.8946 18.7071 21.7071C18.8946 21.5196 19 21.2652 19 21V20C19 19.4696 18.7893 18.9609 18.4142 18.5858C18.0391 18.2107 17.5304 18 17 18M21 12H22M18.5 4.5L18 5M2 12H3M12 2V3M4.929 4.929L5.636 5.636M12 12V18\"></path></svg></span><div class=\"cred__body\"><p class=\"cred__name\">A higher risk of overdose, which can be fatal</p></div></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white index learn\" data-manual=\"\" aria-label=\"Each family of substances\"><div class=\"wrap\"><div class=\"sec-head rv-st\"><div class=\"stack-12\"><p class=\"eyebrow\">The main families</p><h2 class=\"h-sec\">Each family of substances</h2></div></div>\n  <div class=\"index__tabs\" role=\"tablist\" aria-label=\"Each family of substances\"><button type=\"button\" class=\"index__tab\" role=\"tab\" aria-selected=\"true\" aria-controls=\"fam-p0\" id=\"fam-t0\"><span class=\"n\">01</span><b>Depressants</b><span class=\"t\" aria-hidden=\"true\"></span></button><button type=\"button\" class=\"index__tab\" role=\"tab\" aria-selected=\"false\" aria-controls=\"fam-p1\" id=\"fam-t1\" tabindex=\"-1\"><span class=\"n\">02</span><b>Stimulants</b><span class=\"t\" aria-hidden=\"true\"></span></button><button type=\"button\" class=\"index__tab\" role=\"tab\" aria-selected=\"false\" aria-controls=\"fam-p2\" id=\"fam-t2\" tabindex=\"-1\"><span class=\"n\">03</span><b>Hallucinogens</b><span class=\"t\" aria-hidden=\"true\"></span></button><button type=\"button\" class=\"index__tab\" role=\"tab\" aria-selected=\"false\" aria-controls=\"fam-p3\" id=\"fam-t3\" tabindex=\"-1\"><span class=\"n\">04</span><b>Prescription drugs</b><span class=\"t\" aria-hidden=\"true\"></span></button><button type=\"button\" class=\"index__tab\" role=\"tab\" aria-selected=\"false\" aria-controls=\"fam-p4\" id=\"fam-t4\" tabindex=\"-1\"><span class=\"n\">05</span><b>Tobacco</b><span class=\"t\" aria-hidden=\"true\"></span></button></div><div class=\"index__panel is-on\" role=\"tabpanel\" id=\"fam-p0\" aria-labelledby=\"fam-t0\"><div class=\"index__copy\"><div><p class=\"n\">01  /  05</p><h3 class=\"h-card\" style=\"margin-top:12px\">Depressants</h3><p>Slow the central nervous system, heart rate and breathing. Includes alcohol, heroin, and inhalants such as glue, petrol and paint.</p></div></div><div class=\"index__photo\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-skyline-cloud.jpg$]\" alt=\"\" decoding=\"async\"></div></div><div class=\"index__panel\" role=\"tabpanel\" id=\"fam-p1\" aria-labelledby=\"fam-t1\"><div class=\"index__copy\"><div><p class=\"n\">02  /  05</p><h3 class=\"h-card\" style=\"margin-top:12px\">Stimulants</h3><p>Speed up the central nervous system: heart rate, body temperature and blood pressure rise. Harm includes loss of appetite, anxiety, seizures and hallucinations.</p></div></div><div class=\"index__photo\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-sunset-skyline.jpg$]\" alt=\"\" decoding=\"async\"></div></div><div class=\"index__panel\" role=\"tabpanel\" id=\"fam-p2\" aria-labelledby=\"fam-t2\"><div class=\"index__copy\"><div><p class=\"n\">03  /  05</p><h3 class=\"h-card\" style=\"margin-top:12px\">Hallucinogens</h3><p>Cause people to see, hear or feel things that are not there. Includes cannabis (marijuana and hashish) and magic mushrooms.</p></div></div><div class=\"index__photo\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-jebel-hafeet.jpg$]\" alt=\"\" decoding=\"async\"></div></div><div class=\"index__panel\" role=\"tabpanel\" id=\"fam-p3\" aria-labelledby=\"fam-t3\"><div class=\"index__copy\"><div><p class=\"n\">04  /  05</p><h3 class=\"h-card\" style=\"margin-top:12px\">Controlled prescription drugs</h3><p>Medicines that are safe in set doses under medical supervision. Misuse can cause addiction and serious harm, and use without a prescription is an offence.</p></div></div><div class=\"index__photo\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-city-aerial.jpg$]\" alt=\"\" decoding=\"async\"></div></div><div class=\"index__panel\" role=\"tabpanel\" id=\"fam-p4\" aria-labelledby=\"fam-t4\"><div class=\"index__copy\"><div><p class=\"n\">05  /  05</p><h3 class=\"h-card\" style=\"margin-top:12px\">Tobacco and e-smoking products</h3><p>The World Health Organization links smoking to about 7 million deaths a year from direct use and about 1.2 million from second-hand smoke. Teenagers who smoke are three times more likely to use psychoactive substances.</p></div></div><div class=\"index__photo\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-coastline-aerial.jpg$]\" alt=\"\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"route rv\"><div><h3>Download the guides</h3><p>In Arabic: Types of psychoactive substances · Psychoactive substances: alcohol · Psychoactive substances: opioids</p></div><a class=\"btn btn--dark\" href=\"/web/nrc-website/reports\">Reports and publications<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"handover handover--nrc rv\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Ready for the first step?</p><h2>Book an assessment</h2><p>NRC calls you to confirm. You can ask without using your own account, and a relative or friend can book for you.</p><div class=\"btns\"><a class=\"btn btn--tamm\" href=\"https://www.tamm.abudhabi/en/life-events/individual/Manage-your-Health/Rehabilitation/BookanAppointmentforMedicalObservation\" target=\"_blank\" rel=\"noopener\">Book an assessment<span class=\"sr-only\"> (opens in a new tab)</span><span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></a><a class=\"btn btn--white\" href=\"tel:8002252\">Call 800 2252, toll-free<span class=\"disc\"><svg class=\"act-ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"></path></svg></span></a></div></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

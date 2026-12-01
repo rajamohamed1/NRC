@@ -1,0 +1,308 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.rest.dto.v1_0.ObjectEntry",
+		"parameters": {
+			"createStrategy": "UPSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"scopeKey": "NRC_Space"
+		},
+		"taskItemDelegateName": "C_NRCEvent"
+	},
+	"items": [
+		{
+			"externalReferenceCode": "NRC_EVENT_001",
+			"friendlyUrlPath": "international-nurses-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-05-12T08:00:00Z",
+			"title_i18n": {
+				"en_US": "International Nurses Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "12 May 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">International Nurses Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_002",
+			"friendlyUrlPath": "anniversary-of-the-death-of-sheikh-khalifa",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-05-13T08:00:00Z",
+			"title_i18n": {
+				"en_US": "Anniversary of the death of Sheikh Khalifa"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "13 May 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">Anniversary of the death of Sheikh Khalifa.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_003",
+			"friendlyUrlPath": "world-no-tobacco-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-05-31T08:00:00Z",
+			"title_i18n": {
+				"en_US": "World No Tobacco Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "31 May 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">World No Tobacco Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_004",
+			"friendlyUrlPath": "world-drugs-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-06-26T08:00:00Z",
+			"title_i18n": {
+				"en_US": "World Drugs Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "26 Jun 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">World Drugs Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_005",
+			"friendlyUrlPath": "youth-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-08-12T08:00:00Z",
+			"title_i18n": {
+				"en_US": "Youth Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "12 Aug 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">Youth Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_006",
+			"friendlyUrlPath": "emirati-women-s-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-08-28T08:00:00Z",
+			"title_i18n": {
+				"en_US": "Emirati Women’s Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "28 Aug 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">Emirati Women’s Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_007",
+			"friendlyUrlPath": "world-pharmacy-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-09-25T08:00:00Z",
+			"title_i18n": {
+				"en_US": "World Pharmacy Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "25 Sep 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">World Pharmacy Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_008",
+			"friendlyUrlPath": "world-mental-health-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-10-10T08:00:00Z",
+			"title_i18n": {
+				"en_US": "World Mental Health Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "10 Oct 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">World Mental Health Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_009",
+			"friendlyUrlPath": "uae-flag-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-11-03T08:00:00Z",
+			"title_i18n": {
+				"en_US": "UAE Flag Day"
+			},
+			"summary_i18n": {
+				"en_US": "Abu Dhabi National Exhibition Centre"
+			},
+			"dateLabel_i18n": {
+				"en_US": "3 Nov 2024"
+			},
+			"location_i18n": {
+				"en_US": "Abu Dhabi National Exhibition Centre"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">UAE Flag Day.</p><p>Abu Dhabi National Exhibition Centre</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_010",
+			"friendlyUrlPath": "international-day-for-tolerance",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-11-16T08:00:00Z",
+			"title_i18n": {
+				"en_US": "International Day for Tolerance"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "16 Nov 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">International Day for Tolerance.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_011",
+			"friendlyUrlPath": "commemoration-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-11-30T08:00:00Z",
+			"title_i18n": {
+				"en_US": "Commemoration Day"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "30 Nov 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_ETIHAD_TOWERS"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">Commemoration Day.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_012",
+			"friendlyUrlPath": "uae-national-day",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2024-12-02T08:00:00Z",
+			"title_i18n": {
+				"en_US": "UAE National Day"
+			},
+			"summary_i18n": {
+				"en_US": "2 December 2024 · National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "2 Dec 2024"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_CORNICHE_AERIAL"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"route rv\"><div><p class=\"eyebrow\">Event</p><h3 style=\"margin-top:8px\">2 December 2024</h3><p>National Rehabilitation Center, Abu Dhabi</p></div>\n      <div class=\"btns\"><a class=\"btn btn--white\" href=\"/web/nrc-website/events\">All events<span class=\"disc\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span></a></div></div></div></section>"
+			}
+		},
+		{
+			"externalReferenceCode": "NRC_EVENT_013",
+			"friendlyUrlPath": "nrc-welcomes-h-e-sheikh-zayed-bin-hamad-al-nahyan",
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"displayDate": "2025-08-03T08:00:00Z",
+			"title_i18n": {
+				"en_US": "NRC welcomes H.E. Sheikh Zayed bin Hamad Al Nahyan"
+			},
+			"summary_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"dateLabel_i18n": {
+				"en_US": "3 Aug 2025"
+			},
+			"location_i18n": {
+				"en_US": "National Rehabilitation Center, Abu Dhabi"
+			},
+			"eventStatus": "past",
+			"image": {
+				"externalReferenceCode": "NRC_IMG_TMP_ABUDHABI_SKYLINE"
+			},
+			"body_i18n": {
+				"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><div class=\"stack-24\"><p class=\"lede\">NRC welcomes H.E. Sheikh Zayed bin Hamad Al Nahyan.</p><p>National Rehabilitation Center, Abu Dhabi</p></div></div></section>"
+			}
+		}
+	]
+}

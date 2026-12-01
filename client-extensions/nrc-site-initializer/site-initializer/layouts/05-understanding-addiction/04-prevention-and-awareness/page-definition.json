@@ -1,0 +1,144 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-page-hero",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {
+						"trail": ""
+					},
+					"fragmentFields": [
+						{
+							"id": "title",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Prevention and awareness"
+									}
+								}
+							}
+						},
+						{
+							"id": "sub",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Guides, films and workshops for parents, schools and young people."
+									}
+								}
+							}
+						},
+						{
+							"id": "marker",
+							"value": {
+								"text": {
+									"value_i18n": {
+										"en_US": "Published by National Rehabilitation Center (NRC) · Updated 19 Nov 2026"
+									}
+								}
+							}
+						},
+						{
+							"id": "image",
+							"value": {
+								"fragmentImage": {
+									"description": {
+										"value_i18n": {
+											"en_US": ""
+										}
+									},
+									"url": {
+										"value_i18n": {
+											"en_US": "[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-sunset.jpg$]"
+										}
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--tint \"><div class=\"wrap\"><div class=\"sec-head\"><div class=\"stack-12\"><p class=\"eyebrow\">For families</p><h2 class=\"h-sec\">Guides, films and news</h2></div></div><div class=\"xrow rv-st\"><a class=\"xc\" href=\"/web/nrc-website/reports\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"xc__sq xc__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span><div class=\"xc__top\"><span class=\"chip\">Guides for families (Arabic)</span></div><div class=\"xc__end\"><div class=\"xc__txt\"><h3>Basic parenting skills: a shield against drugs and psychoactive substances</h3><p>And Let’s help together: a family guide.</p></div></div></a><a class=\"xc\" href=\"/web/nrc-website/media-centre#films\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-palms-dusk.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"xc__sq xc__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span><div class=\"xc__top\"><span class=\"chip\">Awareness films</span></div><div class=\"xc__end\"><div class=\"xc__txt\"><h3>Awareness films</h3><p>Films from NRC in the media centre.</p></div></div></a><a class=\"xc\" href=\"/web/nrc-website/news\"><img class=\"ph\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b1\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><img class=\"phb b2\" src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-corniche-promenade.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"pt\" aria-hidden=\"true\"></span><span class=\"pb\" aria-hidden=\"true\"></span><span class=\"xc__sq xc__go\" aria-hidden=\"true\"><svg class=\"arr\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></span><div class=\"xc__top\"><span class=\"chip\">From the news</span></div><div class=\"xc__end\"><div class=\"xc__txt\"><h3>11 warning signs your child might be using drugs</h3><p>And NRC concludes “Summer Forum 2025” with strong community participation.</p></div></div></a></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white \"><div class=\"wrap\"><div class=\"split\"><div class=\"stack-12 rv\"><p class=\"eyebrow\">Awareness sessions</p><h2 class=\"h-sec\">Sessions NRC offers</h2></div>\n      <div class=\"stack-24 rv\"><p class=\"lede\">Companies, government entities and schools in the UAE can ask for one. It can take up to two weeks to arrange. You upload a formal letter on TAMM.</p></div></div>\n      <div class=\"doors doors--2 doors--big rv-st\" style=\"margin-top:48px\"><div class=\"door door--static\"><div class=\"door__top\"><span class=\"door__ic\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11.6 16.8C11.4949 17.1808 11.3159 17.5372 11.0731 17.8489C10.8303 18.1605 10.5285 18.4213 10.1849 18.6163C9.84135 18.8113 9.46273 18.9367 9.07068 18.9854C8.67863 19.0341 8.28083 19.0051 7.9 18.9C7.51917 18.7949 7.16275 18.6159 6.85111 18.3731C6.53947 18.1303 6.27871 17.8285 6.0837 17.4849C5.8887 17.1413 5.76328 16.7627 5.7146 16.3707C5.66592 15.9786 5.69494 15.5808 5.8 15.2M3 11L21 6V18L3 14V11Z\"></path></svg></span></div><div><h3>Awareness workshop</h3><p>Longer and more detailed</p></div></div><div class=\"door door--static\"><div class=\"door__top\"><span class=\"door__ic\"><svg class=\"\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 10V16M6.00004 12.5V16C6.00004 16.7957 6.63218 17.5587 7.7574 18.1213C8.88262 18.6839 10.4087 19 12 19C13.5913 19 15.1175 18.6839 16.2427 18.1213C17.3679 17.5587 18 16.7957 18 16V12.5M21.42 10.922C21.5991 10.843 21.751 10.7133 21.857 10.5488C21.963 10.3843 22.0184 10.1924 22.0164 9.99674C22.0143 9.80109 21.955 9.61033 21.8456 9.44809C21.7362 9.28585 21.5817 9.15926 21.401 9.08401L12.83 5.18001C12.5695 5.06115 12.2864 4.99965 12 4.99965C11.7137 4.99965 11.4306 5.06115 11.17 5.18001L2.60004 9.08001C2.42201 9.15798 2.27056 9.28614 2.16421 9.44882C2.05786 9.6115 2.00122 9.80165 2.00122 9.99601C2.00122 10.1904 2.05786 10.3805 2.16421 10.5432C2.27056 10.7059 2.42201 10.834 2.60004 10.912L11.17 14.82C11.4306 14.9389 11.7137 15.0004 12 15.0004C12.2864 15.0004 12.5695 14.9389 12.83 14.82L21.42 10.922Z\"></path></svg></span></div><div><h3>Awareness lecture</h3><p>Shorter, for younger audiences</p></div></div></div></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "nrc-html-block",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "content",
+							"value": {
+								"html": {
+									"value_i18n": {
+										"en_US": "<section class=\"sec sec--white\"><div class=\"wrap\"><a class=\"handover handover--tamm rv\" href=\"https://www.tamm.abudhabi/en/life-events/individual/WorkEducation/Workshops-Training/RequestAwarenessWorkshop\" target=\"_blank\" rel=\"noopener\">\n  <div class=\"handover__txt\"><p class=\"eyebrow\">Awareness for your organisation</p><h2>Request an awareness workshop</h2><p>For companies, government entities and schools in the UAE.</p><span class=\"btn btn--tamm btn--tamm-w\">Request an awareness workshop<span class=\"disc\"><svg class=\"ext\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9\"></path><path d=\"M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4\"></path></svg></span></span></div>\n  <div class=\"handover__img\"><img src=\"[$DOCUMENT_URL:/site-initializer/documents/group/NRC Images/tmp-abudhabi-palms.jpg$]\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></a></div></section>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"masterPage": {
+			"key": "nrc-master"
+		}
+	},
+	"version": 1.1
+}

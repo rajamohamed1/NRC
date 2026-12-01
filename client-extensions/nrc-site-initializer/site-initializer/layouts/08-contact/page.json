@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Call, email, visit or send a message"
+	},
+	"friendlyURL": "/contact",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Help and contact"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Contact us"
+	},
+	"type": "Content"
+}

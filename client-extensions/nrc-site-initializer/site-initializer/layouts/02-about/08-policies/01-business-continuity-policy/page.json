@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "NRC is committed to a Business Continuity Management System that complies with NCEMA 7000:2021 and ISO 22301, so the organisation stays resilient. The policy applies to all NRC sectors and keeps services running during a disaster, emergency or crisis."
+	},
+	"friendlyURL": "/business-continuity-policy",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Business continuity management policy"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Business continuity management policy"
+	},
+	"type": "Content"
+}

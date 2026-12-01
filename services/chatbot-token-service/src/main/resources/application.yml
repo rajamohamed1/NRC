@@ -1,0 +1,81 @@
+server:
+  port: 8081
+  forward-headers-strategy: framework
+  error:
+    include-message: never
+    include-binding-errors: never
+    include-stacktrace: never
+    include-exception: false
+
+spring:
+  application:
+    name: chatbot-token-service
+  main:
+    banner-mode: off
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+      base-path: /internal/actuator
+  endpoint:
+    health:
+      show-details: never
+
+tamm:
+  # Entity gateway credentials and TAMM endpoints. NEVER hardcode real values here -
+  # every secret below is read from an environment variable / secrets store at deploy time.
+  token-url: ${TAMM_TOKEN_URL}
+  client-id: ${TAMM_CLIENT_ID}
+  client-secret: ${TAMM_CLIENT_SECRET}
+  gateway-api-key: ${TAMM_GATEWAY_API_KEY}
+  grant-type: client_credentials
+  scope: chatbot:embed
+  # Refresh this many seconds before the cached token's expiry, so a request never
+  # has to wait on a live TAMM call and the refresh happens off the request path.
+  refresh-buffer-seconds: 300
+  # Abort a TAMM call that hangs longer than this - a slow TAMM must not pile up
+  # threads on this service.
+  request-timeout-ms: 5000
+
+chatbot:
+  # Same-origin enforcement (defense in depth; the primary control is routing this
+  # path only under the entity's own domain at the reverse proxy / gateway).
+  # Leave empty to disable the Origin/Referer check entirely.
+  allowed-origins: ${CHATBOT_ALLOWED_ORIGINS:}
+  rate-limit:
+    # Requests allowed per source IP per refill window. Generous on purpose - this
+    # endpoint is called once per page load per visitor, from potentially many
+    # distinct IPs, and must never be the thing that makes the chatbot flaky.
+    capacity: 60
+    refill-tokens: 60
+    refill-period-seconds: 60
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      tammToken:
+        sliding-window-size: 10
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 30s
+        permitted-number-of-calls-in-half-open-state: 3
+        minimum-number-of-calls: 5
+  retry:
+    instances:
+      tammToken:
+        max-attempts: 3
+        wait-duration: 500ms
+        retry-exceptions:
+          - ae.gov.entity.chatbot.tokenservice.exception.TammTokenException
+          - java.io.IOException
+          - java.util.concurrent.TimeoutException
+
+logging:
+  level:
+    root: INFO
+    ae.gov.entity.chatbot: INFO
+  pattern:
+    # No request bodies, headers, or token values ever appear in a log line - see
+    # README "Logging and Secrets" before adding any new log statement.
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"

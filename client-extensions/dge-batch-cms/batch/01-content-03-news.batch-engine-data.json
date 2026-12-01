@@ -1,0 +1,71 @@
+{
+	"configuration": {
+		"className": "com.liferay.object.rest.dto.v1_0.ObjectEntry",
+		"parameters": {
+			"createStrategy": "INSERT",
+			"importStrategy": "ON_ERROR_CONTINUE",
+			"scopeKey": "DGE_SPACE"
+		},
+		"taskItemDelegateName": "C_DGENewsArticle"
+	},
+	"items": [
+		{
+			"content_i18n": {
+				"en_US": "<p>The new online services portal brings the most requested services together in one place. Residents and businesses can now submit applications, upload documents and follow the progress of each request without visiting a service centre.</p><p>The portal works on phones, tablets and computers, and every service is available in the same simple, step by step format.</p>"
+			},
+			"displayDate": "2026-09-15T08:00:00Z",
+			"externalReferenceCode": "DGE_NEWS_001",
+			"friendlyUrlPath": "online-services-portal-launched",
+			"keywords": [
+				"announcement",
+				"digital-services"
+			],
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"publicationDate": "2026-09-15",
+			"summary_i18n": {
+				"en_US": "Submit applications, upload documents and track your requests online, any time and on any device."
+			},
+			"title_i18n": {
+				"en_US": "New online services portal launched"
+			}
+		},
+		{
+			"content_i18n": {
+				"en_US": "<p>To make it easier to get help in person, our service centres now open earlier on weekdays. Appointments can be booked online, and walk-in visitors are always welcome.</p><p>Telephone and email support keep their current hours.</p>"
+			},
+			"displayDate": "2026-10-20T08:00:00Z",
+			"externalReferenceCode": "DGE_NEWS_002",
+			"friendlyUrlPath": "service-centres-extend-opening-hours",
+			"keywords": [
+				"service-centres"
+			],
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"publicationDate": "2026-10-20",
+			"summary_i18n": {
+				"en_US": "Service centres now open earlier on weekdays, and appointments can be booked online."
+			},
+			"title_i18n": {
+				"en_US": "Service centres extend their opening hours"
+			}
+		},
+		{
+			"content_i18n": {
+				"en_US": "<p>Every page of this website has been reviewed against the Web Content Accessibility Guidelines. Text contrast, keyboard navigation and screen reader support have all been improved.</p><p>If you find anything that is hard to use, please tell us through the contact page.</p>"
+			},
+			"displayDate": "2026-11-18T08:00:00Z",
+			"externalReferenceCode": "DGE_NEWS_003",
+			"friendlyUrlPath": "accessibility-improvements",
+			"keywords": [
+				"accessibility"
+			],
+			"objectEntryFolderExternalReferenceCode": "L_CONTENTS",
+			"publicationDate": "2026-11-18",
+			"summary_i18n": {
+				"en_US": "Improved contrast, keyboard navigation and screen reader support across the website."
+			},
+			"title_i18n": {
+				"en_US": "Accessibility improvements across the website"
+			}
+		}
+	]
+}

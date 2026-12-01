@@ -1,0 +1,67 @@
+{
+	"externalReferenceCode": "DGE_FAQ",
+	"label": {
+		"en_US": "FAQ"
+	},
+	"name": "FAQ",
+	"objectFields": [
+		{
+			"businessType": "Text",
+			"indexed": true,
+			"label": {
+				"en_US": "Question"
+			},
+			"name": "question",
+			"required": true
+		},
+		{
+			"businessType": "LongText",
+			"indexed": true,
+			"label": {
+				"en_US": "Answer"
+			},
+			"name": "answer",
+			"required": true
+		},
+		{
+			"businessType": "Picklist",
+			"label": {
+				"en_US": "Category"
+			},
+			"listTypeDefinitionExternalReferenceCode": "DGE_FAQ_CATEGORY",
+			"name": "faqCategory",
+			"required": true
+		},
+		{
+			"businessType": "Picklist",
+			"label": {
+				"en_US": "Status"
+			},
+			"listTypeDefinitionExternalReferenceCode": "DGE_STATUS",
+			"name": "faqStatus",
+			"objectFieldSettings": [
+				{
+					"name": "defaultValue",
+					"value": "draft"
+				},
+				{
+					"name": "defaultValueType",
+					"value": "inputAsValue"
+				}
+			],
+			"required": true,
+			"state": true
+		}
+	],
+	"panelCategoryKey": "control_panel.object",
+	"pluralLabel": {
+		"en_US": "FAQs"
+	},
+	"scope": "company",
+	"titleObjectFieldName": "question",
+	"workflowDefinitionLinks": [
+		{
+			"workflowDefinitionName": "DGE Content Review and Approve"
+		}
+	]
+}

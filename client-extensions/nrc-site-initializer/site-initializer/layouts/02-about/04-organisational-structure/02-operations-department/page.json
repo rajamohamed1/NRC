@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Sets NRC’s strategy for customer service and happiness and for aftercare. It welcomes and guides new patients, supports resident patients, runs aftercare and reintegration, and manages NRC’s facilities and security."
+	},
+	"friendlyURL": "/operations-department",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Operations department"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Operations department"
+	},
+	"type": "Content"
+}

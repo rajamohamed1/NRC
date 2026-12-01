@@ -1,0 +1,32 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "white",
+					"label": "Background",
+					"name": "background",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "White",
+								"value": "white"
+							},
+							{
+								"label": "Tint",
+								"value": "tint"
+							},
+							{
+								"label": "Alternate",
+								"value": "alt"
+							}
+						]
+					}
+				}
+			],
+			"label": "Section"
+		}
+	]
+}

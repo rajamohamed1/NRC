@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "People who recovered at NRC"
+	},
+	"friendlyURL": "/patient-stories",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Patient stories"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Patient stories"
+	},
+	"type": "Content"
+}

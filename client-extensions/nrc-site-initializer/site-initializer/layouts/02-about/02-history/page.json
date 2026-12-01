@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "From 2002 to CARF accreditation in 2025"
+	},
+	"friendlyURL": "/history",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Our history"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Our history"
+	},
+	"type": "Content"
+}

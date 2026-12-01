@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "Sets the strategy for prevention, health education and awareness of addiction risks. It plans each year’s prevention programmes for every part of society in Abu Dhabi, develops early-warning tools, and runs research to understand addiction and propose solutions."
+	},
+	"friendlyURL": "/public-health-and-research-department",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Public health and research department"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Public health and research department"
+	},
+	"type": "Content"
+}

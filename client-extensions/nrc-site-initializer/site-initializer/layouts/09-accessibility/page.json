@@ -1,0 +1,25 @@
+{
+	"description_i18n": {
+		"en_US": "How NRC makes this website easy for everyone to use."
+	},
+	"friendlyURL": "/accessibility",
+	"hidden": false,
+	"name_i18n": {
+		"en_US": "Accessibility"
+	},
+	"permissions": [
+		{
+			"actionIds": [
+				"VIEW"
+			],
+			"roleName": "Guest",
+			"scope": 4
+		}
+	],
+	"private": false,
+	"system": false,
+	"title_i18n": {
+		"en_US": "Accessibility"
+	},
+	"type": "Content"
+}
