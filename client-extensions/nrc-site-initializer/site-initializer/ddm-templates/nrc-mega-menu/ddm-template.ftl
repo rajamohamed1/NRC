@@ -13,7 +13,7 @@ Top level items with children open a panel; node items inside a panel become tit
 	</#attempt>
 	<#return d>
 </#function>
-<#-- getURL() is absolute (http://host/web/nrc/...), and a tel: or mailto: URL item comes back with the host in front -->
+<#-- getURL() is absolute (http://host/web/nrc-website/...), and a tel: or mailto: URL item comes back with the host in front -->
 <#function href item>
 	<#local u = item.getURL()>
 	<#if u?contains("tel:")><#return "tel:" + u?keep_after("tel:")></#if>

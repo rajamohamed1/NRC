@@ -1,8 +1,8 @@
 nrc-site-initializer:
     name: NRC Site Initializer
     oAuthApplicationHeadlessServer: nrc-site-oauth
-    siteExternalReferenceCode: nrc
-    siteName: NRC
+    siteExternalReferenceCode: L_GUEST
+    siteName: Guest
     type: siteInitializer
 
 nrc-site-oauth:

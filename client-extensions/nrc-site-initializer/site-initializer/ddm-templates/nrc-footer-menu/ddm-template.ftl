@@ -13,7 +13,7 @@ top level links are the legal links under the footer.
 	</#attempt>
 	<#return d>
 </#function>
-<#-- getURL() is absolute (http://host/web/nrc/...), and a tel: or mailto: URL item comes back with the host in front -->
+<#-- getURL() is absolute (http://host/web/nrc-website/...), and a tel: or mailto: URL item comes back with the host in front -->
 <#function href item>
 	<#local u = item.getURL()>
 	<#if u?contains("tel:")><#return "tel:" + u?keep_after("tel:")></#if>
